@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everybody's Steam Wish</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/star-32.png">
+  <link rel="icon" type="image/png" sizes="128x128" href="icons/star-128.png">
+  <link rel="stylesheet" href="app.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <img src="icons/star-128.png" alt="" width="30" height="30">
+    <h1></h1>
+    <div id="tabs" role="tablist"></div>
+  </header>
+  <aside id="side">
+    <div id="source"></div>
+    <div id="pickTools"></div>
+    <ul id="people"></ul>
+    <div id="runBar"><button class="primary" id="run"></button></div>
+  </aside>
+  <button id="panelToggle" type="button" aria-controls="side"></button>
+  <main id="panel" role="tabpanel">
+    <div id="notice" role="alert" hidden></div>
+    <div id="progress" role="status" hidden><span id="progressText"></span><button id="stop"></button></div>
+    <section id="consent" hidden></section>
+    <section id="results">
+      <div id="toolbar" hidden></div>
+      <p id="status" role="status"></p>
+      <div id="hidden" hidden></div>
+      <ol id="games"></ol>
+      <div id="more" aria-hidden="true" hidden></div>
+      <div id="empty"></div>
+    </section>
+    <section id="settings" hidden></section>
+    <footer></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "everybodys-steam-wish",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Sumire_Irozuki",
+  "homepage": "https://github.com/3317/everybodys-steam-wish",
+  "description": "Browser extension that totals up what your Steam friends, family and groups have wishlisted.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22.2" }
+}
