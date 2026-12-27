@@ -77,8 +77,8 @@ main { grid-column: 2; padding: 18px 28px 20px; max-width: 1100px; width: 100%; 
 .chip:has(:checked) { border-color: var(--accent); }
 .chip:has(:disabled) { opacity: .5; }
 #status { color: var(--dim); margin: 12px 0; font-variant-numeric: tabular-nums; }
-#notice, #hidden, #progress { border: 1px solid var(--line); background: var(--side); border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
-#notice { border-color: var(--accent); }
+#notice, #hidden, #progress, #update { border: 1px solid var(--line); background: var(--side); border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+#notice, #update { border-color: var(--accent); }
 #notice > span, #hidden > span { flex: 0 1 auto; min-width: 0; }
 #progressText { flex: 1; font-variant-numeric: tabular-nums; }
 #hidden .hint { flex-basis: 100%; }

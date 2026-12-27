@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Integritetspolicy"
+  },
+  "updateCheck": {
+    "message": "Meddela om nya versioner"
+  },
+  "updateHint": {
+    "message": "Kontrollerar GitHub en gång om dagen. Inget om dig eller dina vänner skickas."
+  },
+  "updateAvailable": {
+    "message": "Version $1 är tillgänglig."
+  },
+  "updateHow": {
+    "message": "Hämta den, ersätt innehållet i tilläggets mapp och tryck på Läs in igen."
+  },
+  "download": {
+    "message": "Hämta"
+  },
+  "reload": {
+    "message": "Läs in igen"
   }
 }

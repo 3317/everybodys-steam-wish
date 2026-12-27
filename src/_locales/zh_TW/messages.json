@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "隱私權政策"
+  },
+  "updateCheck": {
+    "message": "有新版本時通知我"
+  },
+  "updateHint": {
+    "message": "每天檢查一次 GitHub。不會傳送任何關於您或您好友的資訊。"
+  },
+  "updateAvailable": {
+    "message": "新版本 $1 現已推出。"
+  },
+  "updateHow": {
+    "message": "請下載並取代擴充功能資料夾中的內容，然後按「重新載入」。"
+  },
+  "download": {
+    "message": "下載"
+  },
+  "reload": {
+    "message": "重新載入"
   }
 }

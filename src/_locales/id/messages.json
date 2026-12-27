@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Kebijakan privasi"
+  },
+  "updateCheck": {
+    "message": "Beri tahu tentang versi baru"
+  },
+  "updateHint": {
+    "message": "Memeriksa GitHub sekali sehari. Tidak ada data tentang Anda atau teman Anda yang dikirim."
+  },
+  "updateAvailable": {
+    "message": "Versi $1 tersedia."
+  },
+  "updateHow": {
+    "message": "Unduh, ganti isi folder ekstensi, lalu tekan Muat ulang."
+  },
+  "download": {
+    "message": "Unduh"
+  },
+  "reload": {
+    "message": "Muat ulang"
   }
 }

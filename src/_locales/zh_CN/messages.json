@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "隐私政策"
+  },
+  "updateCheck": {
+    "message": "有新版本时通知我"
+  },
+  "updateHint": {
+    "message": "每天检查一次 GitHub。不会发送任何关于您或您好友的信息。"
+  },
+  "updateAvailable": {
+    "message": "新版本 $1 现已推出。"
+  },
+  "updateHow": {
+    "message": "请下载并替换扩展程序文件夹中的内容，然后点击“重新加载”。"
+  },
+  "download": {
+    "message": "下载"
+  },
+  "reload": {
+    "message": "重新加载"
   }
 }

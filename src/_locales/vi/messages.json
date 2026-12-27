@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Chính sách quyền riêng tư"
+  },
+  "updateCheck": {
+    "message": "Báo khi có phiên bản mới"
+  },
+  "updateHint": {
+    "message": "Kiểm tra GitHub mỗi ngày một lần. Không gửi thông tin nào về bạn hay bạn bè của bạn."
+  },
+  "updateAvailable": {
+    "message": "Đã có phiên bản $1."
+  },
+  "updateHow": {
+    "message": "Tải về, thay nội dung thư mục tiện ích rồi nhấn Tải lại."
+  },
+  "download": {
+    "message": "Tải về"
+  },
+  "reload": {
+    "message": "Tải lại"
   }
 }

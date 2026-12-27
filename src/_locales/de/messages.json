@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Datenschutzerklärung"
+  },
+  "updateCheck": {
+    "message": "Über neue Versionen informieren"
+  },
+  "updateHint": {
+    "message": "Prüft einmal täglich GitHub. Es wird nichts über Sie oder Ihre Freunde gesendet."
+  },
+  "updateAvailable": {
+    "message": "Version $1 ist verfügbar."
+  },
+  "updateHow": {
+    "message": "Herunterladen, den Inhalt des Erweiterungsordners ersetzen und dann „Neu laden“ drücken."
+  },
+  "download": {
+    "message": "Herunterladen"
+  },
+  "reload": {
+    "message": "Neu laden"
   }
 }

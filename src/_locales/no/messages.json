@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Personvernerklæring"
+  },
+  "updateCheck": {
+    "message": "Varsle om nye versjoner"
+  },
+  "updateHint": {
+    "message": "Sjekker GitHub én gang om dagen. Ingenting om deg eller vennene dine sendes."
+  },
+  "updateAvailable": {
+    "message": "Versjon $1 er tilgjengelig."
+  },
+  "updateHow": {
+    "message": "Last den ned, erstatt innholdet i utvidelsens mappe, og trykk på Last inn på nytt."
+  },
+  "download": {
+    "message": "Last ned"
+  },
+  "reload": {
+    "message": "Last inn på nytt"
   }
 }

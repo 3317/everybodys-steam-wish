@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "개인정보 처리방침"
+  },
+  "updateCheck": {
+    "message": "새 버전 알림"
+  },
+  "updateHint": {
+    "message": "하루에 한 번 GitHub를 확인합니다. 나와 친구에 관한 정보는 보내지 않습니다."
+  },
+  "updateAvailable": {
+    "message": "새 버전 $1이(가) 있습니다."
+  },
+  "updateHow": {
+    "message": "다운로드하여 확장 프로그램 폴더의 내용을 교체한 뒤 '새로고침'을 누르세요."
+  },
+  "download": {
+    "message": "다운로드"
+  },
+  "reload": {
+    "message": "새로고침"
   }
 }

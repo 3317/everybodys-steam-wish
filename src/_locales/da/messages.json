@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Privatlivspolitik"
+  },
+  "updateCheck": {
+    "message": "Giv besked om nye versioner"
+  },
+  "updateHint": {
+    "message": "Tjekker GitHub én gang om dagen. Intet om dig eller dine venner sendes."
+  },
+  "updateAvailable": {
+    "message": "Version $1 er tilgængelig."
+  },
+  "updateHow": {
+    "message": "Download den, erstat indholdet af udvidelsens mappe, og tryk på Genindlæs."
+  },
+  "download": {
+    "message": "Download"
+  },
+  "reload": {
+    "message": "Genindlæs"
   }
 }

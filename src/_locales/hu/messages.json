@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Adatvédelmi irányelvek"
+  },
+  "updateCheck": {
+    "message": "Értesítés az új verziókról"
+  },
+  "updateHint": {
+    "message": "Naponta egyszer ellenőrzi a GitHubot. Rólad vagy a barátaidról semmit sem küld."
+  },
+  "updateAvailable": {
+    "message": "Elérhető a(z) $1 verzió."
+  },
+  "updateHow": {
+    "message": "Töltsd le, cseréld le a bővítmény mappájának tartalmát, majd nyomd meg az Újratöltés gombot."
+  },
+  "download": {
+    "message": "Letöltés"
+  },
+  "reload": {
+    "message": "Újratöltés"
   }
 }

@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Politica de confidențialitate"
+  },
+  "updateCheck": {
+    "message": "Anunță-mă despre versiuni noi"
+  },
+  "updateHint": {
+    "message": "Verifică GitHub o dată pe zi. Nu se trimite nimic despre tine sau prietenii tăi."
+  },
+  "updateAvailable": {
+    "message": "Versiunea $1 este disponibilă."
+  },
+  "updateHow": {
+    "message": "Descarc-o, înlocuiește conținutul folderului extensiei, apoi apasă Reîncarcă."
+  },
+  "download": {
+    "message": "Descarcă"
+  },
+  "reload": {
+    "message": "Reîncarcă"
   }
 }

@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Tietosuojakäytäntö"
+  },
+  "updateCheck": {
+    "message": "Ilmoita uusista versioista"
+  },
+  "updateHint": {
+    "message": "Tarkistaa GitHubin kerran päivässä. Sinusta tai kavereistasi ei lähetetä mitään."
+  },
+  "updateAvailable": {
+    "message": "Versio $1 on saatavilla."
+  },
+  "updateHow": {
+    "message": "Lataa se, korvaa laajennuksen kansion sisältö ja paina Lataa uudelleen."
+  },
+  "download": {
+    "message": "Lataa"
+  },
+  "reload": {
+    "message": "Lataa uudelleen"
   }
 }

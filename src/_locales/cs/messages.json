@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Zásady ochrany soukromí"
+  },
+  "updateCheck": {
+    "message": "Upozorňovat na nové verze"
+  },
+  "updateHint": {
+    "message": "Jednou denně zkontroluje GitHub. O vás ani vašich přátelích se nic neposílá."
+  },
+  "updateAvailable": {
+    "message": "K dispozici je verze $1."
+  },
+  "updateHow": {
+    "message": "Stáhněte ji, nahraďte obsah složky rozšíření a stiskněte Načíst znovu."
+  },
+  "download": {
+    "message": "Stáhnout"
+  },
+  "reload": {
+    "message": "Načíst znovu"
   }
 }

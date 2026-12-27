@@ -3,6 +3,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import { aggregate, view } from '../src/lib/aggregate.js';
 import { accountToSteamId, matchFamily, normalizeGroupUrl, normalizeProfile, parseOwnedGames, parseSelfId, parseStoreItem, parseWishlistPage } from '../src/lib/parse.js';
+import { isNewer } from '../src/lib/update.js';
 import { LOCALES, matchLocale } from '../src/lib/i18n.js';
 
 const A = '76561190000000001', B = '76561190000000002', C = '76561190000000003';
@@ -101,4 +102,11 @@ test('every language has every text, with the same placeholders', () => {
 test('picks the closest language', () => {
   const cases = { ja: 'ja', 'en-GB': 'en', 'pt-BR': 'pt_BR', pt: 'pt_PT', 'es-MX': 'es_419', es: 'es', 'zh-Hant-HK': 'zh_TW', 'zh-CN': 'zh_CN', nb: 'no', eo: 'en' };
   for (const [tag, code] of Object.entries(cases)) assert.equal(matchLocale(tag), code, tag);
+});
+
+test('compares versions by number', () => {
+  assert.ok(isNewer('1.10.0', '1.9.0'));
+  assert.ok(isNewer('1.1', '1.0.9'));
+  assert.ok(!isNewer('1.1.0', '1.1'));
+  assert.ok(!isNewer('1.0.0', '1.1.0'));
 });

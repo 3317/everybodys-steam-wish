@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Informativa sulla privacy"
+  },
+  "updateCheck": {
+    "message": "Avvisami delle nuove versioni"
+  },
+  "updateHint": {
+    "message": "Controlla GitHub una volta al giorno. Non viene inviato nulla su di te o sui tuoi amici."
+  },
+  "updateAvailable": {
+    "message": "È disponibile la versione $1."
+  },
+  "updateHow": {
+    "message": "Scaricala, sostituisci il contenuto della cartella dell'estensione e premi Ricarica."
+  },
+  "download": {
+    "message": "Scarica"
+  },
+  "reload": {
+    "message": "Ricarica"
   }
 }

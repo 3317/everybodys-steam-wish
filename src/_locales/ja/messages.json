@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "プライバシーポリシー"
+  },
+  "updateCheck": {
+    "message": "新しい版を知らせる"
+  },
+  "updateHint": {
+    "message": "1日1回GitHubで確認します。あなたやフレンドの情報は送りません。"
+  },
+  "updateAvailable": {
+    "message": "新しい版 $1 があります。"
+  },
+  "updateHow": {
+    "message": "ダウンロードして拡張機能のフォルダーの中身を入れ替え、「再読み込み」を押してください。"
+  },
+  "download": {
+    "message": "ダウンロード"
+  },
+  "reload": {
+    "message": "再読み込み"
   }
 }

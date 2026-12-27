@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Política de privacidade"
+  },
+  "updateCheck": {
+    "message": "Avisar sobre novas versões"
+  },
+  "updateHint": {
+    "message": "Consulta o GitHub uma vez por dia. Nada sobre ti ou os teus amigos é enviado."
+  },
+  "updateAvailable": {
+    "message": "A versão $1 está disponível."
+  },
+  "updateHow": {
+    "message": "Transfere-a, substitui o conteúdo da pasta da extensão e prime Recarregar."
+  },
+  "download": {
+    "message": "Transferir"
+  },
+  "reload": {
+    "message": "Recarregar"
   }
 }

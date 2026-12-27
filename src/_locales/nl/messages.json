@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Privacybeleid"
+  },
+  "updateCheck": {
+    "message": "Nieuwe versies melden"
+  },
+  "updateHint": {
+    "message": "Controleert GitHub één keer per dag. Er wordt niets over jou of je vrienden verstuurd."
+  },
+  "updateAvailable": {
+    "message": "Versie $1 is beschikbaar."
+  },
+  "updateHow": {
+    "message": "Download deze, vervang de inhoud van de extensiemap en druk op Herladen."
+  },
+  "download": {
+    "message": "Downloaden"
+  },
+  "reload": {
+    "message": "Herladen"
   }
 }

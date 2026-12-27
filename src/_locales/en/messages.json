@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Privacy policy"
+  },
+  "updateCheck": {
+    "message": "Tell me about new versions"
+  },
+  "updateHint": {
+    "message": "Checks GitHub once a day. Nothing about you or your friends is sent."
+  },
+  "updateAvailable": {
+    "message": "Version $1 is available."
+  },
+  "updateHow": {
+    "message": "Download it, replace the contents of the extension's folder, then press Reload."
+  },
+  "download": {
+    "message": "Download"
+  },
+  "reload": {
+    "message": "Reload"
   }
 }

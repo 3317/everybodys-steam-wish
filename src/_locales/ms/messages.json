@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Dasar privasi"
+  },
+  "updateCheck": {
+    "message": "Maklumkan versi baharu"
+  },
+  "updateHint": {
+    "message": "Menyemak GitHub sekali sehari. Tiada maklumat tentang anda atau rakan anda dihantar."
+  },
+  "updateAvailable": {
+    "message": "Versi $1 tersedia."
+  },
+  "updateHow": {
+    "message": "Muat turun, gantikan kandungan folder sambungan, kemudian tekan Muat semula."
+  },
+  "download": {
+    "message": "Muat turun"
+  },
+  "reload": {
+    "message": "Muat semula"
   }
 }

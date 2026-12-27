@@ -274,5 +274,23 @@
   },
   "privacyPolicy": {
     "message": "Gizlilik politikası"
+  },
+  "updateCheck": {
+    "message": "Yeni sürümleri bildir"
+  },
+  "updateHint": {
+    "message": "Günde bir kez GitHub'ı denetler. Siz veya arkadaşlarınız hakkında hiçbir şey gönderilmez."
+  },
+  "updateAvailable": {
+    "message": "$1 sürümü hazır."
+  },
+  "updateHow": {
+    "message": "İndirin, uzantı klasörünün içeriğini değiştirin ve Yeniden yükle'ye basın."
+  },
+  "download": {
+    "message": "İndir"
+  },
+  "reload": {
+    "message": "Yeniden yükle"
   }
 }

@@ -5,7 +5,8 @@
 ## 日本語
 
 - 開発者のサーバーはありません。開発者や第三者にデータを送信しません。解析・広告もありません。
-- 通信先はSteamだけです（steamcommunity.com、store.steampowered.com、api.steampowered.com、画像用のsteamstatic.com）。
+- フレンドなどの情報の通信先はSteamだけです（steamcommunity.com、store.steampowered.com、api.steampowered.com、画像用のsteamstatic.com）。
+- zipから入れた場合は、新しい版があるかを1日1回GitHub（api.github.com）で確認します。利用者やフレンドの情報は送りません（通信の性質上、IPアドレスなどはGitHubに伝わります）。設定でオフにできます。ストアから入れた場合は行いません。
 - 初回に内容を説明する画面を出し、同意するまで何も読み取りません。
 - 利用者がボタンを押したときだけ、フレンドリスト、ファミリー（公式のファミリー管理ページに表示される名前とアイコンのみ）、参加グループ、グループの公開メンバー、選んだ人のウィッシュリスト、自分とファミリーのライブラリ（ライブラリを非表示にする絞り込みを使うときだけ）、ゲーム情報を読み取ります。集計済みの画面を開いたり、言語・リージョン・タブを変えたりしたときは、足りないゲーム情報と、オンにした絞り込みに必要なライブラリだけを自動で補います。
 - ブラウザに既にあるSteamのログイン状態を使うのは、フレンドリスト、ファミリー、参加グループ、自分とファミリーのライブラリ、「ログイン状態で読み込む」の5つだけです。パスワード、Cookieの値、トークンは読み取りません。
@@ -22,7 +23,8 @@
 ## English
 
 - There is no developer server. Nothing is sent to the developer or third parties. No analytics or ads.
-- The extension contacts Steam only (steamcommunity.com, store.steampowered.com, api.steampowered.com, and steamstatic.com for images).
+- Information about you and your friends goes to Steam only (steamcommunity.com, store.steampowered.com, api.steampowered.com, and steamstatic.com for images).
+- If installed from the zip, the extension checks GitHub (api.github.com) for a new version once a day. Nothing about you or your friends is sent, though GitHub sees your IP address as with any connection. You can turn this off in the settings. Store installs never do this.
 - A notice explains this on first use, and nothing is read until you agree.
 - Only when you press a button does it read your friends list, your family (only the names and avatars shown on Steam’s own family page), your groups, a group's public members, the wishlists of people you chose, the games you and your family own (only when you use the filters that hide libraries), and game details. When you open the page with saved results, or change the language, region or tab, it fills in only the game details that are missing and the libraries needed by filters you turned on.
 - Your existing Steam sign-in is used for five things only: your friends list, your family, your groups, the games you and your family own, and “Read while signed in”. Passwords, cookie values and tokens are never read.
