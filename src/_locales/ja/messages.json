@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "みんなのSteamウィッシュリスト"
+  },
+  "extDesc": {
+    "message": "フレンド・ファミリー・グループのSteamウィッシュリストをまとめて、みんなが欲しいゲームを人数順に表示します。Valve非公式。"
+  },
+  "panel": {
+    "message": "左パネルの表示／非表示"
+  },
+  "loadFriends": {
+    "message": "フレンドリストを読み込む"
+  },
+  "signInHint": {
+    "message": "先にこのブラウザでSteamコミュニティにログインしてください。"
+  },
+  "importFamily": {
+    "message": "Steamファミリーをインポート"
+  },
+  "importHint": {
+    "message": "Steamのファミリー管理ページを別のタブで開き、メンバーをフレンドリストと照合して閉じます。"
+  },
+  "addToFamily": {
+    "message": "ファミリーメンバーを追加"
+  },
+  "loadGroups": {
+    "message": "参加グループを読み込む"
+  },
+  "groupUrl": {
+    "message": "またはグループのURL"
+  },
+  "chooseGroup": {
+    "message": "グループを選択"
+  },
+  "showMembers": {
+    "message": "メンバーを表示"
+  },
+  "groupMore": {
+    "message": "最初の$1人だけを表示しています。"
+  },
+  "addPeople": {
+    "message": "追加した人"
+  },
+  "addHint": {
+    "message": "追加した人は、フレンドリストの一番下に表示されます。"
+  },
+  "addPlaceholder": {
+    "message": "プロフィールURL、SteamID、フレンドコード（1行に1人）"
+  },
+  "self": {
+    "message": "$1（自分）"
+  },
+  "run": {
+    "message": "$1人のウィッシュリストを集計"
+  },
+  "tooMany": {
+    "message": "一度に集計できるのは$1人までです。"
+  },
+  "search": {
+    "message": "ゲーム名で絞り込む"
+  },
+  "sort": {
+    "message": "並べ替え"
+  },
+  "sort_wanted": {
+    "message": "ウィッシュリスト登録が多い順"
+  },
+  "sort_discount": {
+    "message": "割引率が高い順"
+  },
+  "sort_price": {
+    "message": "価格が安い順"
+  },
+  "sort_review": {
+    "message": "評価が高い順"
+  },
+  "sort_release": {
+    "message": "発売日が新しい順"
+  },
+  "sort_name": {
+    "message": "名前順"
+  },
+  "minN": {
+    "message": "$1人以上"
+  },
+  "released": {
+    "message": "発売済み"
+  },
+  "hideOwn": {
+    "message": "自分のライブラリを非表示"
+  },
+  "hideFamily": {
+    "message": "ファミリーのライブラリを非表示"
+  },
+  "region": {
+    "message": "リージョン"
+  },
+  "theme": {
+    "message": "テーマ"
+  },
+  "light": {
+    "message": "ライト"
+  },
+  "dark": {
+    "message": "ダーク"
+  },
+  "showAdult": {
+    "message": "成人指定のゲームを表示"
+  },
+  "startTab": {
+    "message": "起動時に開くタブ"
+  },
+  "lastTab": {
+    "message": "前回のタブ"
+  },
+  "secDisplay": {
+    "message": "表示"
+  },
+  "secStore": {
+    "message": "ストア"
+  },
+  "secData": {
+    "message": "保存データ"
+  },
+  "erase": {
+    "message": "保存データをすべて消去"
+  },
+  "eraseConfirm": {
+    "message": "もう一度押すと消去します"
+  },
+  "bundle": {
+    "message": "バンドル: $1"
+  },
+  "reviews": {
+    "message": "$1%（$2件）"
+  },
+  "emptyTitle": {
+    "message": "誰のウィッシュリストを見ますか？"
+  },
+  "emptyBody": {
+    "message": "人を選んで、ウィッシュリストを集計してください。"
+  },
+  "noMatch": {
+    "message": "条件に合うゲームはありません。"
+  },
+  "progressGames": {
+    "message": "ゲーム: $1 / $2"
+  },
+  "summary": {
+    "message": "$1人分・$2本を集計"
+  },
+  "topOnly": {
+    "message": "上位$1本を表示"
+  },
+  "pricesAsOf": {
+    "message": "価格は$1時点"
+  },
+  "hiddenByLibrary": {
+    "message": "ライブラリにある$1本を非表示"
+  },
+  "libraryUnreadable": {
+    "message": "ライブラリが空か非公開のため、非表示にできていません: $1"
+  },
+  "privateLists": {
+    "message": "非公開またはフレンドのみのウィッシュリスト: $1人"
+  },
+  "readSignedIn": {
+    "message": "ログイン状態で読み込む（$1人）"
+  },
+  "readSignedInNote": {
+    "message": "自分のSteamログインを使い、自分に公開されているウィッシュリストだけを1人ずつ開きます。"
+  },
+  "about": {
+    "message": "非公式ツールです。Valve CorporationおよびSteamとの提携・承認はありません。価格はSteamストアで確認してください。データはこのブラウザ内だけに保存されます。"
+  },
+  "needPermission": {
+    "message": "Steamのサイトを読み取る許可が必要です。"
+  },
+  "allow": {
+    "message": "許可する"
+  },
+  "errSignedOut": {
+    "message": "Steamにログインしていません。ログインしてからもう一度お試しください。"
+  },
+  "errBusy": {
+    "message": "Steamから一時的に制限されたため止めました。読み込んだ分は残っています。数分待って同じボタンを押すと、続きから再開します。"
+  },
+  "errNetwork": {
+    "message": "Steamから読み込めませんでした。接続を確認して、もう一度お試しください。"
+  },
+  "errNotFound": {
+    "message": "見つかりませんでした: $1"
+  },
+  "errChanged": {
+    "message": "Steamのページ構成が変わったため読み取れませんでした。拡張機能の更新が必要です。"
+  },
+  "errNoFamily": {
+    "message": "ファミリーメンバーが見つかりませんでした。開いたタブに表示されているか確認するか、設定からメンバーを追加してください。"
+  },
+  "familyUnmatched": {
+    "message": "フレンドリストにいないファミリーメンバー: $1。設定から追加してください。"
+  },
+  "friends": {
+    "message": "フレンド"
+  },
+  "family": {
+    "message": "ファミリー"
+  },
+  "groups": {
+    "message": "グループ"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "language": {
+    "message": "言語"
+  },
+  "onSale": {
+    "message": "セール中"
+  },
+  "free": {
+    "message": "無料"
+  },
+  "comingSoon": {
+    "message": "近日登場"
+  },
+  "private": {
+    "message": "非公開"
+  },
+  "add": {
+    "message": "追加"
+  },
+  "remove": {
+    "message": "削除"
+  },
+  "selectAll": {
+    "message": "すべて選択"
+  },
+  "selectNone": {
+    "message": "全選択解除"
+  },
+  "auto": {
+    "message": "自動"
+  },
+  "signIn": {
+    "message": "ログイン"
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "wanted": {
+    "message": "$1人がウィッシュリストに登録"
+  },
+  "progressWishlists": {
+    "message": "ウィッシュリスト: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "ライブラリ: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "はじめる前に"
+  },
+  "consentRead": {
+    "message": "使うときにSteamから読み取るもの: フレンドリスト、ファミリー、グループ、選んだ人のウィッシュリスト、ライブラリ（非表示にするときだけ）、ゲーム情報。"
+  },
+  "consentSend": {
+    "message": "それらの人のSteamIDを、Steamにだけ送ります。必要な場面では、あなたのSteamログインを使います。開発者や第三者には何も送りません。"
+  },
+  "consentStore": {
+    "message": "結果は次回も表示できるよう、このブラウザ内に保存します。設定からいつでも消去できます。"
+  },
+  "agree": {
+    "message": "同意してはじめる"
+  },
+  "privacyPolicy": {
+    "message": "プライバシーポリシー"
+  }
+}

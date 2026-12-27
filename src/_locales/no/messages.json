@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Samler Steam-ønskelistene til vennene dine, familien og gruppene. Uoffisiell, ikke tilknyttet Valve."
+  },
+  "panel": {
+    "message": "Vis eller skjul sidepanelet"
+  },
+  "loadFriends": {
+    "message": "Last inn venneliste"
+  },
+  "signInHint": {
+    "message": "Logg først inn på Steam-samfunnet i denne nettleseren."
+  },
+  "importFamily": {
+    "message": "Importer Steam-familie"
+  },
+  "importHint": {
+    "message": "Åpner Steams familieside i en annen fane, sammenligner medlemmene med vennelisten din og lukker den igjen."
+  },
+  "addToFamily": {
+    "message": "Legg til et familiemedlem"
+  },
+  "loadGroups": {
+    "message": "Last inn gruppene mine"
+  },
+  "groupUrl": {
+    "message": "eller en gruppe-URL"
+  },
+  "chooseGroup": {
+    "message": "Velg en gruppe"
+  },
+  "showMembers": {
+    "message": "Vis medlemmer"
+  },
+  "groupMore": {
+    "message": "Viser bare de første $1 medlemmene."
+  },
+  "addPeople": {
+    "message": "Personer lagt til"
+  },
+  "addHint": {
+    "message": "Personer du legger til, vises nederst på vennelisten."
+  },
+  "addPlaceholder": {
+    "message": "Profil-URL, SteamID eller vennekode (én per linje)"
+  },
+  "self": {
+    "message": "$1 (deg)"
+  },
+  "run": {
+    "message": "Samle ønskelister ($1)"
+  },
+  "tooMany": {
+    "message": "Velg høyst $1 personer om gangen."
+  },
+  "search": {
+    "message": "Filtrer etter spillnavn"
+  },
+  "sort": {
+    "message": "Sorter etter"
+  },
+  "sort_wanted": {
+    "message": "Mest ønsket"
+  },
+  "sort_discount": {
+    "message": "Størst rabatt"
+  },
+  "sort_price": {
+    "message": "Lavest pris"
+  },
+  "sort_review": {
+    "message": "Best anmeldt"
+  },
+  "sort_release": {
+    "message": "Nyeste utgivelse"
+  },
+  "sort_name": {
+    "message": "Navn"
+  },
+  "minN": {
+    "message": "$1 eller flere"
+  },
+  "released": {
+    "message": "Utgitt"
+  },
+  "hideOwn": {
+    "message": "Skjul biblioteket mitt"
+  },
+  "hideFamily": {
+    "message": "Skjul familiebiblioteket"
+  },
+  "region": {
+    "message": "Region"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "light": {
+    "message": "Lyst"
+  },
+  "dark": {
+    "message": "Mørkt"
+  },
+  "showAdult": {
+    "message": "Vis spill kun for voksne"
+  },
+  "startTab": {
+    "message": "Fane ved start"
+  },
+  "lastTab": {
+    "message": "Sist brukt"
+  },
+  "secDisplay": {
+    "message": "Visning"
+  },
+  "secStore": {
+    "message": "Butikk"
+  },
+  "secData": {
+    "message": "Lagrede data"
+  },
+  "erase": {
+    "message": "Slett lagrede data"
+  },
+  "eraseConfirm": {
+    "message": "Trykk igjen for å slette"
+  },
+  "bundle": {
+    "message": "Pakke: $1"
+  },
+  "reviews": {
+    "message": "$1 % positive ($2)"
+  },
+  "emptyTitle": {
+    "message": "Hvem sine ønskelister vil du se?"
+  },
+  "emptyBody": {
+    "message": "Velg personer, og samle deretter ønskelistene deres."
+  },
+  "noMatch": {
+    "message": "Ingen spill passer til disse filtrene."
+  },
+  "progressGames": {
+    "message": "Spill: $1 / $2"
+  },
+  "summary": {
+    "message": "Ønskelister: $1 · Spill: $2"
+  },
+  "topOnly": {
+    "message": "Viser de første $1"
+  },
+  "pricesAsOf": {
+    "message": "Priser per $1"
+  },
+  "hiddenByLibrary": {
+    "message": "Skjult fordi de er i biblioteket: $1"
+  },
+  "libraryUnreadable": {
+    "message": "Biblioteket er tomt eller privat og derfor ikke skjult: $1"
+  },
+  "privateLists": {
+    "message": "Private ønskelister eller kun for venner: $1"
+  },
+  "readSignedIn": {
+    "message": "Les som innlogget ($1)"
+  },
+  "readSignedInNote": {
+    "message": "Bruker Steam-innloggingen din til å åpne ønskelistene som er delt med deg, én om gangen."
+  },
+  "about": {
+    "message": "Uoffisielt verktøy, ikke tilknyttet eller godkjent av Valve Corporation eller Steam. Sjekk priser i Steam-butikken. Data blir værende i denne nettleseren."
+  },
+  "needPermission": {
+    "message": "Denne siden trenger tillatelse til å lese Steams nettsteder."
+  },
+  "allow": {
+    "message": "Tillat"
+  },
+  "errSignedOut": {
+    "message": "Du er ikke logget inn på Steam. Logg inn og prøv igjen."
+  },
+  "errBusy": {
+    "message": "Steam begrenser antall forespørsler, så dette ble stoppet. Det som er lest, er beholdt. Vent noen minutter, og trykk på samme knapp for å fortsette."
+  },
+  "errNetwork": {
+    "message": "Kunne ikke lese fra Steam. Sjekk tilkoblingen og prøv igjen."
+  },
+  "errNotFound": {
+    "message": "Ikke funnet: $1"
+  },
+  "errChanged": {
+    "message": "Steams sideoppsett er endret. Denne utvidelsen må oppdateres."
+  },
+  "errNoFamily": {
+    "message": "Fant ingen familiemedlemmer. Sjekk om den åpne fanen viser familien din, eller legg til medlemmer i innstillingene."
+  },
+  "familyUnmatched": {
+    "message": "Ikke på vennelisten din: $1. Legg dem til i innstillingene."
+  },
+  "friends": {
+    "message": "Venner"
+  },
+  "family": {
+    "message": "Familie"
+  },
+  "groups": {
+    "message": "Grupper"
+  },
+  "settings": {
+    "message": "Innstillinger"
+  },
+  "language": {
+    "message": "Språk"
+  },
+  "onSale": {
+    "message": "På salg"
+  },
+  "free": {
+    "message": "Gratis"
+  },
+  "comingSoon": {
+    "message": "Kommer snart"
+  },
+  "private": {
+    "message": "Privat"
+  },
+  "add": {
+    "message": "Legg til"
+  },
+  "remove": {
+    "message": "Fjern"
+  },
+  "selectAll": {
+    "message": "Velg alle"
+  },
+  "selectNone": {
+    "message": "Fjern alle valg"
+  },
+  "auto": {
+    "message": "Automatisk"
+  },
+  "signIn": {
+    "message": "Logg inn"
+  },
+  "stop": {
+    "message": "Stopp"
+  },
+  "wanted": {
+    "message": "Ønskeliste: $1"
+  },
+  "progressWishlists": {
+    "message": "Ønskeliste: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Bibliotek: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Før du starter"
+  },
+  "consentRead": {
+    "message": "Leser fra Steam når du bruker den: vennelisten din, familien og gruppene, ønskelistene til personene du velger, biblioteker (bare når du skjuler dem) og spillinformasjon."
+  },
+  "consentSend": {
+    "message": "Sender SteamID-ene til disse personene kun til Steam. Steam-innloggingen din brukes der det trengs. Ingenting sendes til utvikleren eller andre."
+  },
+  "consentStore": {
+    "message": "Lagrer resultatene i denne nettleseren til neste gang. Du kan slette dem i innstillingene."
+  },
+  "agree": {
+    "message": "Godta og start"
+  },
+  "privacyPolicy": {
+    "message": "Personvernerklæring"
+  }
+}

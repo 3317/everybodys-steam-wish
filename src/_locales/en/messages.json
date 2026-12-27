@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Totals up the Steam wishlists of your friends, family and groups. Unofficial; not affiliated with Valve."
+  },
+  "panel": {
+    "message": "Show or hide the side panel"
+  },
+  "loadFriends": {
+    "message": "Load friends list"
+  },
+  "signInHint": {
+    "message": "Sign in to the Steam Community in this browser first."
+  },
+  "importFamily": {
+    "message": "Import Steam Family"
+  },
+  "importHint": {
+    "message": "Opens Steam's family page in another tab, matches the members to your friends list, then closes it."
+  },
+  "addToFamily": {
+    "message": "Add a family member"
+  },
+  "loadGroups": {
+    "message": "Load my groups"
+  },
+  "groupUrl": {
+    "message": "or a group URL"
+  },
+  "chooseGroup": {
+    "message": "Choose a group"
+  },
+  "showMembers": {
+    "message": "Show members"
+  },
+  "groupMore": {
+    "message": "Showing the first $1 members only."
+  },
+  "addPeople": {
+    "message": "Added people"
+  },
+  "addHint": {
+    "message": "Added people appear at the bottom of the friends list."
+  },
+  "addPlaceholder": {
+    "message": "Profile URL, SteamID or friend code (one per line)"
+  },
+  "self": {
+    "message": "$1 (you)"
+  },
+  "run": {
+    "message": "Total up wishlists ($1)"
+  },
+  "tooMany": {
+    "message": "Choose $1 people or fewer at a time."
+  },
+  "search": {
+    "message": "Filter by game name"
+  },
+  "sort": {
+    "message": "Sort by"
+  },
+  "sort_wanted": {
+    "message": "Most wishlisted"
+  },
+  "sort_discount": {
+    "message": "Biggest discount"
+  },
+  "sort_price": {
+    "message": "Lowest price"
+  },
+  "sort_review": {
+    "message": "Best reviewed"
+  },
+  "sort_release": {
+    "message": "Newest release"
+  },
+  "sort_name": {
+    "message": "Name"
+  },
+  "minN": {
+    "message": "$1 or more"
+  },
+  "released": {
+    "message": "Released"
+  },
+  "hideOwn": {
+    "message": "Hide my library"
+  },
+  "hideFamily": {
+    "message": "Hide the family library"
+  },
+  "region": {
+    "message": "Region"
+  },
+  "theme": {
+    "message": "Theme"
+  },
+  "light": {
+    "message": "Light"
+  },
+  "dark": {
+    "message": "Dark"
+  },
+  "showAdult": {
+    "message": "Show adult-only games"
+  },
+  "startTab": {
+    "message": "Tab shown at start"
+  },
+  "lastTab": {
+    "message": "Last used"
+  },
+  "secDisplay": {
+    "message": "Display"
+  },
+  "secStore": {
+    "message": "Store"
+  },
+  "secData": {
+    "message": "Saved data"
+  },
+  "erase": {
+    "message": "Erase saved data"
+  },
+  "eraseConfirm": {
+    "message": "Press again to erase"
+  },
+  "bundle": {
+    "message": "Bundle: $1"
+  },
+  "reviews": {
+    "message": "$1% positive ($2)"
+  },
+  "emptyTitle": {
+    "message": "Whose wishlists would you like to see?"
+  },
+  "emptyBody": {
+    "message": "Choose people, then total up their wishlists."
+  },
+  "noMatch": {
+    "message": "No games match these filters."
+  },
+  "progressGames": {
+    "message": "Games: $1 / $2"
+  },
+  "summary": {
+    "message": "Wishlists: $1 · Games: $2"
+  },
+  "topOnly": {
+    "message": "Showing the top $1"
+  },
+  "pricesAsOf": {
+    "message": "Prices as of $1"
+  },
+  "hiddenByLibrary": {
+    "message": "Hidden by library: $1"
+  },
+  "libraryUnreadable": {
+    "message": "Library empty or private, so not hidden: $1"
+  },
+  "privateLists": {
+    "message": "Private or friends-only wishlists: $1"
+  },
+  "readSignedIn": {
+    "message": "Read while signed in ($1)"
+  },
+  "readSignedInNote": {
+    "message": "Uses your Steam sign-in to open, one at a time, only the wishlists shared with you."
+  },
+  "about": {
+    "message": "Unofficial tool, not affiliated with or endorsed by Valve Corporation or Steam. Check prices on the Steam Store. Data stays in this browser."
+  },
+  "needPermission": {
+    "message": "This page needs permission to read Steam's sites."
+  },
+  "allow": {
+    "message": "Allow"
+  },
+  "errSignedOut": {
+    "message": "You are not signed in to Steam. Sign in, then try again."
+  },
+  "errBusy": {
+    "message": "Steam is limiting requests, so this stopped. What was read so far is kept. Wait a few minutes, then press the same button to continue."
+  },
+  "errNetwork": {
+    "message": "Could not read from Steam. Check your connection and try again."
+  },
+  "errNotFound": {
+    "message": "Not found: $1"
+  },
+  "errChanged": {
+    "message": "Steam's page layout has changed. This extension needs an update."
+  },
+  "errNoFamily": {
+    "message": "No family members were found. Check whether the opened tab shows your family, or add members in the settings."
+  },
+  "familyUnmatched": {
+    "message": "Not in your friends list: $1. Add them in the settings."
+  },
+  "friends": {
+    "message": "Friends"
+  },
+  "family": {
+    "message": "Family"
+  },
+  "groups": {
+    "message": "Groups"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "language": {
+    "message": "Language"
+  },
+  "onSale": {
+    "message": "On Sale"
+  },
+  "free": {
+    "message": "Free"
+  },
+  "comingSoon": {
+    "message": "Coming Soon"
+  },
+  "private": {
+    "message": "Private"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "remove": {
+    "message": "Remove"
+  },
+  "selectAll": {
+    "message": "Select all"
+  },
+  "selectNone": {
+    "message": "Deselect all"
+  },
+  "auto": {
+    "message": "Auto"
+  },
+  "signIn": {
+    "message": "Sign in"
+  },
+  "stop": {
+    "message": "Stop"
+  },
+  "wanted": {
+    "message": "Wishlist: $1"
+  },
+  "progressWishlists": {
+    "message": "Wishlist: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Library: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Before you start"
+  },
+  "consentRead": {
+    "message": "Reads from Steam when you use it: your friends list, family and groups, the wishlists of people you choose, libraries (only when you hide them), and game information."
+  },
+  "consentSend": {
+    "message": "Sends the SteamIDs of those people to Steam only. Your Steam sign-in is used where needed. Nothing goes to the developer or anyone else."
+  },
+  "consentStore": {
+    "message": "Keeps the results in this browser so they appear next time. You can erase them in the settings."
+  },
+  "agree": {
+    "message": "Agree and start"
+  },
+  "privacyPolicy": {
+    "message": "Privacy policy"
+  }
+}

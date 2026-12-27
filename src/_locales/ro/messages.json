@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Reunește listele de dorințe Steam ale prietenilor, familiei și grupurilor. Neoficial, neafiliat cu Valve."
+  },
+  "panel": {
+    "message": "Afișează sau ascunde panoul lateral"
+  },
+  "loadFriends": {
+    "message": "Încarcă lista de prieteni"
+  },
+  "signInHint": {
+    "message": "Conectează-te mai întâi la Comunitatea Steam în acest browser."
+  },
+  "importFamily": {
+    "message": "Importă familia Steam"
+  },
+  "importHint": {
+    "message": "Deschide pagina de familie Steam în altă filă, compară membrii cu lista ta de prieteni, apoi o închide."
+  },
+  "addToFamily": {
+    "message": "Adaugă un membru al familiei"
+  },
+  "loadGroups": {
+    "message": "Încarcă grupurile mele"
+  },
+  "groupUrl": {
+    "message": "sau adresa URL a unui grup"
+  },
+  "chooseGroup": {
+    "message": "Alege un grup"
+  },
+  "showMembers": {
+    "message": "Afișează membrii"
+  },
+  "groupMore": {
+    "message": "Se afișează doar primii $1 membri."
+  },
+  "addPeople": {
+    "message": "Persoane adăugate"
+  },
+  "addHint": {
+    "message": "Persoanele adăugate apar la finalul listei de prieteni."
+  },
+  "addPlaceholder": {
+    "message": "URL de profil, SteamID sau cod de prieten (câte unul pe rând)"
+  },
+  "self": {
+    "message": "$1 (tu)"
+  },
+  "run": {
+    "message": "Reunește listele de dorințe ($1)"
+  },
+  "tooMany": {
+    "message": "Numărul maxim de persoane odată: $1."
+  },
+  "search": {
+    "message": "Filtrează după numele jocului"
+  },
+  "sort": {
+    "message": "Sortează după"
+  },
+  "sort_wanted": {
+    "message": "Cele mai dorite"
+  },
+  "sort_discount": {
+    "message": "Cea mai mare reducere"
+  },
+  "sort_price": {
+    "message": "Cel mai mic preț"
+  },
+  "sort_review": {
+    "message": "Cele mai bune recenzii"
+  },
+  "sort_release": {
+    "message": "Cele mai noi"
+  },
+  "sort_name": {
+    "message": "Nume"
+  },
+  "minN": {
+    "message": "$1 sau mai mulți"
+  },
+  "released": {
+    "message": "Lansate"
+  },
+  "hideOwn": {
+    "message": "Ascunde biblioteca mea"
+  },
+  "hideFamily": {
+    "message": "Ascunde biblioteca familiei"
+  },
+  "region": {
+    "message": "Regiune"
+  },
+  "theme": {
+    "message": "Temă"
+  },
+  "light": {
+    "message": "Luminoasă"
+  },
+  "dark": {
+    "message": "Întunecată"
+  },
+  "showAdult": {
+    "message": "Afișează jocurile exclusiv pentru adulți"
+  },
+  "startTab": {
+    "message": "Fila afișată la pornire"
+  },
+  "lastTab": {
+    "message": "Ultima folosită"
+  },
+  "secDisplay": {
+    "message": "Afișare"
+  },
+  "secStore": {
+    "message": "Magazin"
+  },
+  "secData": {
+    "message": "Date salvate"
+  },
+  "erase": {
+    "message": "Șterge datele salvate"
+  },
+  "eraseConfirm": {
+    "message": "Apasă din nou pentru a șterge"
+  },
+  "bundle": {
+    "message": "Pachet: $1"
+  },
+  "reviews": {
+    "message": "$1% pozitive ($2)"
+  },
+  "emptyTitle": {
+    "message": "Ale cui liste de dorințe vrei să le vezi?"
+  },
+  "emptyBody": {
+    "message": "Alege persoane, apoi reunește listele lor de dorințe."
+  },
+  "noMatch": {
+    "message": "Niciun joc nu corespunde acestor filtre."
+  },
+  "progressGames": {
+    "message": "Jocuri: $1 / $2"
+  },
+  "summary": {
+    "message": "Liste de dorințe: $1 · Jocuri: $2"
+  },
+  "topOnly": {
+    "message": "Se afișează primele $1"
+  },
+  "pricesAsOf": {
+    "message": "Prețuri la $1"
+  },
+  "hiddenByLibrary": {
+    "message": "Ascunse deoarece sunt în bibliotecă: $1"
+  },
+  "libraryUnreadable": {
+    "message": "Bibliotecă goală sau privată, deci neascunsă: $1"
+  },
+  "privateLists": {
+    "message": "Liste de dorințe private sau numai pentru prieteni: $1"
+  },
+  "readSignedIn": {
+    "message": "Citește fiind conectat ($1)"
+  },
+  "readSignedInNote": {
+    "message": "Folosește conectarea ta la Steam pentru a deschide, pe rând, doar listele de dorințe partajate cu tine."
+  },
+  "about": {
+    "message": "Instrument neoficial, neafiliat cu Valve Corporation sau Steam și neaprobat de acestea. Verifică prețurile în Magazinul Steam. Datele rămân în acest browser."
+  },
+  "needPermission": {
+    "message": "Pagina are nevoie de permisiunea de a citi site-urile Steam."
+  },
+  "allow": {
+    "message": "Permite"
+  },
+  "errSignedOut": {
+    "message": "Nu ești conectat la Steam. Conectează-te, apoi încearcă din nou."
+  },
+  "errBusy": {
+    "message": "Steam limitează cererile, așa că operațiunea s-a oprit. Ce s-a citit până acum este păstrat. Așteaptă câteva minute, apoi apasă același buton pentru a continua."
+  },
+  "errNetwork": {
+    "message": "Nu s-au putut citi datele de pe Steam. Verifică conexiunea și încearcă din nou."
+  },
+  "errNotFound": {
+    "message": "Nu a fost găsit: $1"
+  },
+  "errChanged": {
+    "message": "Structura paginilor Steam s-a schimbat. Extensia trebuie actualizată."
+  },
+  "errNoFamily": {
+    "message": "Nu s-au găsit membri ai familiei. Verifică dacă fila deschisă arată familia ta sau adaugă membri în setări."
+  },
+  "familyUnmatched": {
+    "message": "Nu sunt în lista ta de prieteni: $1. Adaugă-i în setări."
+  },
+  "friends": {
+    "message": "Prieteni"
+  },
+  "family": {
+    "message": "Familie"
+  },
+  "groups": {
+    "message": "Grupuri"
+  },
+  "settings": {
+    "message": "Setări"
+  },
+  "language": {
+    "message": "Limbă"
+  },
+  "onSale": {
+    "message": "La reducere"
+  },
+  "free": {
+    "message": "Gratuit"
+  },
+  "comingSoon": {
+    "message": "În curând"
+  },
+  "private": {
+    "message": "Privată"
+  },
+  "add": {
+    "message": "Adaugă"
+  },
+  "remove": {
+    "message": "Înlătură"
+  },
+  "selectAll": {
+    "message": "Selectează tot"
+  },
+  "selectNone": {
+    "message": "Deselectează tot"
+  },
+  "auto": {
+    "message": "Automată"
+  },
+  "signIn": {
+    "message": "Conectează-te"
+  },
+  "stop": {
+    "message": "Oprește"
+  },
+  "wanted": {
+    "message": "Lista de dorințe: $1"
+  },
+  "progressWishlists": {
+    "message": "Lista de dorințe: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Bibliotecă: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Înainte de a începe"
+  },
+  "consentRead": {
+    "message": "La utilizare, citește de pe Steam: lista ta de prieteni, familia și grupurile, listele de dorințe ale persoanelor alese, bibliotecile (doar când le ascunzi) și informații despre jocuri."
+  },
+  "consentSend": {
+    "message": "Trimite SteamID-urile acestor persoane numai către Steam. Conectarea ta la Steam este folosită unde este necesar. Nimic nu ajunge la dezvoltator sau la alții."
+  },
+  "consentStore": {
+    "message": "Păstrează rezultatele în acest browser pentru data viitoare. Le poți șterge din setări."
+  },
+  "agree": {
+    "message": "Accept și încep"
+  },
+  "privacyPolicy": {
+    "message": "Politica de confidențialitate"
+  }
+}

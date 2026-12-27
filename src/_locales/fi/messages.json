@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Kokoaa kavereidesi, perheesi ja ryhmiesi Steam-toivelistat. Epävirallinen, ei yhteyttä Valveen."
+  },
+  "panel": {
+    "message": "Näytä tai piilota sivupaneeli"
+  },
+  "loadFriends": {
+    "message": "Lataa kaverilista"
+  },
+  "signInHint": {
+    "message": "Kirjaudu ensin Steam-yhteisöön tässä selaimessa."
+  },
+  "importFamily": {
+    "message": "Tuo Steam-perhe"
+  },
+  "importHint": {
+    "message": "Avaa Steamin perhesivun toiseen välilehteen, vertaa jäseniä kaverilistaasi ja sulkee sivun."
+  },
+  "addToFamily": {
+    "message": "Lisää perheenjäsen"
+  },
+  "loadGroups": {
+    "message": "Lataa omat ryhmät"
+  },
+  "groupUrl": {
+    "message": "tai ryhmän URL"
+  },
+  "chooseGroup": {
+    "message": "Valitse ryhmä"
+  },
+  "showMembers": {
+    "message": "Näytä jäsenet"
+  },
+  "groupMore": {
+    "message": "Näytetään vain ensimmäiset $1 jäsentä."
+  },
+  "addPeople": {
+    "message": "Lisätyt henkilöt"
+  },
+  "addHint": {
+    "message": "Lisätyt henkilöt näkyvät kaverilistan lopussa."
+  },
+  "addPlaceholder": {
+    "message": "Profiilin URL, SteamID tai kaverikoodi (yksi riviä kohden)"
+  },
+  "self": {
+    "message": "$1 (sinä)"
+  },
+  "run": {
+    "message": "Kokoa toivelistat ($1)"
+  },
+  "tooMany": {
+    "message": "Valitse enintään $1 henkilöä kerralla."
+  },
+  "search": {
+    "message": "Suodata pelin nimellä"
+  },
+  "sort": {
+    "message": "Järjestä"
+  },
+  "sort_wanted": {
+    "message": "Toivotuimmat"
+  },
+  "sort_discount": {
+    "message": "Suurin alennus"
+  },
+  "sort_price": {
+    "message": "Halvin hinta"
+  },
+  "sort_review": {
+    "message": "Parhaat arvostelut"
+  },
+  "sort_release": {
+    "message": "Uusin julkaisu"
+  },
+  "sort_name": {
+    "message": "Nimi"
+  },
+  "minN": {
+    "message": "$1 tai enemmän"
+  },
+  "released": {
+    "message": "Julkaistut"
+  },
+  "hideOwn": {
+    "message": "Piilota oma kirjasto"
+  },
+  "hideFamily": {
+    "message": "Piilota perheen kirjasto"
+  },
+  "region": {
+    "message": "Alue"
+  },
+  "theme": {
+    "message": "Teema"
+  },
+  "light": {
+    "message": "Vaalea"
+  },
+  "dark": {
+    "message": "Tumma"
+  },
+  "showAdult": {
+    "message": "Näytä vain aikuisille tarkoitetut pelit"
+  },
+  "startTab": {
+    "message": "Aloitusvälilehti"
+  },
+  "lastTab": {
+    "message": "Viimeksi käytetty"
+  },
+  "secDisplay": {
+    "message": "Näyttö"
+  },
+  "secStore": {
+    "message": "Kauppa"
+  },
+  "secData": {
+    "message": "Tallennetut tiedot"
+  },
+  "erase": {
+    "message": "Poista tallennetut tiedot"
+  },
+  "eraseConfirm": {
+    "message": "Poista painamalla uudelleen"
+  },
+  "bundle": {
+    "message": "Paketti: $1"
+  },
+  "reviews": {
+    "message": "$1 % positiivisia ($2)"
+  },
+  "emptyTitle": {
+    "message": "Kenen toivelistat haluat nähdä?"
+  },
+  "emptyBody": {
+    "message": "Valitse henkilöt ja kokoa sitten heidän toivelistansa."
+  },
+  "noMatch": {
+    "message": "Mikään peli ei vastaa näitä suodattimia."
+  },
+  "progressGames": {
+    "message": "Pelit: $1 / $2"
+  },
+  "summary": {
+    "message": "Toivelistat: $1 · Pelit: $2"
+  },
+  "topOnly": {
+    "message": "Näytetään ensimmäiset $1"
+  },
+  "pricesAsOf": {
+    "message": "Hinnat $1"
+  },
+  "hiddenByLibrary": {
+    "message": "Piilotettu, koska kirjastossa: $1"
+  },
+  "libraryUnreadable": {
+    "message": "Kirjasto on tyhjä tai yksityinen, joten sitä ei piilotettu: $1"
+  },
+  "privateLists": {
+    "message": "Yksityiset tai vain kavereille näkyvät toivelistat: $1"
+  },
+  "readSignedIn": {
+    "message": "Lue kirjautuneena ($1)"
+  },
+  "readSignedInNote": {
+    "message": "Avaa Steam-kirjautumisellasi yksi kerrallaan vain sinulle jaetut toivelistat."
+  },
+  "about": {
+    "message": "Epävirallinen työkalu, ei Valve Corporationin tai Steamin hyväksymä eikä niihin sidoksissa. Tarkista hinnat Steam-kaupasta. Tiedot pysyvät tässä selaimessa."
+  },
+  "needPermission": {
+    "message": "Sivu tarvitsee luvan lukea Steamin sivustoja."
+  },
+  "allow": {
+    "message": "Salli"
+  },
+  "errSignedOut": {
+    "message": "Et ole kirjautunut Steamiin. Kirjaudu sisään ja yritä uudelleen."
+  },
+  "errBusy": {
+    "message": "Steam rajoittaa pyyntöjä, joten toiminto pysäytettiin. Jo luetut tiedot säilyvät. Odota muutama minuutti ja jatka painamalla samaa painiketta."
+  },
+  "errNetwork": {
+    "message": "Steamista ei voitu lukea. Tarkista yhteytesi ja yritä uudelleen."
+  },
+  "errNotFound": {
+    "message": "Ei löytynyt: $1"
+  },
+  "errChanged": {
+    "message": "Steamin sivurakenne on muuttunut. Laajennus on päivitettävä."
+  },
+  "errNoFamily": {
+    "message": "Perheenjäseniä ei löytynyt. Tarkista, näkyykö perheesi avatussa välilehdessä, tai lisää jäseniä asetuksissa."
+  },
+  "familyUnmatched": {
+    "message": "Ei kaverilistallasi: $1. Lisää heidät asetuksissa."
+  },
+  "friends": {
+    "message": "Kaverit"
+  },
+  "family": {
+    "message": "Perhe"
+  },
+  "groups": {
+    "message": "Ryhmät"
+  },
+  "settings": {
+    "message": "Asetukset"
+  },
+  "language": {
+    "message": "Kieli"
+  },
+  "onSale": {
+    "message": "Alennuksessa"
+  },
+  "free": {
+    "message": "Ilmainen"
+  },
+  "comingSoon": {
+    "message": "Tulossa pian"
+  },
+  "private": {
+    "message": "Yksityinen"
+  },
+  "add": {
+    "message": "Lisää"
+  },
+  "remove": {
+    "message": "Poista"
+  },
+  "selectAll": {
+    "message": "Valitse kaikki"
+  },
+  "selectNone": {
+    "message": "Poista kaikki valinnat"
+  },
+  "auto": {
+    "message": "Automaattinen"
+  },
+  "signIn": {
+    "message": "Kirjaudu sisään"
+  },
+  "stop": {
+    "message": "Lopeta"
+  },
+  "wanted": {
+    "message": "Toivelista: $1"
+  },
+  "progressWishlists": {
+    "message": "Toivelista: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Kirjasto: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Ennen kuin aloitat"
+  },
+  "consentRead": {
+    "message": "Lukee käytettäessä Steamista: kaverilistasi, perheesi ja ryhmäsi, valitsemiesi henkilöiden toivelistat, kirjastot (vain kun piilotat ne) ja pelien tiedot."
+  },
+  "consentSend": {
+    "message": "Lähettää näiden henkilöiden SteamID:t vain Steamille. Steam-kirjautumistasi käytetään tarvittaessa. Kehittäjälle tai muille ei lähetetä mitään."
+  },
+  "consentStore": {
+    "message": "Säilyttää tulokset tässä selaimessa seuraavaa kertaa varten. Voit poistaa ne asetuksissa."
+  },
+  "agree": {
+    "message": "Hyväksy ja aloita"
+  },
+  "privacyPolicy": {
+    "message": "Tietosuojakäytäntö"
+  }
+}

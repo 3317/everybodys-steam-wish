@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Reúne las listas de deseados de Steam de tus amigos, familia y grupos. No oficial, sin relación con Valve."
+  },
+  "panel": {
+    "message": "Mostrar u ocultar el panel lateral"
+  },
+  "loadFriends": {
+    "message": "Cargar la lista de amigos"
+  },
+  "signInHint": {
+    "message": "Primero inicia sesión en la Comunidad Steam en este navegador."
+  },
+  "importFamily": {
+    "message": "Importar la familia de Steam"
+  },
+  "importHint": {
+    "message": "Abre la página de familia de Steam en otra pestaña, compara los miembros con tu lista de amigos y la cierra."
+  },
+  "addToFamily": {
+    "message": "Agregar un miembro de la familia"
+  },
+  "loadGroups": {
+    "message": "Cargar mis grupos"
+  },
+  "groupUrl": {
+    "message": "o la URL de un grupo"
+  },
+  "chooseGroup": {
+    "message": "Elige un grupo"
+  },
+  "showMembers": {
+    "message": "Mostrar miembros"
+  },
+  "groupMore": {
+    "message": "Solo se muestran los primeros $1 miembros."
+  },
+  "addPeople": {
+    "message": "Personas agregadas"
+  },
+  "addHint": {
+    "message": "Las personas agregadas aparecen al final de la lista de amigos."
+  },
+  "addPlaceholder": {
+    "message": "URL del perfil, SteamID o código de amigo (uno por línea)"
+  },
+  "self": {
+    "message": "$1 (tú)"
+  },
+  "run": {
+    "message": "Reunir listas de deseados ($1)"
+  },
+  "tooMany": {
+    "message": "Elige $1 personas como máximo a la vez."
+  },
+  "search": {
+    "message": "Filtrar por nombre del juego"
+  },
+  "sort": {
+    "message": "Ordenar por"
+  },
+  "sort_wanted": {
+    "message": "Más deseados"
+  },
+  "sort_discount": {
+    "message": "Mayor descuento"
+  },
+  "sort_price": {
+    "message": "Precio más bajo"
+  },
+  "sort_review": {
+    "message": "Mejores reseñas"
+  },
+  "sort_release": {
+    "message": "Lanzamiento más reciente"
+  },
+  "sort_name": {
+    "message": "Nombre"
+  },
+  "minN": {
+    "message": "$1 o más"
+  },
+  "released": {
+    "message": "Ya disponibles"
+  },
+  "hideOwn": {
+    "message": "Ocultar mi biblioteca"
+  },
+  "hideFamily": {
+    "message": "Ocultar la biblioteca familiar"
+  },
+  "region": {
+    "message": "Región"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "light": {
+    "message": "Claro"
+  },
+  "dark": {
+    "message": "Oscuro"
+  },
+  "showAdult": {
+    "message": "Mostrar juegos solo para adultos"
+  },
+  "startTab": {
+    "message": "Pestaña al iniciar"
+  },
+  "lastTab": {
+    "message": "Última usada"
+  },
+  "secDisplay": {
+    "message": "Visualización"
+  },
+  "secStore": {
+    "message": "Tienda"
+  },
+  "secData": {
+    "message": "Datos guardados"
+  },
+  "erase": {
+    "message": "Borrar los datos guardados"
+  },
+  "eraseConfirm": {
+    "message": "Presiona otra vez para borrar"
+  },
+  "bundle": {
+    "message": "Paquete: $1"
+  },
+  "reviews": {
+    "message": "$1 % positivas ($2)"
+  },
+  "emptyTitle": {
+    "message": "¿De quién quieres ver la lista de deseados?"
+  },
+  "emptyBody": {
+    "message": "Elige personas y luego reúne sus listas de deseados."
+  },
+  "noMatch": {
+    "message": "Ningún juego coincide con estos filtros."
+  },
+  "progressGames": {
+    "message": "Juegos: $1 / $2"
+  },
+  "summary": {
+    "message": "Listas de deseados: $1 · Juegos: $2"
+  },
+  "topOnly": {
+    "message": "Se muestran los $1 primeros"
+  },
+  "pricesAsOf": {
+    "message": "Precios al $1"
+  },
+  "hiddenByLibrary": {
+    "message": "Ocultos por estar en la biblioteca: $1"
+  },
+  "libraryUnreadable": {
+    "message": "Biblioteca vacía o privada, por lo que no se oculta: $1"
+  },
+  "privateLists": {
+    "message": "Listas de deseados privadas o solo para amigos: $1"
+  },
+  "readSignedIn": {
+    "message": "Leer con la sesión iniciada ($1)"
+  },
+  "readSignedInNote": {
+    "message": "Usa tu sesión de Steam para abrir, una por una, solo las listas de deseados compartidas contigo."
+  },
+  "about": {
+    "message": "Herramienta no oficial, sin afiliación ni respaldo de Valve Corporation o Steam. Verifica los precios en la tienda de Steam. Los datos permanecen en este navegador."
+  },
+  "needPermission": {
+    "message": "Esta página necesita permiso para leer los sitios de Steam."
+  },
+  "allow": {
+    "message": "Permitir"
+  },
+  "errSignedOut": {
+    "message": "No iniciaste sesión en Steam. Inicia sesión e inténtalo de nuevo."
+  },
+  "errBusy": {
+    "message": "Steam está limitando las solicitudes, así que se detuvo. Lo leído hasta ahora se conserva. Espera unos minutos y presiona el mismo botón para continuar."
+  },
+  "errNetwork": {
+    "message": "No se pudo leer de Steam. Verifica tu conexión e inténtalo de nuevo."
+  },
+  "errNotFound": {
+    "message": "No encontrado: $1"
+  },
+  "errChanged": {
+    "message": "La estructura de las páginas de Steam cambió. Esta extensión necesita una actualización."
+  },
+  "errNoFamily": {
+    "message": "No se encontraron miembros de la familia. Verifica si la pestaña abierta muestra tu familia o agrégalos en las configuraciones."
+  },
+  "familyUnmatched": {
+    "message": "No están en tu lista de amigos: $1. Agrégalos en las configuraciones."
+  },
+  "friends": {
+    "message": "Amigos"
+  },
+  "family": {
+    "message": "Familia"
+  },
+  "groups": {
+    "message": "Grupos"
+  },
+  "settings": {
+    "message": "Configuraciones"
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "onSale": {
+    "message": "En oferta"
+  },
+  "free": {
+    "message": "Gratuita"
+  },
+  "comingSoon": {
+    "message": "Próximamente"
+  },
+  "private": {
+    "message": "Privada"
+  },
+  "add": {
+    "message": "Agregar"
+  },
+  "remove": {
+    "message": "Eliminar"
+  },
+  "selectAll": {
+    "message": "Seleccionar todas"
+  },
+  "selectNone": {
+    "message": "Deseleccionar todas"
+  },
+  "auto": {
+    "message": "Automático"
+  },
+  "signIn": {
+    "message": "Iniciar sesión"
+  },
+  "stop": {
+    "message": "Detener"
+  },
+  "wanted": {
+    "message": "Lista de deseados: $1"
+  },
+  "progressWishlists": {
+    "message": "Lista de deseados: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Biblioteca: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Antes de empezar"
+  },
+  "consentRead": {
+    "message": "Al usarla, lee de Steam: tu lista de amigos, familia y grupos, las listas de deseados de las personas que elijas, bibliotecas (solo cuando las ocultas) e información de juegos."
+  },
+  "consentSend": {
+    "message": "Envía los SteamID de esas personas únicamente a Steam. Usa tu sesión de Steam cuando es necesario. No se envía nada al desarrollador ni a nadie más."
+  },
+  "consentStore": {
+    "message": "Guarda los resultados en este navegador para mostrarlos la próxima vez. Puedes borrarlos en las configuraciones."
+  },
+  "agree": {
+    "message": "Aceptar y empezar"
+  },
+  "privacyPolicy": {
+    "message": "Política de privacidad"
+  }
+}

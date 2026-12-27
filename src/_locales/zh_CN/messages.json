@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "大众 Steam 愿望单"
+  },
+  "extDesc": {
+    "message": "汇总好友、家庭和组成员的 Steam 愿望单，按人数显示大家最想要的游戏。非官方工具，与 Valve 无关。"
+  },
+  "panel": {
+    "message": "显示或隐藏侧边栏"
+  },
+  "loadFriends": {
+    "message": "加载好友列表"
+  },
+  "signInHint": {
+    "message": "请先在此浏览器中登录 Steam 社区。"
+  },
+  "importFamily": {
+    "message": "导入 Steam 家庭"
+  },
+  "importHint": {
+    "message": "在新标签页中打开 Steam 家庭页面，将成员与您的好友列表匹配，然后关闭该页面。"
+  },
+  "addToFamily": {
+    "message": "添加家庭成员"
+  },
+  "loadGroups": {
+    "message": "加载我的组"
+  },
+  "groupUrl": {
+    "message": "或输入组的 URL"
+  },
+  "chooseGroup": {
+    "message": "选择组"
+  },
+  "showMembers": {
+    "message": "显示成员"
+  },
+  "groupMore": {
+    "message": "仅显示前 $1 名成员。"
+  },
+  "addPeople": {
+    "message": "已添加的用户"
+  },
+  "addHint": {
+    "message": "添加的用户会显示在好友列表底部。"
+  },
+  "addPlaceholder": {
+    "message": "个人资料 URL、SteamID 或好友代码（每行一个）"
+  },
+  "self": {
+    "message": "$1（您）"
+  },
+  "run": {
+    "message": "汇总愿望单（$1 人）"
+  },
+  "tooMany": {
+    "message": "一次最多选择 $1 人。"
+  },
+  "search": {
+    "message": "按游戏名称筛选"
+  },
+  "sort": {
+    "message": "排序方式"
+  },
+  "sort_wanted": {
+    "message": "愿望单人数最多"
+  },
+  "sort_discount": {
+    "message": "折扣最大"
+  },
+  "sort_price": {
+    "message": "价格最低"
+  },
+  "sort_review": {
+    "message": "评价最高"
+  },
+  "sort_release": {
+    "message": "最新发行"
+  },
+  "sort_name": {
+    "message": "名称"
+  },
+  "minN": {
+    "message": "$1 人及以上"
+  },
+  "released": {
+    "message": "已发行"
+  },
+  "hideOwn": {
+    "message": "隐藏我库中的游戏"
+  },
+  "hideFamily": {
+    "message": "隐藏家庭库中的游戏"
+  },
+  "region": {
+    "message": "地区"
+  },
+  "theme": {
+    "message": "主题"
+  },
+  "light": {
+    "message": "浅色"
+  },
+  "dark": {
+    "message": "深色"
+  },
+  "showAdult": {
+    "message": "显示仅限成人的游戏"
+  },
+  "startTab": {
+    "message": "启动时显示的标签页"
+  },
+  "lastTab": {
+    "message": "上次使用的"
+  },
+  "secDisplay": {
+    "message": "显示"
+  },
+  "secStore": {
+    "message": "商店"
+  },
+  "secData": {
+    "message": "已保存的数据"
+  },
+  "erase": {
+    "message": "清除已保存的数据"
+  },
+  "eraseConfirm": {
+    "message": "再按一次以清除"
+  },
+  "bundle": {
+    "message": "捆绑包：$1"
+  },
+  "reviews": {
+    "message": "$1% 好评（$2 篇）"
+  },
+  "emptyTitle": {
+    "message": "您想查看谁的愿望单？"
+  },
+  "emptyBody": {
+    "message": "选择用户，然后汇总他们的愿望单。"
+  },
+  "noMatch": {
+    "message": "没有符合条件的游戏。"
+  },
+  "progressGames": {
+    "message": "游戏：$1 / $2"
+  },
+  "summary": {
+    "message": "愿望单：$1 · 游戏：$2"
+  },
+  "topOnly": {
+    "message": "显示前 $1 款"
+  },
+  "pricesAsOf": {
+    "message": "价格截至 $1"
+  },
+  "hiddenByLibrary": {
+    "message": "因已在库中而隐藏：$1"
+  },
+  "libraryUnreadable": {
+    "message": "库为空或为私密，因此未隐藏：$1"
+  },
+  "privateLists": {
+    "message": "私密或仅限好友的愿望单：$1"
+  },
+  "readSignedIn": {
+    "message": "以登录状态读取（$1）"
+  },
+  "readSignedInNote": {
+    "message": "使用您的 Steam 登录状态，逐个打开仅对您公开的愿望单。"
+  },
+  "about": {
+    "message": "非官方工具，与 Valve Corporation 或 Steam 无关联，也未获其认可。请在 Steam 商店确认价格。数据仅保存在此浏览器中。"
+  },
+  "needPermission": {
+    "message": "此页面需要读取 Steam 网站的权限。"
+  },
+  "allow": {
+    "message": "允许"
+  },
+  "errSignedOut": {
+    "message": "您尚未登录 Steam。请登录后重试。"
+  },
+  "errBusy": {
+    "message": "Steam 正在限制请求，因此已停止。已读取的内容会保留。请等待几分钟，然后按同一按钮继续。"
+  },
+  "errNetwork": {
+    "message": "无法从 Steam 读取。请检查网络连接后重试。"
+  },
+  "errNotFound": {
+    "message": "未找到：$1"
+  },
+  "errChanged": {
+    "message": "Steam 的页面结构已更改。此扩展程序需要更新。"
+  },
+  "errNoFamily": {
+    "message": "未找到家庭成员。请检查打开的标签页是否显示您的家庭，或在设置中添加成员。"
+  },
+  "familyUnmatched": {
+    "message": "不在您的好友列表中：$1。请在设置中添加。"
+  },
+  "friends": {
+    "message": "好友"
+  },
+  "family": {
+    "message": "家庭"
+  },
+  "groups": {
+    "message": "组"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "language": {
+    "message": "语言"
+  },
+  "onSale": {
+    "message": "特卖中"
+  },
+  "free": {
+    "message": "免费"
+  },
+  "comingSoon": {
+    "message": "即将推出"
+  },
+  "private": {
+    "message": "私密"
+  },
+  "add": {
+    "message": "添加"
+  },
+  "remove": {
+    "message": "移除"
+  },
+  "selectAll": {
+    "message": "全选"
+  },
+  "selectNone": {
+    "message": "取消全选"
+  },
+  "auto": {
+    "message": "自动"
+  },
+  "signIn": {
+    "message": "登录"
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "wanted": {
+    "message": "愿望单：$1"
+  },
+  "progressWishlists": {
+    "message": "愿望单：$1 / $2"
+  },
+  "progressLibraries": {
+    "message": "库：$1 / $2"
+  },
+  "consentTitle": {
+    "message": "开始之前"
+  },
+  "consentRead": {
+    "message": "使用时会从 Steam 读取：您的好友列表、家庭和组，所选用户的愿望单，库（仅在您隐藏库中的游戏时），以及游戏信息。"
+  },
+  "consentSend": {
+    "message": "仅向 Steam 发送这些用户的 SteamID。必要时会使用您的 Steam 登录状态。不会向开发者或任何第三方发送任何内容。"
+  },
+  "consentStore": {
+    "message": "结果保存在此浏览器中，以便下次显示。您可以在设置中清除。"
+  },
+  "agree": {
+    "message": "同意并开始"
+  },
+  "privacyPolicy": {
+    "message": "隐私政策"
+  }
+}

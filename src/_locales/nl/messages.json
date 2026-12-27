@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Voegt de Steam-verlanglijsten van je vrienden, gezin en groepen samen. Niet officieel, niet verbonden aan Valve."
+  },
+  "panel": {
+    "message": "Zijpaneel tonen of verbergen"
+  },
+  "loadFriends": {
+    "message": "Vriendenlijst laden"
+  },
+  "signInHint": {
+    "message": "Log eerst in deze browser in bij de Steam-community."
+  },
+  "importFamily": {
+    "message": "Steam-gezin importeren"
+  },
+  "importHint": {
+    "message": "Opent de gezinspagina van Steam in een ander tabblad, vergelijkt de leden met je vriendenlijst en sluit de pagina weer."
+  },
+  "addToFamily": {
+    "message": "Gezinslid toevoegen"
+  },
+  "loadGroups": {
+    "message": "Mijn groepen laden"
+  },
+  "groupUrl": {
+    "message": "of de URL van een groep"
+  },
+  "chooseGroup": {
+    "message": "Kies een groep"
+  },
+  "showMembers": {
+    "message": "Leden tonen"
+  },
+  "groupMore": {
+    "message": "Alleen de eerste $1 leden worden getoond."
+  },
+  "addPeople": {
+    "message": "Toegevoegde personen"
+  },
+  "addHint": {
+    "message": "Toegevoegde personen staan onderaan de vriendenlijst."
+  },
+  "addPlaceholder": {
+    "message": "Profiel-URL, SteamID of vriendcode (één per regel)"
+  },
+  "self": {
+    "message": "$1 (jij)"
+  },
+  "run": {
+    "message": "Verlanglijsten samenvoegen ($1)"
+  },
+  "tooMany": {
+    "message": "Kies maximaal $1 personen tegelijk."
+  },
+  "search": {
+    "message": "Filteren op spelnaam"
+  },
+  "sort": {
+    "message": "Sorteren op"
+  },
+  "sort_wanted": {
+    "message": "Meest gewenst"
+  },
+  "sort_discount": {
+    "message": "Hoogste korting"
+  },
+  "sort_price": {
+    "message": "Laagste prijs"
+  },
+  "sort_review": {
+    "message": "Beste recensies"
+  },
+  "sort_release": {
+    "message": "Nieuwste uitgave"
+  },
+  "sort_name": {
+    "message": "Naam"
+  },
+  "minN": {
+    "message": "$1 of meer"
+  },
+  "released": {
+    "message": "Uitgebracht"
+  },
+  "hideOwn": {
+    "message": "Mijn bibliotheek verbergen"
+  },
+  "hideFamily": {
+    "message": "Gezinsbibliotheek verbergen"
+  },
+  "region": {
+    "message": "Regio"
+  },
+  "theme": {
+    "message": "Thema"
+  },
+  "light": {
+    "message": "Licht"
+  },
+  "dark": {
+    "message": "Donker"
+  },
+  "showAdult": {
+    "message": "Spellen alleen voor volwassenen tonen"
+  },
+  "startTab": {
+    "message": "Tabblad bij het openen"
+  },
+  "lastTab": {
+    "message": "Laatst gebruikt"
+  },
+  "secDisplay": {
+    "message": "Weergave"
+  },
+  "secStore": {
+    "message": "Winkel"
+  },
+  "secData": {
+    "message": "Opgeslagen gegevens"
+  },
+  "erase": {
+    "message": "Opgeslagen gegevens wissen"
+  },
+  "eraseConfirm": {
+    "message": "Druk nogmaals om te wissen"
+  },
+  "bundle": {
+    "message": "Bundel: $1"
+  },
+  "reviews": {
+    "message": "$1% positief ($2)"
+  },
+  "emptyTitle": {
+    "message": "Wiens verlanglijsten wil je zien?"
+  },
+  "emptyBody": {
+    "message": "Kies personen en voeg dan hun verlanglijsten samen."
+  },
+  "noMatch": {
+    "message": "Geen spellen voldoen aan deze filters."
+  },
+  "progressGames": {
+    "message": "Spellen: $1 / $2"
+  },
+  "summary": {
+    "message": "Verlanglijsten: $1 · Spellen: $2"
+  },
+  "topOnly": {
+    "message": "De eerste $1 worden getoond"
+  },
+  "pricesAsOf": {
+    "message": "Prijzen van $1"
+  },
+  "hiddenByLibrary": {
+    "message": "Verborgen omdat ze in de bibliotheek staan: $1"
+  },
+  "libraryUnreadable": {
+    "message": "Bibliotheek leeg of privé, dus niet verborgen: $1"
+  },
+  "privateLists": {
+    "message": "Verlanglijsten die privé of alleen voor vrienden zijn: $1"
+  },
+  "readSignedIn": {
+    "message": "Ingelogd lezen ($1)"
+  },
+  "readSignedInNote": {
+    "message": "Gebruikt je Steam-login om één voor één alleen de verlanglijsten te openen die met jou zijn gedeeld."
+  },
+  "about": {
+    "message": "Niet-officiële tool, niet verbonden aan of goedgekeurd door Valve Corporation of Steam. Controleer prijzen in de Steam-winkel. Gegevens blijven in deze browser."
+  },
+  "needPermission": {
+    "message": "Deze pagina heeft toestemming nodig om de sites van Steam te lezen."
+  },
+  "allow": {
+    "message": "Toestaan"
+  },
+  "errSignedOut": {
+    "message": "Je bent niet ingelogd bij Steam. Log in en probeer het opnieuw."
+  },
+  "errBusy": {
+    "message": "Steam beperkt het aantal verzoeken, dus dit is gestopt. Wat al gelezen is, blijft bewaard. Wacht een paar minuten en druk op dezelfde knop om door te gaan."
+  },
+  "errNetwork": {
+    "message": "Kan niet lezen van Steam. Controleer je verbinding en probeer het opnieuw."
+  },
+  "errNotFound": {
+    "message": "Niet gevonden: $1"
+  },
+  "errChanged": {
+    "message": "De paginaopbouw van Steam is gewijzigd. Deze extensie moet worden bijgewerkt."
+  },
+  "errNoFamily": {
+    "message": "Geen gezinsleden gevonden. Controleer of het geopende tabblad je gezin toont of voeg leden toe in de instellingen."
+  },
+  "familyUnmatched": {
+    "message": "Niet in je vriendenlijst: $1. Voeg ze toe in de instellingen."
+  },
+  "friends": {
+    "message": "Vrienden"
+  },
+  "family": {
+    "message": "Gezin"
+  },
+  "groups": {
+    "message": "Groepen"
+  },
+  "settings": {
+    "message": "Instellingen"
+  },
+  "language": {
+    "message": "Taal"
+  },
+  "onSale": {
+    "message": "In de uitverkoop"
+  },
+  "free": {
+    "message": "Gratis"
+  },
+  "comingSoon": {
+    "message": "Binnenkort"
+  },
+  "private": {
+    "message": "Privé"
+  },
+  "add": {
+    "message": "Toevoegen"
+  },
+  "remove": {
+    "message": "Verwijderen"
+  },
+  "selectAll": {
+    "message": "Alles selecteren"
+  },
+  "selectNone": {
+    "message": "Alles deselecteren"
+  },
+  "auto": {
+    "message": "Automatisch"
+  },
+  "signIn": {
+    "message": "Inloggen"
+  },
+  "stop": {
+    "message": "Stoppen"
+  },
+  "wanted": {
+    "message": "Verlanglijst: $1"
+  },
+  "progressWishlists": {
+    "message": "Verlanglijst: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Bibliotheek: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Voordat je begint"
+  },
+  "consentRead": {
+    "message": "Leest bij gebruik van Steam: je vriendenlijst, gezin en groepen, de verlanglijsten van gekozen personen, bibliotheken (alleen als je ze verbergt) en spelinformatie."
+  },
+  "consentSend": {
+    "message": "Stuurt de SteamID's van deze personen alleen naar Steam. Je Steam-login wordt gebruikt waar dat nodig is. Er gaat niets naar de ontwikkelaar of anderen."
+  },
+  "consentStore": {
+    "message": "Bewaart de resultaten in deze browser voor de volgende keer. Je kunt ze wissen in de instellingen."
+  },
+  "agree": {
+    "message": "Akkoord en starten"
+  },
+  "privacyPolicy": {
+    "message": "Privacybeleid"
+  }
+}

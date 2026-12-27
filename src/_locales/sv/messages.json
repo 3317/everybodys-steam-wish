@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Samlar Steam-önskelistorna från dina vänner, din familj och dina grupper. Inofficiellt, ej kopplat till Valve."
+  },
+  "panel": {
+    "message": "Visa eller dölj sidopanelen"
+  },
+  "loadFriends": {
+    "message": "Läs in vänlista"
+  },
+  "signInHint": {
+    "message": "Logga först in på Steam-gemenskapen i den här webbläsaren."
+  },
+  "importFamily": {
+    "message": "Importera Steam-familj"
+  },
+  "importHint": {
+    "message": "Öppnar Steams familjesida i en annan flik, jämför medlemmarna med din vänlista och stänger den sedan."
+  },
+  "addToFamily": {
+    "message": "Lägg till en familjemedlem"
+  },
+  "loadGroups": {
+    "message": "Läs in mina grupper"
+  },
+  "groupUrl": {
+    "message": "eller en grupp-URL"
+  },
+  "chooseGroup": {
+    "message": "Välj en grupp"
+  },
+  "showMembers": {
+    "message": "Visa medlemmar"
+  },
+  "groupMore": {
+    "message": "Visar endast de första $1 medlemmarna."
+  },
+  "addPeople": {
+    "message": "Tillagda personer"
+  },
+  "addHint": {
+    "message": "Tillagda personer visas längst ned i vänlistan."
+  },
+  "addPlaceholder": {
+    "message": "Profil-URL, SteamID eller vänkod (en per rad)"
+  },
+  "self": {
+    "message": "$1 (du)"
+  },
+  "run": {
+    "message": "Sammanställ önskelistor ($1)"
+  },
+  "tooMany": {
+    "message": "Välj högst $1 personer åt gången."
+  },
+  "search": {
+    "message": "Filtrera efter spelnamn"
+  },
+  "sort": {
+    "message": "Sortera efter"
+  },
+  "sort_wanted": {
+    "message": "Mest önskade"
+  },
+  "sort_discount": {
+    "message": "Störst rabatt"
+  },
+  "sort_price": {
+    "message": "Lägst pris"
+  },
+  "sort_review": {
+    "message": "Bäst recenserade"
+  },
+  "sort_release": {
+    "message": "Senast släppta"
+  },
+  "sort_name": {
+    "message": "Namn"
+  },
+  "minN": {
+    "message": "$1 eller fler"
+  },
+  "released": {
+    "message": "Släppta"
+  },
+  "hideOwn": {
+    "message": "Dölj mitt bibliotek"
+  },
+  "hideFamily": {
+    "message": "Dölj familjens bibliotek"
+  },
+  "region": {
+    "message": "Region"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "light": {
+    "message": "Ljust"
+  },
+  "dark": {
+    "message": "Mörkt"
+  },
+  "showAdult": {
+    "message": "Visa spel enbart för vuxna"
+  },
+  "startTab": {
+    "message": "Flik vid start"
+  },
+  "lastTab": {
+    "message": "Senast använda"
+  },
+  "secDisplay": {
+    "message": "Visning"
+  },
+  "secStore": {
+    "message": "Butik"
+  },
+  "secData": {
+    "message": "Sparade data"
+  },
+  "erase": {
+    "message": "Radera sparade data"
+  },
+  "eraseConfirm": {
+    "message": "Tryck igen för att radera"
+  },
+  "bundle": {
+    "message": "Paket: $1"
+  },
+  "reviews": {
+    "message": "$1 % positiva ($2)"
+  },
+  "emptyTitle": {
+    "message": "Vems önskelistor vill du se?"
+  },
+  "emptyBody": {
+    "message": "Välj personer och sammanställ sedan deras önskelistor."
+  },
+  "noMatch": {
+    "message": "Inga spel matchar dessa filter."
+  },
+  "progressGames": {
+    "message": "Spel: $1 / $2"
+  },
+  "summary": {
+    "message": "Önskelistor: $1 · Spel: $2"
+  },
+  "topOnly": {
+    "message": "Visar de första $1"
+  },
+  "pricesAsOf": {
+    "message": "Priser per $1"
+  },
+  "hiddenByLibrary": {
+    "message": "Dolda eftersom de finns i biblioteket: $1"
+  },
+  "libraryUnreadable": {
+    "message": "Biblioteket är tomt eller privat och därför inte dolt: $1"
+  },
+  "privateLists": {
+    "message": "Önskelistor som är privata eller endast för vänner: $1"
+  },
+  "readSignedIn": {
+    "message": "Läs som inloggad ($1)"
+  },
+  "readSignedInNote": {
+    "message": "Använder din Steam-inloggning för att öppna de önskelistor som delas med dig, en i taget."
+  },
+  "about": {
+    "message": "Inofficiellt verktyg, inte kopplat till eller godkänt av Valve Corporation eller Steam. Kontrollera priser i Steam-butiken. Data stannar i den här webbläsaren."
+  },
+  "needPermission": {
+    "message": "Sidan behöver behörighet att läsa Steams webbplatser."
+  },
+  "allow": {
+    "message": "Tillåt"
+  },
+  "errSignedOut": {
+    "message": "Du är inte inloggad på Steam. Logga in och försök igen."
+  },
+  "errBusy": {
+    "message": "Steam begränsar antalet förfrågningar, så detta stoppades. Det som redan lästs är sparat. Vänta några minuter och tryck på samma knapp för att fortsätta."
+  },
+  "errNetwork": {
+    "message": "Kunde inte läsa från Steam. Kontrollera anslutningen och försök igen."
+  },
+  "errNotFound": {
+    "message": "Hittades inte: $1"
+  },
+  "errChanged": {
+    "message": "Steams sidlayout har ändrats. Tillägget behöver uppdateras."
+  },
+  "errNoFamily": {
+    "message": "Inga familjemedlemmar hittades. Kontrollera om den öppnade fliken visar din familj eller lägg till medlemmar i inställningarna."
+  },
+  "familyUnmatched": {
+    "message": "Finns inte i din vänlista: $1. Lägg till dem i inställningarna."
+  },
+  "friends": {
+    "message": "Vänner"
+  },
+  "family": {
+    "message": "Familj"
+  },
+  "groups": {
+    "message": "Grupper"
+  },
+  "settings": {
+    "message": "Inställningar"
+  },
+  "language": {
+    "message": "Språk"
+  },
+  "onSale": {
+    "message": "På rea"
+  },
+  "free": {
+    "message": "Gratis"
+  },
+  "comingSoon": {
+    "message": "Kommer snart"
+  },
+  "private": {
+    "message": "Privat"
+  },
+  "add": {
+    "message": "Lägg till"
+  },
+  "remove": {
+    "message": "Ta bort"
+  },
+  "selectAll": {
+    "message": "Markera alla"
+  },
+  "selectNone": {
+    "message": "Avmarkera alla"
+  },
+  "auto": {
+    "message": "Automatisk"
+  },
+  "signIn": {
+    "message": "Logga in"
+  },
+  "stop": {
+    "message": "Stopp"
+  },
+  "wanted": {
+    "message": "Önskelista: $1"
+  },
+  "progressWishlists": {
+    "message": "Önskelista: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Bibliotek: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Innan du börjar"
+  },
+  "consentRead": {
+    "message": "Läser från Steam när du använder det: din vänlista, familj och grupper, önskelistor för personer du väljer, bibliotek (endast när du döljer dem) och spelinformation."
+  },
+  "consentSend": {
+    "message": "Skickar dessa personers SteamID endast till Steam. Din Steam-inloggning används där det behövs. Inget skickas till utvecklaren eller någon annan."
+  },
+  "consentStore": {
+    "message": "Sparar resultaten i den här webbläsaren till nästa gång. Du kan radera dem i inställningarna."
+  },
+  "agree": {
+    "message": "Godkänn och börja"
+  },
+  "privacyPolicy": {
+    "message": "Integritetspolicy"
+  }
+}

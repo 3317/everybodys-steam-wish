@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Tổng hợp danh sách ước Steam của bạn bè, gia đình và nhóm. Không chính thức, không liên kết với Valve."
+  },
+  "panel": {
+    "message": "Hiện hoặc ẩn bảng bên"
+  },
+  "loadFriends": {
+    "message": "Tải danh sách bạn bè"
+  },
+  "signInHint": {
+    "message": "Trước tiên hãy đăng nhập Cộng đồng Steam trong trình duyệt này."
+  },
+  "importFamily": {
+    "message": "Nhập Gia đình Steam"
+  },
+  "importHint": {
+    "message": "Mở trang gia đình của Steam trong thẻ khác, đối chiếu thành viên với danh sách bạn bè của bạn rồi đóng lại."
+  },
+  "addToFamily": {
+    "message": "Thêm thành viên gia đình"
+  },
+  "loadGroups": {
+    "message": "Tải các nhóm của tôi"
+  },
+  "groupUrl": {
+    "message": "hoặc URL nhóm"
+  },
+  "chooseGroup": {
+    "message": "Chọn nhóm"
+  },
+  "showMembers": {
+    "message": "Hiện thành viên"
+  },
+  "groupMore": {
+    "message": "Chỉ hiển thị $1 thành viên đầu tiên."
+  },
+  "addPeople": {
+    "message": "Người đã thêm"
+  },
+  "addHint": {
+    "message": "Người đã thêm sẽ hiện ở cuối danh sách bạn bè."
+  },
+  "addPlaceholder": {
+    "message": "URL hồ sơ, SteamID hoặc mã kết bạn (mỗi dòng một người)"
+  },
+  "self": {
+    "message": "$1 (bạn)"
+  },
+  "run": {
+    "message": "Tổng hợp danh sách ước ($1)"
+  },
+  "tooMany": {
+    "message": "Mỗi lần chọn tối đa $1 người."
+  },
+  "search": {
+    "message": "Lọc theo tên trò chơi"
+  },
+  "sort": {
+    "message": "Sắp xếp theo"
+  },
+  "sort_wanted": {
+    "message": "Được ước nhiều nhất"
+  },
+  "sort_discount": {
+    "message": "Giảm giá nhiều nhất"
+  },
+  "sort_price": {
+    "message": "Giá thấp nhất"
+  },
+  "sort_review": {
+    "message": "Đánh giá tốt nhất"
+  },
+  "sort_release": {
+    "message": "Phát hành mới nhất"
+  },
+  "sort_name": {
+    "message": "Tên"
+  },
+  "minN": {
+    "message": "$1 người trở lên"
+  },
+  "released": {
+    "message": "Đã phát hành"
+  },
+  "hideOwn": {
+    "message": "Ẩn thư viện của tôi"
+  },
+  "hideFamily": {
+    "message": "Ẩn thư viện gia đình"
+  },
+  "region": {
+    "message": "Khu vực"
+  },
+  "theme": {
+    "message": "Giao diện"
+  },
+  "light": {
+    "message": "Sáng"
+  },
+  "dark": {
+    "message": "Tối"
+  },
+  "showAdult": {
+    "message": "Hiện trò chơi chỉ dành cho người lớn"
+  },
+  "startTab": {
+    "message": "Thẻ hiển thị khi mở"
+  },
+  "lastTab": {
+    "message": "Dùng gần nhất"
+  },
+  "secDisplay": {
+    "message": "Hiển thị"
+  },
+  "secStore": {
+    "message": "Cửa hàng"
+  },
+  "secData": {
+    "message": "Dữ liệu đã lưu"
+  },
+  "erase": {
+    "message": "Xóa dữ liệu đã lưu"
+  },
+  "eraseConfirm": {
+    "message": "Nhấn lần nữa để xóa"
+  },
+  "bundle": {
+    "message": "Bộ sản phẩm: $1"
+  },
+  "reviews": {
+    "message": "$1% tích cực ($2)"
+  },
+  "emptyTitle": {
+    "message": "Bạn muốn xem danh sách ước của ai?"
+  },
+  "emptyBody": {
+    "message": "Chọn người, rồi tổng hợp danh sách ước của họ."
+  },
+  "noMatch": {
+    "message": "Không có trò chơi nào khớp với bộ lọc này."
+  },
+  "progressGames": {
+    "message": "Trò chơi: $1 / $2"
+  },
+  "summary": {
+    "message": "Danh sách ước: $1 · Trò chơi: $2"
+  },
+  "topOnly": {
+    "message": "Hiển thị $1 mục đầu"
+  },
+  "pricesAsOf": {
+    "message": "Giá tính đến $1"
+  },
+  "hiddenByLibrary": {
+    "message": "Đã ẩn vì có trong thư viện: $1"
+  },
+  "libraryUnreadable": {
+    "message": "Thư viện trống hoặc riêng tư nên không ẩn được: $1"
+  },
+  "privateLists": {
+    "message": "Danh sách ước riêng tư hoặc chỉ bạn bè: $1"
+  },
+  "readSignedIn": {
+    "message": "Đọc khi đăng nhập ($1)"
+  },
+  "readSignedInNote": {
+    "message": "Dùng đăng nhập Steam của bạn để lần lượt mở những danh sách ước được chia sẻ với bạn."
+  },
+  "about": {
+    "message": "Công cụ không chính thức, không liên kết với hoặc được Valve Corporation hay Steam xác nhận. Hãy kiểm tra giá trên Cửa hàng Steam. Dữ liệu chỉ lưu trong trình duyệt này."
+  },
+  "needPermission": {
+    "message": "Trang này cần quyền đọc các trang của Steam."
+  },
+  "allow": {
+    "message": "Cho phép"
+  },
+  "errSignedOut": {
+    "message": "Bạn chưa đăng nhập Steam. Hãy đăng nhập rồi thử lại."
+  },
+  "errBusy": {
+    "message": "Steam đang giới hạn yêu cầu nên quá trình đã dừng. Dữ liệu đã đọc được giữ lại. Hãy đợi vài phút rồi nhấn cùng nút đó để tiếp tục."
+  },
+  "errNetwork": {
+    "message": "Không thể đọc từ Steam. Hãy kiểm tra kết nối và thử lại."
+  },
+  "errNotFound": {
+    "message": "Không tìm thấy: $1"
+  },
+  "errChanged": {
+    "message": "Bố cục trang của Steam đã thay đổi. Tiện ích này cần được cập nhật."
+  },
+  "errNoFamily": {
+    "message": "Không tìm thấy thành viên gia đình. Hãy kiểm tra thẻ đã mở có hiện gia đình của bạn không, hoặc thêm thành viên trong phần thiết lập."
+  },
+  "familyUnmatched": {
+    "message": "Không có trong danh sách bạn bè của bạn: $1. Hãy thêm họ trong phần thiết lập."
+  },
+  "friends": {
+    "message": "Bạn bè"
+  },
+  "family": {
+    "message": "Gia đình"
+  },
+  "groups": {
+    "message": "Nhóm"
+  },
+  "settings": {
+    "message": "Thiết lập"
+  },
+  "language": {
+    "message": "Ngôn ngữ"
+  },
+  "onSale": {
+    "message": "Đang ưu đãi"
+  },
+  "free": {
+    "message": "Miễn phí"
+  },
+  "comingSoon": {
+    "message": "Sắp ra mắt"
+  },
+  "private": {
+    "message": "Riêng tư"
+  },
+  "add": {
+    "message": "Thêm"
+  },
+  "remove": {
+    "message": "Xóa"
+  },
+  "selectAll": {
+    "message": "Chọn tất cả"
+  },
+  "selectNone": {
+    "message": "Bỏ chọn tất cả"
+  },
+  "auto": {
+    "message": "Tự động"
+  },
+  "signIn": {
+    "message": "Đăng nhập"
+  },
+  "stop": {
+    "message": "Dừng"
+  },
+  "wanted": {
+    "message": "Danh sách ước: $1"
+  },
+  "progressWishlists": {
+    "message": "Danh sách ước: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Thư viện: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Trước khi bắt đầu"
+  },
+  "consentRead": {
+    "message": "Khi sử dụng, đọc từ Steam: danh sách bạn bè, gia đình và nhóm của bạn, danh sách ước của những người bạn chọn, thư viện (chỉ khi bạn ẩn chúng) và thông tin trò chơi."
+  },
+  "consentSend": {
+    "message": "Chỉ gửi SteamID của những người đó tới Steam. Đăng nhập Steam của bạn được dùng khi cần. Không gửi gì cho nhà phát triển hay bên khác."
+  },
+  "consentStore": {
+    "message": "Lưu kết quả trong trình duyệt này để hiện lại lần sau. Bạn có thể xóa trong phần thiết lập."
+  },
+  "agree": {
+    "message": "Đồng ý và bắt đầu"
+  },
+  "privacyPolicy": {
+    "message": "Chính sách quyền riêng tư"
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Merangkum wishlist Steam milik teman, keluarga, dan grup Anda. Tidak resmi; tidak berafiliasi dengan Valve."
+  },
+  "panel": {
+    "message": "Tampilkan atau sembunyikan panel samping"
+  },
+  "loadFriends": {
+    "message": "Muat daftar teman"
+  },
+  "signInHint": {
+    "message": "Login dulu ke Komunitas Steam di browser ini."
+  },
+  "importFamily": {
+    "message": "Impor Keluarga Steam"
+  },
+  "importHint": {
+    "message": "Membuka halaman keluarga Steam di tab lain, mencocokkan anggota dengan daftar teman Anda, lalu menutupnya."
+  },
+  "addToFamily": {
+    "message": "Tambahkan anggota keluarga"
+  },
+  "loadGroups": {
+    "message": "Muat grup saya"
+  },
+  "groupUrl": {
+    "message": "atau URL grup"
+  },
+  "chooseGroup": {
+    "message": "Pilih grup"
+  },
+  "showMembers": {
+    "message": "Tampilkan anggota"
+  },
+  "groupMore": {
+    "message": "Hanya menampilkan $1 anggota pertama."
+  },
+  "addPeople": {
+    "message": "Orang yang ditambahkan"
+  },
+  "addHint": {
+    "message": "Orang yang ditambahkan muncul di bagian bawah daftar teman."
+  },
+  "addPlaceholder": {
+    "message": "URL profil, SteamID, atau kode teman (satu per baris)"
+  },
+  "self": {
+    "message": "$1 (Anda)"
+  },
+  "run": {
+    "message": "Rangkum wishlist ($1)"
+  },
+  "tooMany": {
+    "message": "Pilih maksimal $1 orang sekaligus."
+  },
+  "search": {
+    "message": "Filter menurut nama game"
+  },
+  "sort": {
+    "message": "Urutkan"
+  },
+  "sort_wanted": {
+    "message": "Paling banyak di wishlist"
+  },
+  "sort_discount": {
+    "message": "Diskon terbesar"
+  },
+  "sort_price": {
+    "message": "Harga terendah"
+  },
+  "sort_review": {
+    "message": "Ulasan terbaik"
+  },
+  "sort_release": {
+    "message": "Rilis terbaru"
+  },
+  "sort_name": {
+    "message": "Nama"
+  },
+  "minN": {
+    "message": "$1 atau lebih"
+  },
+  "released": {
+    "message": "Sudah rilis"
+  },
+  "hideOwn": {
+    "message": "Sembunyikan perpustakaan saya"
+  },
+  "hideFamily": {
+    "message": "Sembunyikan perpustakaan keluarga"
+  },
+  "region": {
+    "message": "Wilayah"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "light": {
+    "message": "Terang"
+  },
+  "dark": {
+    "message": "Gelap"
+  },
+  "showAdult": {
+    "message": "Tampilkan game khusus dewasa"
+  },
+  "startTab": {
+    "message": "Tab saat dibuka"
+  },
+  "lastTab": {
+    "message": "Terakhir digunakan"
+  },
+  "secDisplay": {
+    "message": "Tampilan"
+  },
+  "secStore": {
+    "message": "Toko"
+  },
+  "secData": {
+    "message": "Data tersimpan"
+  },
+  "erase": {
+    "message": "Hapus data tersimpan"
+  },
+  "eraseConfirm": {
+    "message": "Tekan lagi untuk menghapus"
+  },
+  "bundle": {
+    "message": "Bundel: $1"
+  },
+  "reviews": {
+    "message": "$1% positif ($2)"
+  },
+  "emptyTitle": {
+    "message": "Wishlist siapa yang ingin Anda lihat?"
+  },
+  "emptyBody": {
+    "message": "Pilih orang, lalu rangkum wishlist mereka."
+  },
+  "noMatch": {
+    "message": "Tidak ada game yang cocok dengan filter ini."
+  },
+  "progressGames": {
+    "message": "Game: $1 / $2"
+  },
+  "summary": {
+    "message": "Wishlist: $1 · Game: $2"
+  },
+  "topOnly": {
+    "message": "Menampilkan $1 teratas"
+  },
+  "pricesAsOf": {
+    "message": "Harga per $1"
+  },
+  "hiddenByLibrary": {
+    "message": "Disembunyikan karena ada di perpustakaan: $1"
+  },
+  "libraryUnreadable": {
+    "message": "Perpustakaan kosong atau privat, jadi tidak disembunyikan: $1"
+  },
+  "privateLists": {
+    "message": "Wishlist privat atau hanya teman: $1"
+  },
+  "readSignedIn": {
+    "message": "Baca saat login ($1)"
+  },
+  "readSignedInNote": {
+    "message": "Menggunakan login Steam Anda untuk membuka satu per satu hanya wishlist yang dibagikan kepada Anda."
+  },
+  "about": {
+    "message": "Alat tidak resmi, tidak berafiliasi dengan atau didukung oleh Valve Corporation atau Steam. Periksa harga di Toko Steam. Data hanya disimpan di browser ini."
+  },
+  "needPermission": {
+    "message": "Halaman ini memerlukan izin untuk membaca situs Steam."
+  },
+  "allow": {
+    "message": "Izinkan"
+  },
+  "errSignedOut": {
+    "message": "Anda belum login ke Steam. Login, lalu coba lagi."
+  },
+  "errBusy": {
+    "message": "Steam membatasi permintaan, jadi proses dihentikan. Data yang sudah dibaca tetap disimpan. Tunggu beberapa menit, lalu tekan tombol yang sama untuk melanjutkan."
+  },
+  "errNetwork": {
+    "message": "Tidak dapat membaca dari Steam. Periksa koneksi Anda dan coba lagi."
+  },
+  "errNotFound": {
+    "message": "Tidak ditemukan: $1"
+  },
+  "errChanged": {
+    "message": "Tata letak halaman Steam telah berubah. Ekstensi ini perlu diperbarui."
+  },
+  "errNoFamily": {
+    "message": "Anggota keluarga tidak ditemukan. Periksa apakah tab yang terbuka menampilkan keluarga Anda, atau tambahkan anggota di pengaturan."
+  },
+  "familyUnmatched": {
+    "message": "Tidak ada di daftar teman Anda: $1. Tambahkan di pengaturan."
+  },
+  "friends": {
+    "message": "Teman"
+  },
+  "family": {
+    "message": "Keluarga"
+  },
+  "groups": {
+    "message": "Grup"
+  },
+  "settings": {
+    "message": "Pengaturan"
+  },
+  "language": {
+    "message": "Bahasa"
+  },
+  "onSale": {
+    "message": "Sedang Didiskon"
+  },
+  "free": {
+    "message": "Gratis"
+  },
+  "comingSoon": {
+    "message": "Segera Hadir"
+  },
+  "private": {
+    "message": "Privat"
+  },
+  "add": {
+    "message": "Tambahkan"
+  },
+  "remove": {
+    "message": "Hapus"
+  },
+  "selectAll": {
+    "message": "Pilih semua"
+  },
+  "selectNone": {
+    "message": "Batal pilih semua"
+  },
+  "auto": {
+    "message": "Otomatis"
+  },
+  "signIn": {
+    "message": "Login"
+  },
+  "stop": {
+    "message": "Berhenti"
+  },
+  "wanted": {
+    "message": "Wishlist: $1"
+  },
+  "progressWishlists": {
+    "message": "Wishlist: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Perpustakaan: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Sebelum memulai"
+  },
+  "consentRead": {
+    "message": "Saat digunakan, membaca dari Steam: daftar teman, keluarga, dan grup Anda, wishlist orang yang Anda pilih, perpustakaan (hanya saat disembunyikan), dan informasi game."
+  },
+  "consentSend": {
+    "message": "Mengirim SteamID orang-orang tersebut hanya ke Steam. Login Steam Anda digunakan bila diperlukan. Tidak ada yang dikirim ke pengembang atau pihak lain."
+  },
+  "consentStore": {
+    "message": "Menyimpan hasil di browser ini agar muncul lagi nanti. Anda dapat menghapusnya di pengaturan."
+  },
+  "agree": {
+    "message": "Setuju dan mulai"
+  },
+  "privacyPolicy": {
+    "message": "Kebijakan privasi"
+  }
+}

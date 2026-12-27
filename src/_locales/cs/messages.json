@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Shrnuje seznamy přání vašich přátel, rodiny a skupin ve službě Steam. Neoficiální, bez vazby na Valve."
+  },
+  "panel": {
+    "message": "Zobrazit nebo skrýt postranní panel"
+  },
+  "loadFriends": {
+    "message": "Načíst seznam přátel"
+  },
+  "signInHint": {
+    "message": "Nejprve se v tomto prohlížeči přihlaste do komunity služby Steam."
+  },
+  "importFamily": {
+    "message": "Importovat rodinu služby Steam"
+  },
+  "importHint": {
+    "message": "Otevře stránku rodiny služby Steam v jiné kartě, porovná členy s vaším seznamem přátel a zavře ji."
+  },
+  "addToFamily": {
+    "message": "Přidat člena rodiny"
+  },
+  "loadGroups": {
+    "message": "Načíst moje skupiny"
+  },
+  "groupUrl": {
+    "message": "nebo URL skupiny"
+  },
+  "chooseGroup": {
+    "message": "Vyberte skupinu"
+  },
+  "showMembers": {
+    "message": "Zobrazit členy"
+  },
+  "groupMore": {
+    "message": "Počet zobrazených členů: $1."
+  },
+  "addPeople": {
+    "message": "Přidaní lidé"
+  },
+  "addHint": {
+    "message": "Přidaní lidé se zobrazí na konci seznamu přátel."
+  },
+  "addPlaceholder": {
+    "message": "URL profilu, SteamID nebo kód přítele (jeden na řádek)"
+  },
+  "self": {
+    "message": "$1 (vy)"
+  },
+  "run": {
+    "message": "Shrnout seznamy přání ($1)"
+  },
+  "tooMany": {
+    "message": "Nejvyšší počet lidí najednou: $1."
+  },
+  "search": {
+    "message": "Filtrovat podle názvu hry"
+  },
+  "sort": {
+    "message": "Seřadit podle"
+  },
+  "sort_wanted": {
+    "message": "Nejžádanější"
+  },
+  "sort_discount": {
+    "message": "Největší sleva"
+  },
+  "sort_price": {
+    "message": "Nejnižší cena"
+  },
+  "sort_review": {
+    "message": "Nejlepší recenze"
+  },
+  "sort_release": {
+    "message": "Nejnovější"
+  },
+  "sort_name": {
+    "message": "Název"
+  },
+  "minN": {
+    "message": "$1 nebo více"
+  },
+  "released": {
+    "message": "Vydané"
+  },
+  "hideOwn": {
+    "message": "Skrýt mou knihovnu"
+  },
+  "hideFamily": {
+    "message": "Skrýt rodinnou knihovnu"
+  },
+  "region": {
+    "message": "Region"
+  },
+  "theme": {
+    "message": "Motiv"
+  },
+  "light": {
+    "message": "Světlý"
+  },
+  "dark": {
+    "message": "Tmavý"
+  },
+  "showAdult": {
+    "message": "Zobrazovat hry pouze pro dospělé"
+  },
+  "startTab": {
+    "message": "Karta po spuštění"
+  },
+  "lastTab": {
+    "message": "Naposledy použitá"
+  },
+  "secDisplay": {
+    "message": "Zobrazení"
+  },
+  "secStore": {
+    "message": "Obchod"
+  },
+  "secData": {
+    "message": "Uložená data"
+  },
+  "erase": {
+    "message": "Smazat uložená data"
+  },
+  "eraseConfirm": {
+    "message": "Dalším stisknutím smažete"
+  },
+  "bundle": {
+    "message": "Balíček: $1"
+  },
+  "reviews": {
+    "message": "$1 % kladných ($2)"
+  },
+  "emptyTitle": {
+    "message": "Čí seznamy přání chcete vidět?"
+  },
+  "emptyBody": {
+    "message": "Vyberte lidi a poté shrňte jejich seznamy přání."
+  },
+  "noMatch": {
+    "message": "Těmto filtrům neodpovídají žádné hry."
+  },
+  "progressGames": {
+    "message": "Hry: $1 / $2"
+  },
+  "summary": {
+    "message": "Seznamy přání: $1 · Hry: $2"
+  },
+  "topOnly": {
+    "message": "Zobrazeno prvních $1"
+  },
+  "pricesAsOf": {
+    "message": "Ceny k $1"
+  },
+  "hiddenByLibrary": {
+    "message": "Skryto, protože jsou v knihovně: $1"
+  },
+  "libraryUnreadable": {
+    "message": "Knihovna je prázdná nebo soukromá, a proto není skryta: $1"
+  },
+  "privateLists": {
+    "message": "Soukromé seznamy přání nebo pouze pro přátele: $1"
+  },
+  "readSignedIn": {
+    "message": "Načíst po přihlášení ($1)"
+  },
+  "readSignedInNote": {
+    "message": "Pomocí vašeho přihlášení ke službě Steam postupně otevře pouze seznamy přání, které s vámi někdo sdílí."
+  },
+  "about": {
+    "message": "Neoficiální nástroj, který není spojen se společností Valve Corporation ani službou Steam a není jimi schválen. Ceny ověřte v obchodě služby Steam. Data zůstávají v tomto prohlížeči."
+  },
+  "needPermission": {
+    "message": "Tato stránka potřebuje oprávnění číst weby služby Steam."
+  },
+  "allow": {
+    "message": "Povolit"
+  },
+  "errSignedOut": {
+    "message": "Nejste přihlášeni ke službě Steam. Přihlaste se a zkuste to znovu."
+  },
+  "errBusy": {
+    "message": "Steam omezuje počet požadavků, proto se načítání zastavilo. Již načtená data zůstala zachována. Počkejte několik minut a pokračujte stisknutím stejného tlačítka."
+  },
+  "errNetwork": {
+    "message": "Ze služby Steam se nepodařilo načíst data. Zkontrolujte připojení a zkuste to znovu."
+  },
+  "errNotFound": {
+    "message": "Nenalezeno: $1"
+  },
+  "errChanged": {
+    "message": "Struktura stránek služby Steam se změnila. Toto rozšíření je třeba aktualizovat."
+  },
+  "errNoFamily": {
+    "message": "Nebyli nalezeni žádní členové rodiny. Zkontrolujte, zda otevřená karta zobrazuje vaši rodinu, nebo přidejte členy v nastavení."
+  },
+  "familyUnmatched": {
+    "message": "Nejsou ve vašem seznamu přátel: $1. Přidejte je v nastavení."
+  },
+  "friends": {
+    "message": "Přátelé"
+  },
+  "family": {
+    "message": "Rodina"
+  },
+  "groups": {
+    "message": "Skupiny"
+  },
+  "settings": {
+    "message": "Nastavení"
+  },
+  "language": {
+    "message": "Jazyk"
+  },
+  "onSale": {
+    "message": "Ve slevě"
+  },
+  "free": {
+    "message": "Zdarma"
+  },
+  "comingSoon": {
+    "message": "Již brzy"
+  },
+  "private": {
+    "message": "Soukromý"
+  },
+  "add": {
+    "message": "Přidat"
+  },
+  "remove": {
+    "message": "Odebrat"
+  },
+  "selectAll": {
+    "message": "Vybrat všechny"
+  },
+  "selectNone": {
+    "message": "Zrušit výběr"
+  },
+  "auto": {
+    "message": "Automaticky"
+  },
+  "signIn": {
+    "message": "Přihlásit se"
+  },
+  "stop": {
+    "message": "Zastavit"
+  },
+  "wanted": {
+    "message": "Seznam přání: $1"
+  },
+  "progressWishlists": {
+    "message": "Seznam přání: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Knihovna: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Než začnete"
+  },
+  "consentRead": {
+    "message": "Při použití čte ze služby Steam: váš seznam přátel, rodinu a skupiny, seznamy přání vybraných lidí, knihovny (jen pokud je skrýváte) a informace o hrách."
+  },
+  "consentSend": {
+    "message": "SteamID těchto lidí odesílá pouze službě Steam. Kde je to nutné, používá vaše přihlášení ke službě Steam. Vývojáři ani nikomu jinému se nic neposílá."
+  },
+  "consentStore": {
+    "message": "Výsledky uchovává v tomto prohlížeči, aby se příště zobrazily. Smazat je můžete v nastavení."
+  },
+  "agree": {
+    "message": "Souhlasím a začít"
+  },
+  "privacyPolicy": {
+    "message": "Zásady ochrany soukromí"
+  }
+}

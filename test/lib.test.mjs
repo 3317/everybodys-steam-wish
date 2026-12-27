@@ -81,19 +81,20 @@ test('marks bundle prices and drops delisted items', () => {
 
 test('every language has every text, with the same placeholders', () => {
   const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
+  const texts = (code) => Object.fromEntries(Object.entries(JSON.parse(read(`../src/_locales/${code}/messages.json`))).map(([k, v]) => [k, v.message]));
   const src = read('../src/app.js');
-  const en = JSON.parse(read('../locales/en.json'));
+  const en = texts('en');
   const used = [...src.matchAll(/\bt\('(\w+)'|: '(err\w+)'/g)].map((m) => m[1] ?? m[2]);
   assert.ok(used.length > 60);
   for (const key of used) assert.ok(en[key], key);
   for (const key of ['wanted', 'discount', 'price', 'review', 'release', 'name']) assert.ok(en[`sort_${key}`], key);
-  assert.deepEqual(readdirSync(new URL('../locales', import.meta.url)).sort(), Object.keys(LOCALES).map((c) => `${c}.json`).sort());
+  assert.deepEqual(readdirSync(new URL('../src/_locales', import.meta.url)).sort(), Object.keys(LOCALES).sort());
   const subs = (s) => [...new Set(s.match(/\$\d/g))].sort().join();
   for (const code of Object.keys(LOCALES)) {
-    const texts = JSON.parse(read(`../locales/${code}.json`));
-    assert.deepEqual(Object.keys(texts), Object.keys(en), code);
-    for (const key of Object.keys(en)) assert.equal(subs(texts[key]), subs(en[key]), `${code} ${key}`);
-    assert.ok(texts.extDesc.length <= 132, `${code}: stores allow 132 characters`);
+    const own = texts(code);
+    assert.deepEqual(Object.keys(own), Object.keys(en), code);
+    for (const key of Object.keys(en)) assert.equal(subs(own[key]), subs(en[key]), `${code} ${key}`);
+    assert.ok(own.extDesc.length <= 132, `${code}: stores allow 132 characters`);
   }
 });
 

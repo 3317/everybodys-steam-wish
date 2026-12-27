@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Összesíti barátaid, családod és csoportjaid Steam kívánságlistáit. Nem hivatalos, nem áll kapcsolatban a Valve-val."
+  },
+  "panel": {
+    "message": "Oldalsó panel megjelenítése vagy elrejtése"
+  },
+  "loadFriends": {
+    "message": "Barátlista betöltése"
+  },
+  "signInHint": {
+    "message": "Előbb lépj be a Steam Közösségbe ebben a böngészőben."
+  },
+  "importFamily": {
+    "message": "Steam család importálása"
+  },
+  "importHint": {
+    "message": "Megnyitja a Steam családi oldalát egy másik lapon, összeveti a tagokat a barátlistáddal, majd bezárja."
+  },
+  "addToFamily": {
+    "message": "Családtag hozzáadása"
+  },
+  "loadGroups": {
+    "message": "Csoportjaim betöltése"
+  },
+  "groupUrl": {
+    "message": "vagy egy csoport URL-je"
+  },
+  "chooseGroup": {
+    "message": "Válassz csoportot"
+  },
+  "showMembers": {
+    "message": "Tagok megjelenítése"
+  },
+  "groupMore": {
+    "message": "Csak az első $1 tag látható."
+  },
+  "addPeople": {
+    "message": "Hozzáadott személyek"
+  },
+  "addHint": {
+    "message": "A hozzáadott személyek a barátlista alján jelennek meg."
+  },
+  "addPlaceholder": {
+    "message": "Profil URL, SteamID vagy barátkód (soronként egy)"
+  },
+  "self": {
+    "message": "$1 (te)"
+  },
+  "run": {
+    "message": "Kívánságlisták összesítése ($1)"
+  },
+  "tooMany": {
+    "message": "Egyszerre legfeljebb $1 személyt választhatsz."
+  },
+  "search": {
+    "message": "Szűrés játéknév szerint"
+  },
+  "sort": {
+    "message": "Rendezés"
+  },
+  "sort_wanted": {
+    "message": "Legtöbbek által kívánt"
+  },
+  "sort_discount": {
+    "message": "Legnagyobb kedvezmény"
+  },
+  "sort_price": {
+    "message": "Legalacsonyabb ár"
+  },
+  "sort_review": {
+    "message": "Legjobb értékelés"
+  },
+  "sort_release": {
+    "message": "Legújabb megjelenés"
+  },
+  "sort_name": {
+    "message": "Név"
+  },
+  "minN": {
+    "message": "$1 vagy több"
+  },
+  "released": {
+    "message": "Megjelent"
+  },
+  "hideOwn": {
+    "message": "Saját könyvtár elrejtése"
+  },
+  "hideFamily": {
+    "message": "Családi könyvtár elrejtése"
+  },
+  "region": {
+    "message": "Régió"
+  },
+  "theme": {
+    "message": "Téma"
+  },
+  "light": {
+    "message": "Világos"
+  },
+  "dark": {
+    "message": "Sötét"
+  },
+  "showAdult": {
+    "message": "Csak felnőtteknek szóló játékok megjelenítése"
+  },
+  "startTab": {
+    "message": "Induláskor megnyíló lap"
+  },
+  "lastTab": {
+    "message": "Legutóbb használt"
+  },
+  "secDisplay": {
+    "message": "Megjelenítés"
+  },
+  "secStore": {
+    "message": "Áruház"
+  },
+  "secData": {
+    "message": "Mentett adatok"
+  },
+  "erase": {
+    "message": "Mentett adatok törlése"
+  },
+  "eraseConfirm": {
+    "message": "A törléshez nyomd meg újra"
+  },
+  "bundle": {
+    "message": "Csomag: $1"
+  },
+  "reviews": {
+    "message": "$1% pozitív ($2)"
+  },
+  "emptyTitle": {
+    "message": "Kinek a kívánságlistáját szeretnéd látni?"
+  },
+  "emptyBody": {
+    "message": "Válassz ki személyeket, majd összesítsd a kívánságlistáikat."
+  },
+  "noMatch": {
+    "message": "Nincs a szűrőknek megfelelő játék."
+  },
+  "progressGames": {
+    "message": "Játékok: $1 / $2"
+  },
+  "summary": {
+    "message": "Kívánságlisták: $1 · Játékok: $2"
+  },
+  "topOnly": {
+    "message": "Az első $1 látható"
+  },
+  "pricesAsOf": {
+    "message": "Árak ekkor: $1"
+  },
+  "hiddenByLibrary": {
+    "message": "Elrejtve, mert a könyvtárban van: $1"
+  },
+  "libraryUnreadable": {
+    "message": "A könyvtár üres vagy privát, ezért nincs elrejtve: $1"
+  },
+  "privateLists": {
+    "message": "Privát vagy csak barátoknak látható kívánságlisták: $1"
+  },
+  "readSignedIn": {
+    "message": "Olvasás belépve ($1)"
+  },
+  "readSignedInNote": {
+    "message": "A Steam belépéseddel egyenként csak a veled megosztott kívánságlistákat nyitja meg."
+  },
+  "about": {
+    "message": "Nem hivatalos eszköz, a Valve Corporation és a Steam nem támogatja, és nem áll velük kapcsolatban. Az árakat ellenőrizd a Steam Áruházban. Az adatok ebben a böngészőben maradnak."
+  },
+  "needPermission": {
+    "message": "Az oldalnak engedély kell a Steam webhelyeinek olvasásához."
+  },
+  "allow": {
+    "message": "Engedélyezés"
+  },
+  "errSignedOut": {
+    "message": "Nem vagy belépve a Steambe. Lépj be, majd próbáld újra."
+  },
+  "errBusy": {
+    "message": "A Steam korlátozza a kéréseket, ezért a művelet leállt. Az eddig beolvasott adatok megmaradtak. Várj néhány percet, majd a folytatáshoz nyomd meg ugyanazt a gombot."
+  },
+  "errNetwork": {
+    "message": "Nem sikerült olvasni a Steamről. Ellenőrizd a kapcsolatot, és próbáld újra."
+  },
+  "errNotFound": {
+    "message": "Nem található: $1"
+  },
+  "errChanged": {
+    "message": "A Steam oldalainak felépítése megváltozott. A bővítményt frissíteni kell."
+  },
+  "errNoFamily": {
+    "message": "Nem található családtag. Ellenőrizd, hogy a megnyitott lapon látszik-e a családod, vagy adj hozzá tagokat a beállításokban."
+  },
+  "familyUnmatched": {
+    "message": "Nincsenek a barátlistádon: $1. Add hozzá őket a beállításokban."
+  },
+  "friends": {
+    "message": "Barátok"
+  },
+  "family": {
+    "message": "Család"
+  },
+  "groups": {
+    "message": "Csoportok"
+  },
+  "settings": {
+    "message": "Beállítások"
+  },
+  "language": {
+    "message": "Nyelv"
+  },
+  "onSale": {
+    "message": "Akciós"
+  },
+  "free": {
+    "message": "Ingyenes"
+  },
+  "comingSoon": {
+    "message": "Hamarosan jön"
+  },
+  "private": {
+    "message": "Privát"
+  },
+  "add": {
+    "message": "Hozzáadás"
+  },
+  "remove": {
+    "message": "Eltávolít"
+  },
+  "selectAll": {
+    "message": "Összes kiválasztása"
+  },
+  "selectNone": {
+    "message": "Nincs kijelölés"
+  },
+  "auto": {
+    "message": "Automatikus"
+  },
+  "signIn": {
+    "message": "Belépés"
+  },
+  "stop": {
+    "message": "Leállítás"
+  },
+  "wanted": {
+    "message": "Kívánságlista: $1"
+  },
+  "progressWishlists": {
+    "message": "Kívánságlista: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Könyvtár: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Mielőtt elkezded"
+  },
+  "consentRead": {
+    "message": "Használatkor ezeket olvassa a Steamről: barátlistád, családod és csoportjaid, a kiválasztott személyek kívánságlistái, könyvtárak (csak ha elrejted őket) és játékadatok."
+  },
+  "consentSend": {
+    "message": "Ezeknek a személyeknek a SteamID-jét csak a Steamnek küldi el. Szükség esetén a Steam belépésedet használja. A fejlesztőnek vagy másnak semmit sem küld."
+  },
+  "consentStore": {
+    "message": "Az eredményeket ebben a böngészőben tárolja, hogy legközelebb is megjelenjenek. A beállításokban törölheted őket."
+  },
+  "agree": {
+    "message": "Elfogadás és indítás"
+  },
+  "privacyPolicy": {
+    "message": "Adatvédelmi irányelvek"
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "全民 Steam 願望清單"
+  },
+  "extDesc": {
+    "message": "彙整好友、親友群組與群組成員的 Steam 願望清單，依人數顯示大家最想要的遊戲。非官方工具，與 Valve 無關。"
+  },
+  "panel": {
+    "message": "顯示或隱藏側邊面板"
+  },
+  "loadFriends": {
+    "message": "載入好友名單"
+  },
+  "signInHint": {
+    "message": "請先在此瀏覽器登入 Steam 社群。"
+  },
+  "importFamily": {
+    "message": "匯入 Steam 親友群組"
+  },
+  "importHint": {
+    "message": "在新分頁開啟 Steam 親友群組頁面，將成員與您的好友名單比對，然後關閉該頁面。"
+  },
+  "addToFamily": {
+    "message": "新增親友群組成員"
+  },
+  "loadGroups": {
+    "message": "載入我的群組"
+  },
+  "groupUrl": {
+    "message": "或輸入群組網址"
+  },
+  "chooseGroup": {
+    "message": "選擇群組"
+  },
+  "showMembers": {
+    "message": "顯示成員"
+  },
+  "groupMore": {
+    "message": "僅顯示前 $1 名成員。"
+  },
+  "addPeople": {
+    "message": "已新增的使用者"
+  },
+  "addHint": {
+    "message": "新增的使用者會顯示在好友名單最下方。"
+  },
+  "addPlaceholder": {
+    "message": "個人檔案網址、SteamID 或好友代碼（每行一位）"
+  },
+  "self": {
+    "message": "$1（您）"
+  },
+  "run": {
+    "message": "彙整願望清單（$1 人）"
+  },
+  "tooMany": {
+    "message": "一次最多選擇 $1 人。"
+  },
+  "search": {
+    "message": "依遊戲名稱篩選"
+  },
+  "sort": {
+    "message": "排序方式"
+  },
+  "sort_wanted": {
+    "message": "最多人加入願望清單"
+  },
+  "sort_discount": {
+    "message": "折扣最高"
+  },
+  "sort_price": {
+    "message": "價格最低"
+  },
+  "sort_review": {
+    "message": "評價最高"
+  },
+  "sort_release": {
+    "message": "最新發行"
+  },
+  "sort_name": {
+    "message": "名稱"
+  },
+  "minN": {
+    "message": "$1 人以上"
+  },
+  "released": {
+    "message": "已發行"
+  },
+  "hideOwn": {
+    "message": "隱藏我收藏庫中的遊戲"
+  },
+  "hideFamily": {
+    "message": "隱藏親友群組收藏庫中的遊戲"
+  },
+  "region": {
+    "message": "地區"
+  },
+  "theme": {
+    "message": "佈景主題"
+  },
+  "light": {
+    "message": "淺色"
+  },
+  "dark": {
+    "message": "深色"
+  },
+  "showAdult": {
+    "message": "顯示僅限成人的遊戲"
+  },
+  "startTab": {
+    "message": "啟動時顯示的分頁"
+  },
+  "lastTab": {
+    "message": "上次使用的"
+  },
+  "secDisplay": {
+    "message": "顯示"
+  },
+  "secStore": {
+    "message": "商店"
+  },
+  "secData": {
+    "message": "已儲存的資料"
+  },
+  "erase": {
+    "message": "清除已儲存的資料"
+  },
+  "eraseConfirm": {
+    "message": "再按一次即可清除"
+  },
+  "bundle": {
+    "message": "組合包：$1"
+  },
+  "reviews": {
+    "message": "$1% 好評（$2 篇）"
+  },
+  "emptyTitle": {
+    "message": "您想查看誰的願望清單？"
+  },
+  "emptyBody": {
+    "message": "選擇使用者，然後彙整他們的願望清單。"
+  },
+  "noMatch": {
+    "message": "沒有符合條件的遊戲。"
+  },
+  "progressGames": {
+    "message": "遊戲：$1 / $2"
+  },
+  "summary": {
+    "message": "願望清單：$1 · 遊戲：$2"
+  },
+  "topOnly": {
+    "message": "顯示前 $1 款"
+  },
+  "pricesAsOf": {
+    "message": "價格截至 $1"
+  },
+  "hiddenByLibrary": {
+    "message": "因已在收藏庫中而隱藏：$1"
+  },
+  "libraryUnreadable": {
+    "message": "收藏庫為空或設為私人，因此未隱藏：$1"
+  },
+  "privateLists": {
+    "message": "私人或僅限好友的願望清單：$1"
+  },
+  "readSignedIn": {
+    "message": "以登入狀態讀取（$1）"
+  },
+  "readSignedInNote": {
+    "message": "使用您的 Steam 登入狀態，逐一開啟僅對您公開的願望清單。"
+  },
+  "about": {
+    "message": "非官方工具，與 Valve Corporation 或 Steam 無關，亦未獲其認可。請於 Steam 商店確認價格。資料僅儲存在此瀏覽器中。"
+  },
+  "needPermission": {
+    "message": "此頁面需要讀取 Steam 網站的權限。"
+  },
+  "allow": {
+    "message": "允許"
+  },
+  "errSignedOut": {
+    "message": "您尚未登入 Steam。請登入後再試一次。"
+  },
+  "errBusy": {
+    "message": "Steam 正在限制要求，因此已停止。已讀取的內容會保留。請等待幾分鐘，然後按同一個按鈕繼續。"
+  },
+  "errNetwork": {
+    "message": "無法從 Steam 讀取。請檢查網路連線後再試一次。"
+  },
+  "errNotFound": {
+    "message": "找不到：$1"
+  },
+  "errChanged": {
+    "message": "Steam 的頁面結構已變更。此擴充功能需要更新。"
+  },
+  "errNoFamily": {
+    "message": "找不到親友群組成員。請確認開啟的分頁是否顯示您的親友群組，或在設定中新增成員。"
+  },
+  "familyUnmatched": {
+    "message": "不在您的好友名單中：$1。請在設定中新增。"
+  },
+  "friends": {
+    "message": "好友"
+  },
+  "family": {
+    "message": "親友群組"
+  },
+  "groups": {
+    "message": "群組"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "language": {
+    "message": "語言"
+  },
+  "onSale": {
+    "message": "特價中"
+  },
+  "free": {
+    "message": "免費"
+  },
+  "comingSoon": {
+    "message": "即將推出"
+  },
+  "private": {
+    "message": "私人"
+  },
+  "add": {
+    "message": "新增"
+  },
+  "remove": {
+    "message": "移除"
+  },
+  "selectAll": {
+    "message": "全選"
+  },
+  "selectNone": {
+    "message": "全部取消"
+  },
+  "auto": {
+    "message": "自動"
+  },
+  "signIn": {
+    "message": "登入"
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "wanted": {
+    "message": "願望清單：$1"
+  },
+  "progressWishlists": {
+    "message": "願望清單：$1 / $2"
+  },
+  "progressLibraries": {
+    "message": "收藏庫：$1 / $2"
+  },
+  "consentTitle": {
+    "message": "開始之前"
+  },
+  "consentRead": {
+    "message": "使用時會從 Steam 讀取：您的好友名單、親友群組與群組，所選使用者的願望清單，收藏庫（僅在您隱藏收藏庫中的遊戲時），以及遊戲資訊。"
+  },
+  "consentSend": {
+    "message": "僅向 Steam 傳送這些使用者的 SteamID。必要時會使用您的 Steam 登入狀態。不會向開發者或任何第三方傳送任何內容。"
+  },
+  "consentStore": {
+    "message": "結果會儲存在此瀏覽器中，以便下次顯示。您可以在設定中清除。"
+  },
+  "agree": {
+    "message": "同意並開始"
+  },
+  "privacyPolicy": {
+    "message": "隱私權政策"
+  }
+}

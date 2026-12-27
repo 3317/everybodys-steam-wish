@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "รวมสิ่งที่อยากได้บน Steam ของเพื่อน ครอบครัว และกลุ่ม เรียงตามจำนวนคน ไม่เป็นทางการและไม่เกี่ยวข้องกับ Valve"
+  },
+  "panel": {
+    "message": "แสดงหรือซ่อนแผงด้านข้าง"
+  },
+  "loadFriends": {
+    "message": "โหลดรายชื่อเพื่อน"
+  },
+  "signInHint": {
+    "message": "โปรดเข้าสู่ระบบชุมชน Steam ในเบราว์เซอร์นี้ก่อน"
+  },
+  "importFamily": {
+    "message": "นำเข้าครอบครัว Steam"
+  },
+  "importHint": {
+    "message": "เปิดหน้าครอบครัวของ Steam ในแท็บอื่น จับคู่สมาชิกกับรายชื่อเพื่อนของคุณ แล้วปิดแท็บนั้น"
+  },
+  "addToFamily": {
+    "message": "เพิ่มสมาชิกในครอบครัว"
+  },
+  "loadGroups": {
+    "message": "โหลดกลุ่มของฉัน"
+  },
+  "groupUrl": {
+    "message": "หรือ URL ของกลุ่ม"
+  },
+  "chooseGroup": {
+    "message": "เลือกกลุ่ม"
+  },
+  "showMembers": {
+    "message": "แสดงสมาชิก"
+  },
+  "groupMore": {
+    "message": "แสดงเฉพาะสมาชิก $1 คนแรก"
+  },
+  "addPeople": {
+    "message": "ผู้ใช้ที่เพิ่ม"
+  },
+  "addHint": {
+    "message": "ผู้ใช้ที่เพิ่มจะแสดงที่ด้านล่างสุดของรายชื่อเพื่อน"
+  },
+  "addPlaceholder": {
+    "message": "URL โปรไฟล์, SteamID หรือรหัสเพื่อน (บรรทัดละหนึ่งคน)"
+  },
+  "self": {
+    "message": "$1 (คุณ)"
+  },
+  "run": {
+    "message": "รวมสิ่งที่อยากได้ ($1 คน)"
+  },
+  "tooMany": {
+    "message": "เลือกได้ไม่เกิน $1 คนต่อครั้ง"
+  },
+  "search": {
+    "message": "กรองตามชื่อเกม"
+  },
+  "sort": {
+    "message": "เรียงตาม"
+  },
+  "sort_wanted": {
+    "message": "อยากได้มากที่สุด"
+  },
+  "sort_discount": {
+    "message": "ส่วนลดมากที่สุด"
+  },
+  "sort_price": {
+    "message": "ราคาต่ำสุด"
+  },
+  "sort_review": {
+    "message": "บทวิจารณ์ดีที่สุด"
+  },
+  "sort_release": {
+    "message": "วางจำหน่ายล่าสุด"
+  },
+  "sort_name": {
+    "message": "ชื่อ"
+  },
+  "minN": {
+    "message": "$1 คนขึ้นไป"
+  },
+  "released": {
+    "message": "วางจำหน่ายแล้ว"
+  },
+  "hideOwn": {
+    "message": "ซ่อนเกมในคลังของฉัน"
+  },
+  "hideFamily": {
+    "message": "ซ่อนเกมในคลังของครอบครัว"
+  },
+  "region": {
+    "message": "ภูมิภาค"
+  },
+  "theme": {
+    "message": "ธีม"
+  },
+  "light": {
+    "message": "สว่าง"
+  },
+  "dark": {
+    "message": "มืด"
+  },
+  "showAdult": {
+    "message": "แสดงเกมสำหรับผู้ใหญ่เท่านั้น"
+  },
+  "startTab": {
+    "message": "แท็บที่แสดงเมื่อเริ่ม"
+  },
+  "lastTab": {
+    "message": "ที่ใช้ล่าสุด"
+  },
+  "secDisplay": {
+    "message": "การแสดงผล"
+  },
+  "secStore": {
+    "message": "ร้านค้า"
+  },
+  "secData": {
+    "message": "ข้อมูลที่บันทึกไว้"
+  },
+  "erase": {
+    "message": "ลบข้อมูลที่บันทึกไว้"
+  },
+  "eraseConfirm": {
+    "message": "กดอีกครั้งเพื่อลบ"
+  },
+  "bundle": {
+    "message": "ชุดรวม: $1"
+  },
+  "reviews": {
+    "message": "แง่บวก $1% ($2)"
+  },
+  "emptyTitle": {
+    "message": "คุณต้องการดูสิ่งที่อยากได้ของใคร"
+  },
+  "emptyBody": {
+    "message": "เลือกผู้ใช้ แล้วรวมสิ่งที่อยากได้ของพวกเขา"
+  },
+  "noMatch": {
+    "message": "ไม่มีเกมที่ตรงกับตัวกรองเหล่านี้"
+  },
+  "progressGames": {
+    "message": "เกม: $1 / $2"
+  },
+  "summary": {
+    "message": "สิ่งที่อยากได้: $1 · เกม: $2"
+  },
+  "topOnly": {
+    "message": "แสดง $1 อันดับแรก"
+  },
+  "pricesAsOf": {
+    "message": "ราคา ณ $1"
+  },
+  "hiddenByLibrary": {
+    "message": "ซ่อนเพราะอยู่ในคลัง: $1"
+  },
+  "libraryUnreadable": {
+    "message": "คลังว่างหรือเป็นส่วนตัว จึงไม่ได้ซ่อน: $1"
+  },
+  "privateLists": {
+    "message": "สิ่งที่อยากได้ที่เป็นส่วนตัวหรือเฉพาะเพื่อน: $1"
+  },
+  "readSignedIn": {
+    "message": "อ่านขณะเข้าสู่ระบบ ($1)"
+  },
+  "readSignedInNote": {
+    "message": "ใช้การเข้าสู่ระบบ Steam ของคุณเพื่อเปิดเฉพาะรายการที่แบ่งปันกับคุณ ทีละรายการ"
+  },
+  "about": {
+    "message": "เครื่องมือไม่เป็นทางการ ไม่มีความเกี่ยวข้องหรือได้รับการรับรองจาก Valve Corporation หรือ Steam โปรดตรวจสอบราคาที่ร้านค้า Steam ข้อมูลจะอยู่ในเบราว์เซอร์นี้เท่านั้น"
+  },
+  "needPermission": {
+    "message": "หน้านี้ต้องการสิทธิ์ในการอ่านเว็บไซต์ของ Steam"
+  },
+  "allow": {
+    "message": "อนุญาต"
+  },
+  "errSignedOut": {
+    "message": "คุณยังไม่ได้เข้าสู่ระบบ Steam โปรดเข้าสู่ระบบแล้วลองอีกครั้ง"
+  },
+  "errBusy": {
+    "message": "Steam กำลังจำกัดคำขอ จึงหยุดทำงาน ข้อมูลที่อ่านแล้วยังอยู่ โปรดรอสักครู่ แล้วกดปุ่มเดิมเพื่อทำต่อ"
+  },
+  "errNetwork": {
+    "message": "ไม่สามารถอ่านจาก Steam ได้ โปรดตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง"
+  },
+  "errNotFound": {
+    "message": "ไม่พบ: $1"
+  },
+  "errChanged": {
+    "message": "รูปแบบหน้าเว็บของ Steam เปลี่ยนไป ส่วนขยายนี้ต้องได้รับการอัปเดต"
+  },
+  "errNoFamily": {
+    "message": "ไม่พบสมาชิกในครอบครัว โปรดตรวจสอบว่าแท็บที่เปิดแสดงครอบครัวของคุณหรือไม่ หรือเพิ่มสมาชิกในการตั้งค่า"
+  },
+  "familyUnmatched": {
+    "message": "ไม่อยู่ในรายชื่อเพื่อนของคุณ: $1 โปรดเพิ่มในการตั้งค่า"
+  },
+  "friends": {
+    "message": "เพื่อน"
+  },
+  "family": {
+    "message": "ครอบครัว"
+  },
+  "groups": {
+    "message": "กลุ่ม"
+  },
+  "settings": {
+    "message": "การตั้งค่า"
+  },
+  "language": {
+    "message": "ภาษา"
+  },
+  "onSale": {
+    "message": "ลดราคา"
+  },
+  "free": {
+    "message": "ฟรี"
+  },
+  "comingSoon": {
+    "message": "เร็ว ๆ นี้"
+  },
+  "private": {
+    "message": "ส่วนตัว"
+  },
+  "add": {
+    "message": "เพิ่ม"
+  },
+  "remove": {
+    "message": "ลบ"
+  },
+  "selectAll": {
+    "message": "เลือกทั้งหมด"
+  },
+  "selectNone": {
+    "message": "ไม่เลือกทั้งหมด"
+  },
+  "auto": {
+    "message": "อัตโนมัติ"
+  },
+  "signIn": {
+    "message": "เข้าสู่ระบบ"
+  },
+  "stop": {
+    "message": "หยุด"
+  },
+  "wanted": {
+    "message": "สิ่งที่อยากได้: $1"
+  },
+  "progressWishlists": {
+    "message": "สิ่งที่อยากได้: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "คลัง: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "ก่อนเริ่มใช้งาน"
+  },
+  "consentRead": {
+    "message": "เมื่อใช้งานจะอ่านจาก Steam: รายชื่อเพื่อน ครอบครัว และกลุ่มของคุณ สิ่งที่อยากได้ของผู้ที่คุณเลือก คลัง (เฉพาะเมื่อคุณซ่อน) และข้อมูลเกม"
+  },
+  "consentSend": {
+    "message": "ส่ง SteamID ของคนเหล่านั้นไปยัง Steam เท่านั้น และใช้การเข้าสู่ระบบ Steam ของคุณเมื่อจำเป็น ไม่มีการส่งข้อมูลใดให้ผู้พัฒนาหรือผู้อื่น"
+  },
+  "consentStore": {
+    "message": "เก็บผลลัพธ์ไว้ในเบราว์เซอร์นี้เพื่อแสดงในครั้งต่อไป คุณลบได้ในการตั้งค่า"
+  },
+  "agree": {
+    "message": "ยอมรับและเริ่ม"
+  },
+  "privacyPolicy": {
+    "message": "นโยบายความเป็นส่วนตัว"
+  }
+}

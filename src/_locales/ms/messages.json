@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Menjumlahkan senarai hajat Steam rakan, keluarga dan kumpulan anda. Tidak rasmi; tiada kaitan dengan Valve."
+  },
+  "panel": {
+    "message": "Tunjukkan atau sembunyikan panel sisi"
+  },
+  "loadFriends": {
+    "message": "Muatkan senarai rakan"
+  },
+  "signInHint": {
+    "message": "Daftar masuk ke Komuniti Steam dalam pelayar ini dahulu."
+  },
+  "importFamily": {
+    "message": "Import Keluarga Steam"
+  },
+  "importHint": {
+    "message": "Membuka halaman keluarga Steam dalam tab lain, memadankan ahli dengan senarai rakan anda, kemudian menutupnya."
+  },
+  "addToFamily": {
+    "message": "Tambah ahli keluarga"
+  },
+  "loadGroups": {
+    "message": "Muatkan kumpulan saya"
+  },
+  "groupUrl": {
+    "message": "atau URL kumpulan"
+  },
+  "chooseGroup": {
+    "message": "Pilih kumpulan"
+  },
+  "showMembers": {
+    "message": "Tunjukkan ahli"
+  },
+  "groupMore": {
+    "message": "Hanya menunjukkan $1 ahli pertama."
+  },
+  "addPeople": {
+    "message": "Orang yang ditambah"
+  },
+  "addHint": {
+    "message": "Orang yang ditambah muncul di bahagian bawah senarai rakan."
+  },
+  "addPlaceholder": {
+    "message": "URL profil, SteamID atau kod rakan (satu setiap baris)"
+  },
+  "self": {
+    "message": "$1 (anda)"
+  },
+  "run": {
+    "message": "Jumlahkan senarai hajat ($1)"
+  },
+  "tooMany": {
+    "message": "Pilih maksimum $1 orang pada satu masa."
+  },
+  "search": {
+    "message": "Tapis mengikut nama permainan"
+  },
+  "sort": {
+    "message": "Isih mengikut"
+  },
+  "sort_wanted": {
+    "message": "Paling banyak dihajati"
+  },
+  "sort_discount": {
+    "message": "Diskaun terbesar"
+  },
+  "sort_price": {
+    "message": "Harga terendah"
+  },
+  "sort_review": {
+    "message": "Ulasan terbaik"
+  },
+  "sort_release": {
+    "message": "Keluaran terbaharu"
+  },
+  "sort_name": {
+    "message": "Nama"
+  },
+  "minN": {
+    "message": "$1 atau lebih"
+  },
+  "released": {
+    "message": "Telah dikeluarkan"
+  },
+  "hideOwn": {
+    "message": "Sembunyikan pustaka saya"
+  },
+  "hideFamily": {
+    "message": "Sembunyikan pustaka keluarga"
+  },
+  "region": {
+    "message": "Rantau"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "light": {
+    "message": "Cerah"
+  },
+  "dark": {
+    "message": "Gelap"
+  },
+  "showAdult": {
+    "message": "Tunjukkan permainan dewasa sahaja"
+  },
+  "startTab": {
+    "message": "Tab semasa dibuka"
+  },
+  "lastTab": {
+    "message": "Terakhir digunakan"
+  },
+  "secDisplay": {
+    "message": "Paparan"
+  },
+  "secStore": {
+    "message": "Gedung"
+  },
+  "secData": {
+    "message": "Data yang disimpan"
+  },
+  "erase": {
+    "message": "Padamkan data yang disimpan"
+  },
+  "eraseConfirm": {
+    "message": "Tekan sekali lagi untuk memadam"
+  },
+  "bundle": {
+    "message": "Himpunan: $1"
+  },
+  "reviews": {
+    "message": "$1% positif ($2)"
+  },
+  "emptyTitle": {
+    "message": "Senarai hajat siapa yang anda mahu lihat?"
+  },
+  "emptyBody": {
+    "message": "Pilih orang, kemudian jumlahkan senarai hajat mereka."
+  },
+  "noMatch": {
+    "message": "Tiada permainan yang sepadan dengan penapis ini."
+  },
+  "progressGames": {
+    "message": "Permainan: $1 / $2"
+  },
+  "summary": {
+    "message": "Senarai hajat: $1 · Permainan: $2"
+  },
+  "topOnly": {
+    "message": "Menunjukkan $1 teratas"
+  },
+  "pricesAsOf": {
+    "message": "Harga setakat $1"
+  },
+  "hiddenByLibrary": {
+    "message": "Disembunyikan kerana ada dalam pustaka: $1"
+  },
+  "libraryUnreadable": {
+    "message": "Pustaka kosong atau peribadi, jadi tidak disembunyikan: $1"
+  },
+  "privateLists": {
+    "message": "Senarai hajat peribadi atau rakan sahaja: $1"
+  },
+  "readSignedIn": {
+    "message": "Baca semasa didaftar masuk ($1)"
+  },
+  "readSignedInNote": {
+    "message": "Menggunakan daftar masuk Steam anda untuk membuka satu demi satu hanya senarai hajat yang dikongsi dengan anda."
+  },
+  "about": {
+    "message": "Alat tidak rasmi, tiada kaitan dengan atau disokong oleh Valve Corporation atau Steam. Semak harga di Gedung Steam. Data kekal dalam pelayar ini."
+  },
+  "needPermission": {
+    "message": "Halaman ini memerlukan kebenaran untuk membaca laman Steam."
+  },
+  "allow": {
+    "message": "Benarkan"
+  },
+  "errSignedOut": {
+    "message": "Anda belum mendaftar masuk ke Steam. Daftar masuk, kemudian cuba lagi."
+  },
+  "errBusy": {
+    "message": "Steam sedang mengehadkan permintaan, jadi proses dihentikan. Data yang telah dibaca dikekalkan. Tunggu beberapa minit, kemudian tekan butang yang sama untuk menyambung."
+  },
+  "errNetwork": {
+    "message": "Tidak dapat membaca daripada Steam. Semak sambungan anda dan cuba lagi."
+  },
+  "errNotFound": {
+    "message": "Tidak dijumpai: $1"
+  },
+  "errChanged": {
+    "message": "Susun atur halaman Steam telah berubah. Sambungan ini perlu dikemas kini."
+  },
+  "errNoFamily": {
+    "message": "Tiada ahli keluarga dijumpai. Semak sama ada tab yang dibuka menunjukkan keluarga anda, atau tambah ahli dalam tetapan."
+  },
+  "familyUnmatched": {
+    "message": "Tiada dalam senarai rakan anda: $1. Tambah mereka dalam tetapan."
+  },
+  "friends": {
+    "message": "Rakan"
+  },
+  "family": {
+    "message": "Keluarga"
+  },
+  "groups": {
+    "message": "Kumpulan"
+  },
+  "settings": {
+    "message": "Tetapan"
+  },
+  "language": {
+    "message": "Bahasa"
+  },
+  "onSale": {
+    "message": "Sedang Diskaun"
+  },
+  "free": {
+    "message": "Percuma"
+  },
+  "comingSoon": {
+    "message": "Akan Datang"
+  },
+  "private": {
+    "message": "Peribadi"
+  },
+  "add": {
+    "message": "Tambah"
+  },
+  "remove": {
+    "message": "Alih Keluar"
+  },
+  "selectAll": {
+    "message": "Pilih semua"
+  },
+  "selectNone": {
+    "message": "Nyahpilih semua"
+  },
+  "auto": {
+    "message": "Auto"
+  },
+  "signIn": {
+    "message": "Daftar masuk"
+  },
+  "stop": {
+    "message": "Hentikan"
+  },
+  "wanted": {
+    "message": "Senarai Hajat: $1"
+  },
+  "progressWishlists": {
+    "message": "Senarai Hajat: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Pustaka: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Sebelum bermula"
+  },
+  "consentRead": {
+    "message": "Apabila digunakan, membaca daripada Steam: senarai rakan, keluarga dan kumpulan anda, senarai hajat orang yang anda pilih, pustaka (hanya apabila disembunyikan) dan maklumat permainan."
+  },
+  "consentSend": {
+    "message": "Menghantar SteamID orang tersebut kepada Steam sahaja. Daftar masuk Steam anda digunakan apabila perlu. Tiada apa-apa dihantar kepada pembangun atau pihak lain."
+  },
+  "consentStore": {
+    "message": "Menyimpan keputusan dalam pelayar ini supaya dipaparkan lagi. Anda boleh memadamkannya dalam tetapan."
+  },
+  "agree": {
+    "message": "Setuju dan mula"
+  },
+  "privacyPolicy": {
+    "message": "Dasar privasi"
+  }
+}

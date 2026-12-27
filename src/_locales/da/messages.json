@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Samler Steam-ønskelisterne fra dine venner, din familie og dine grupper. Uofficiel, ikke tilknyttet Valve."
+  },
+  "panel": {
+    "message": "Vis eller skjul sidepanelet"
+  },
+  "loadFriends": {
+    "message": "Indlæs venneliste"
+  },
+  "signInHint": {
+    "message": "Log først på Steam-fællesskabet i denne browser."
+  },
+  "importFamily": {
+    "message": "Importér Steam-familie"
+  },
+  "importHint": {
+    "message": "Åbner Steams familieside i en anden fane, sammenligner medlemmerne med din venneliste og lukker den igen."
+  },
+  "addToFamily": {
+    "message": "Tilføj et familiemedlem"
+  },
+  "loadGroups": {
+    "message": "Indlæs mine grupper"
+  },
+  "groupUrl": {
+    "message": "eller en gruppe-URL"
+  },
+  "chooseGroup": {
+    "message": "Vælg en gruppe"
+  },
+  "showMembers": {
+    "message": "Vis medlemmer"
+  },
+  "groupMore": {
+    "message": "Viser kun de første $1 medlemmer."
+  },
+  "addPeople": {
+    "message": "Tilføjede personer"
+  },
+  "addHint": {
+    "message": "Tilføjede personer vises nederst på vennelisten."
+  },
+  "addPlaceholder": {
+    "message": "Profil-URL, SteamID eller vennekode (én pr. linje)"
+  },
+  "self": {
+    "message": "$1 (dig)"
+  },
+  "run": {
+    "message": "Saml ønskelister ($1)"
+  },
+  "tooMany": {
+    "message": "Vælg højst $1 personer ad gangen."
+  },
+  "search": {
+    "message": "Filtrer efter spilnavn"
+  },
+  "sort": {
+    "message": "Sortér efter"
+  },
+  "sort_wanted": {
+    "message": "Mest ønskede"
+  },
+  "sort_discount": {
+    "message": "Største rabat"
+  },
+  "sort_price": {
+    "message": "Laveste pris"
+  },
+  "sort_review": {
+    "message": "Bedste anmeldelser"
+  },
+  "sort_release": {
+    "message": "Nyeste udgivelse"
+  },
+  "sort_name": {
+    "message": "Navn"
+  },
+  "minN": {
+    "message": "$1 eller flere"
+  },
+  "released": {
+    "message": "Udgivet"
+  },
+  "hideOwn": {
+    "message": "Skjul mit bibliotek"
+  },
+  "hideFamily": {
+    "message": "Skjul familiens bibliotek"
+  },
+  "region": {
+    "message": "Region"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "light": {
+    "message": "Lyst"
+  },
+  "dark": {
+    "message": "Mørkt"
+  },
+  "showAdult": {
+    "message": "Vis spil kun for voksne"
+  },
+  "startTab": {
+    "message": "Fane ved start"
+  },
+  "lastTab": {
+    "message": "Senest brugt"
+  },
+  "secDisplay": {
+    "message": "Visning"
+  },
+  "secStore": {
+    "message": "Butik"
+  },
+  "secData": {
+    "message": "Gemte data"
+  },
+  "erase": {
+    "message": "Slet gemte data"
+  },
+  "eraseConfirm": {
+    "message": "Tryk igen for at slette"
+  },
+  "bundle": {
+    "message": "Pakke: $1"
+  },
+  "reviews": {
+    "message": "$1 % positive ($2)"
+  },
+  "emptyTitle": {
+    "message": "Hvis ønskelister vil du se?"
+  },
+  "emptyBody": {
+    "message": "Vælg personer, og saml derefter deres ønskelister."
+  },
+  "noMatch": {
+    "message": "Ingen spil passer til disse filtre."
+  },
+  "progressGames": {
+    "message": "Spil: $1 / $2"
+  },
+  "summary": {
+    "message": "Ønskelister: $1 · Spil: $2"
+  },
+  "topOnly": {
+    "message": "Viser de første $1"
+  },
+  "pricesAsOf": {
+    "message": "Priser pr. $1"
+  },
+  "hiddenByLibrary": {
+    "message": "Skjult, fordi de er i biblioteket: $1"
+  },
+  "libraryUnreadable": {
+    "message": "Biblioteket er tomt eller privat og derfor ikke skjult: $1"
+  },
+  "privateLists": {
+    "message": "Private ønskelister eller kun for venner: $1"
+  },
+  "readSignedIn": {
+    "message": "Læs som logget på ($1)"
+  },
+  "readSignedInNote": {
+    "message": "Bruger dit Steam-login til at åbne de ønskelister, der er delt med dig, én ad gangen."
+  },
+  "about": {
+    "message": "Uofficielt værktøj, ikke tilknyttet eller godkendt af Valve Corporation eller Steam. Tjek priser i Steam-butikken. Data bliver i denne browser."
+  },
+  "needPermission": {
+    "message": "Denne side kræver tilladelse til at læse Steams websteder."
+  },
+  "allow": {
+    "message": "Tillad"
+  },
+  "errSignedOut": {
+    "message": "Du er ikke logget på Steam. Log på, og prøv igen."
+  },
+  "errBusy": {
+    "message": "Steam begrænser antallet af forespørgsler, så handlingen blev stoppet. Det, der er læst, er gemt. Vent et par minutter, og tryk på samme knap for at fortsætte."
+  },
+  "errNetwork": {
+    "message": "Kunne ikke læse fra Steam. Tjek din forbindelse, og prøv igen."
+  },
+  "errNotFound": {
+    "message": "Ikke fundet: $1"
+  },
+  "errChanged": {
+    "message": "Steams sideopbygning er ændret. Denne udvidelse skal opdateres."
+  },
+  "errNoFamily": {
+    "message": "Ingen familiemedlemmer fundet. Tjek, om den åbne fane viser din familie, eller tilføj medlemmer i indstillingerne."
+  },
+  "familyUnmatched": {
+    "message": "Ikke på din venneliste: $1. Tilføj dem i indstillingerne."
+  },
+  "friends": {
+    "message": "Venner"
+  },
+  "family": {
+    "message": "Familie"
+  },
+  "groups": {
+    "message": "Grupper"
+  },
+  "settings": {
+    "message": "Indstillinger"
+  },
+  "language": {
+    "message": "Sprog"
+  },
+  "onSale": {
+    "message": "På udsalg"
+  },
+  "free": {
+    "message": "Gratis"
+  },
+  "comingSoon": {
+    "message": "Kommer snart"
+  },
+  "private": {
+    "message": "Privat"
+  },
+  "add": {
+    "message": "Tilføj"
+  },
+  "remove": {
+    "message": "Fjern"
+  },
+  "selectAll": {
+    "message": "Vælg alle"
+  },
+  "selectNone": {
+    "message": "Fravælg alle"
+  },
+  "auto": {
+    "message": "Automatisk"
+  },
+  "signIn": {
+    "message": "Log på"
+  },
+  "stop": {
+    "message": "Stop"
+  },
+  "wanted": {
+    "message": "Ønskeliste: $1"
+  },
+  "progressWishlists": {
+    "message": "Ønskeliste: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Bibliotek: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Før du starter"
+  },
+  "consentRead": {
+    "message": "Læser fra Steam, når du bruger den: din venneliste, familie og grupper, ønskelister for de personer, du vælger, biblioteker (kun når du skjuler dem) og spiloplysninger."
+  },
+  "consentSend": {
+    "message": "Sender disse personers SteamID kun til Steam. Dit Steam-login bruges, hvor det er nødvendigt. Intet sendes til udvikleren eller andre."
+  },
+  "consentStore": {
+    "message": "Gemmer resultaterne i denne browser, så de vises næste gang. Du kan slette dem i indstillingerne."
+  },
+  "agree": {
+    "message": "Acceptér og start"
+  },
+  "privacyPolicy": {
+    "message": "Privatlivspolitik"
+  }
+}

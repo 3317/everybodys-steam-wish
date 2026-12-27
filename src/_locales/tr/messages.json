@@ -1,0 +1,278 @@
+{
+  "extName": {
+    "message": "Everybody's Steam Wish"
+  },
+  "extDesc": {
+    "message": "Arkadaşlarınızın, ailenizin ve gruplarınızın Steam istek listelerini birleştirir. Resmî değildir, Valve ile ilgisi yoktur."
+  },
+  "panel": {
+    "message": "Yan paneli göster veya gizle"
+  },
+  "loadFriends": {
+    "message": "Arkadaş listesini yükle"
+  },
+  "signInHint": {
+    "message": "Önce bu tarayıcıda Steam Topluluğu'na giriş yapın."
+  },
+  "importFamily": {
+    "message": "Steam Ailesini içe aktar"
+  },
+  "importHint": {
+    "message": "Steam'in aile sayfasını başka bir sekmede açar, üyeleri arkadaş listenizle eşleştirir ve sayfayı kapatır."
+  },
+  "addToFamily": {
+    "message": "Aile üyesi ekle"
+  },
+  "loadGroups": {
+    "message": "Gruplarımı yükle"
+  },
+  "groupUrl": {
+    "message": "veya bir grup URL'si"
+  },
+  "chooseGroup": {
+    "message": "Bir grup seçin"
+  },
+  "showMembers": {
+    "message": "Üyeleri göster"
+  },
+  "groupMore": {
+    "message": "Yalnızca ilk $1 üye gösteriliyor."
+  },
+  "addPeople": {
+    "message": "Eklenen kişiler"
+  },
+  "addHint": {
+    "message": "Eklenen kişiler arkadaş listesinin en altında görünür."
+  },
+  "addPlaceholder": {
+    "message": "Profil URL'si, SteamID veya arkadaş kodu (her satıra bir tane)"
+  },
+  "self": {
+    "message": "$1 (siz)"
+  },
+  "run": {
+    "message": "İstek listelerini birleştir ($1)"
+  },
+  "tooMany": {
+    "message": "Bir seferde en fazla $1 kişi seçin."
+  },
+  "search": {
+    "message": "Oyun adına göre filtrele"
+  },
+  "sort": {
+    "message": "Sıralama"
+  },
+  "sort_wanted": {
+    "message": "En çok istenen"
+  },
+  "sort_discount": {
+    "message": "En yüksek indirim"
+  },
+  "sort_price": {
+    "message": "En düşük fiyat"
+  },
+  "sort_review": {
+    "message": "En iyi incelemeler"
+  },
+  "sort_release": {
+    "message": "En yeni çıkan"
+  },
+  "sort_name": {
+    "message": "Ad"
+  },
+  "minN": {
+    "message": "$1 veya daha fazla"
+  },
+  "released": {
+    "message": "Çıkmış"
+  },
+  "hideOwn": {
+    "message": "Kütüphanemi gizle"
+  },
+  "hideFamily": {
+    "message": "Aile kütüphanesini gizle"
+  },
+  "region": {
+    "message": "Bölge"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "light": {
+    "message": "Açık"
+  },
+  "dark": {
+    "message": "Koyu"
+  },
+  "showAdult": {
+    "message": "Yetişkinlere özel oyunları göster"
+  },
+  "startTab": {
+    "message": "Açılışta gösterilen sekme"
+  },
+  "lastTab": {
+    "message": "Son kullanılan"
+  },
+  "secDisplay": {
+    "message": "Görünüm"
+  },
+  "secStore": {
+    "message": "Mağaza"
+  },
+  "secData": {
+    "message": "Kayıtlı veriler"
+  },
+  "erase": {
+    "message": "Kayıtlı verileri sil"
+  },
+  "eraseConfirm": {
+    "message": "Silmek için tekrar basın"
+  },
+  "bundle": {
+    "message": "Paket: $1"
+  },
+  "reviews": {
+    "message": "%$1 olumlu ($2)"
+  },
+  "emptyTitle": {
+    "message": "Kimin istek listesini görmek istersiniz?"
+  },
+  "emptyBody": {
+    "message": "Kişileri seçin, ardından istek listelerini birleştirin."
+  },
+  "noMatch": {
+    "message": "Bu filtrelere uyan oyun yok."
+  },
+  "progressGames": {
+    "message": "Oyun: $1 / $2"
+  },
+  "summary": {
+    "message": "İstek listesi: $1 · Oyun: $2"
+  },
+  "topOnly": {
+    "message": "İlk $1 gösteriliyor"
+  },
+  "pricesAsOf": {
+    "message": "$1 itibarıyla fiyatlar"
+  },
+  "hiddenByLibrary": {
+    "message": "Kütüphanede olduğu için gizlenen: $1"
+  },
+  "libraryUnreadable": {
+    "message": "Kütüphane boş veya gizli olduğundan gizlenemedi: $1"
+  },
+  "privateLists": {
+    "message": "Gizli veya yalnızca arkadaşlara açık istek listeleri: $1"
+  },
+  "readSignedIn": {
+    "message": "Giriş yapmış olarak oku ($1)"
+  },
+  "readSignedInNote": {
+    "message": "Steam girişinizi kullanarak yalnızca sizinle paylaşılan istek listelerini tek tek açar."
+  },
+  "about": {
+    "message": "Resmî olmayan araç; Valve Corporation veya Steam ile bağlantılı değildir ve onlar tarafından onaylanmamıştır. Fiyatları Steam Mağazası'ndan kontrol edin. Veriler bu tarayıcıda kalır."
+  },
+  "needPermission": {
+    "message": "Bu sayfanın Steam sitelerini okumak için izne ihtiyacı var."
+  },
+  "allow": {
+    "message": "İzin ver"
+  },
+  "errSignedOut": {
+    "message": "Steam'e giriş yapmadınız. Giriş yapıp tekrar deneyin."
+  },
+  "errBusy": {
+    "message": "Steam istekleri sınırladığı için işlem durduruldu. Şimdiye kadar okunanlar korundu. Birkaç dakika bekleyin, ardından devam etmek için aynı düğmeye basın."
+  },
+  "errNetwork": {
+    "message": "Steam'den okunamadı. Bağlantınızı kontrol edip tekrar deneyin."
+  },
+  "errNotFound": {
+    "message": "Bulunamadı: $1"
+  },
+  "errChanged": {
+    "message": "Steam'in sayfa düzeni değişti. Bu uzantının güncellenmesi gerekiyor."
+  },
+  "errNoFamily": {
+    "message": "Aile üyesi bulunamadı. Açılan sekmede ailenizin görünüp görünmediğini kontrol edin veya ayarlardan üye ekleyin."
+  },
+  "familyUnmatched": {
+    "message": "Arkadaş listenizde yok: $1. Ayarlardan ekleyin."
+  },
+  "friends": {
+    "message": "Arkadaşlar"
+  },
+  "family": {
+    "message": "Aile"
+  },
+  "groups": {
+    "message": "Gruplar"
+  },
+  "settings": {
+    "message": "Ayarlar"
+  },
+  "language": {
+    "message": "Dil"
+  },
+  "onSale": {
+    "message": "İndirimde"
+  },
+  "free": {
+    "message": "Ücretsiz"
+  },
+  "comingSoon": {
+    "message": "Pek Yakında"
+  },
+  "private": {
+    "message": "Gizli"
+  },
+  "add": {
+    "message": "Ekle"
+  },
+  "remove": {
+    "message": "Kaldır"
+  },
+  "selectAll": {
+    "message": "Tümünü seç"
+  },
+  "selectNone": {
+    "message": "Hiçbirini seçme"
+  },
+  "auto": {
+    "message": "Otomatik"
+  },
+  "signIn": {
+    "message": "Giriş Yap"
+  },
+  "stop": {
+    "message": "Durdur"
+  },
+  "wanted": {
+    "message": "İstek Listesi: $1"
+  },
+  "progressWishlists": {
+    "message": "İstek Listesi: $1 / $2"
+  },
+  "progressLibraries": {
+    "message": "Kütüphane: $1 / $2"
+  },
+  "consentTitle": {
+    "message": "Başlamadan önce"
+  },
+  "consentRead": {
+    "message": "Kullandığınızda Steam'den şunları okur: arkadaş listeniz, aileniz ve gruplarınız, seçtiğiniz kişilerin istek listeleri, kütüphaneler (yalnızca gizlediğinizde) ve oyun bilgileri."
+  },
+  "consentSend": {
+    "message": "Bu kişilerin SteamID'lerini yalnızca Steam'e gönderir. Gerektiğinde Steam girişiniz kullanılır. Geliştiriciye veya başkasına hiçbir şey gönderilmez."
+  },
+  "consentStore": {
+    "message": "Sonuçları bir dahaki sefere göstermek için bu tarayıcıda saklar. Ayarlardan silebilirsiniz."
+  },
+  "agree": {
+    "message": "Kabul et ve başla"
+  },
+  "privacyPolicy": {
+    "message": "Gizlilik politikası"
+  }
+}
