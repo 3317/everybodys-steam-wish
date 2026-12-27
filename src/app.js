@@ -129,6 +129,7 @@ function h(tag, props = {}, ...children) {
 const button = (name, text, onclick, props = {}) => h('button', { type: 'button', onclick, ...props }, icon(name), text);
 const options = (entries, value) => entries.map(([v, text]) => h('option', { value: v, selected: v === value }, text));
 const number = (n) => n.toLocaleString(localeTag());
+const dateTime = (at) => new Date(at).toLocaleString(localeTag(), { dateStyle: 'short', timeStyle: 'short' });
 
 function nameOf(id) {
   const name = people.get(id)?.name ?? id;
@@ -516,9 +517,13 @@ function renderHidden(ids) {
   const unread = ids.filter((id) => wishlists.get(id)?.status === 'hidden');
   // Signed-in reading is only offered for people the user is connected to, never for group strangers.
   const mine = new Set([saved.self, ...saved.friends, ...saved.family]);
-  const retry = unread.filter((id) => mine.has(id));
-  $('hidden').hidden = !unread.length;
-  $('hidden').replaceChildren(icon('lock'), h('span', {}, t('privateLists', unread.length)),
+  // Lists the public API could not refresh, so they are older than the last round-up.
+  const stale = ids.filter((id) => wishlists.get(id)?.checked && Date.now() - wishlists.get(id).at > FRESH_FOR);
+  const retry = [...unread, ...stale].filter((id) => mine.has(id));
+  $('hidden').hidden = !unread.length && !stale.length;
+  $('hidden').replaceChildren(icon('lock'),
+    ...(unread.length ? [h('span', {}, t('privateLists', unread.length))] : []),
+    ...(stale.length ? [h('span', {}, t('staleLists', dateTime(Math.min(...stale.map((id) => wishlists.get(id).at))), stale.length))] : []),
     ...(retry.length ? [
       button('signin', t('readSignedIn', retry.length), () => retrySignedIn(retry), { disabled: Boolean(running) }),
       h('p', { className: 'hint' }, t('readSignedInNote')),
@@ -544,8 +549,7 @@ function renderResults() {
     read ? t('summary', number(read), number(games.length)) : '',
     inLibrary ? t('hiddenByLibrary', number(inLibrary)) : '',
     games.length > MAX_GAMES ? t('topOnly', number(MAX_GAMES)) : '',
-    Date.now() - oldest > FRESH_FOR
-      ? t('pricesAsOf', new Date(oldest).toLocaleString(localeTag(), { dateStyle: 'short', timeStyle: 'short' })) : '',
+    Date.now() - oldest > FRESH_FOR ? t('pricesAsOf', dateTime(oldest)) : '',
     games.length && !matches.length ? t('noMatch') : '',
   ].filter(Boolean).join(' · ');
 }

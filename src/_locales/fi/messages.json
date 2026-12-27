@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Yksityiset tai vain kavereille näkyvät toivelistat: $1"
   },
+  "staleLists": {
+    "message": "Päivittämättömät toivelistat (tilanne $1): $2"
+  },
   "readSignedIn": {
     "message": "Lue kirjautuneena ($1)"
   },

@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Senarai hajat peribadi atau rakan sahaja: $1"
   },
+  "staleLists": {
+    "message": "Senarai hajat yang tidak dikemas kini (setakat $1): $2"
+  },
   "readSignedIn": {
     "message": "Baca semasa didaftar masuk ($1)"
   },

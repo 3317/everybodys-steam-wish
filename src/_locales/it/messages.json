@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Liste dei desideri private o per soli amici: $1"
   },
+  "staleLists": {
+    "message": "Liste dei desideri non aggiornate (al $1): $2"
+  },
   "readSignedIn": {
     "message": "Leggi con l'accesso effettuato ($1)"
   },

@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Private ønskelister eller kun for venner: $1"
   },
+  "staleLists": {
+    "message": "Ønskelister, der ikke er opdateret (pr. $1): $2"
+  },
   "readSignedIn": {
     "message": "Læs som logget på ($1)"
   },

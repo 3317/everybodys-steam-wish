@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Önskelistor som är privata eller endast för vänner: $1"
   },
+  "staleLists": {
+    "message": "Önskelistor som inte uppdaterats (per $1): $2"
+  },
   "readSignedIn": {
     "message": "Läs som inloggad ($1)"
   },

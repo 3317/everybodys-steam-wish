@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Verlanglijsten die privé of alleen voor vrienden zijn: $1"
   },
+  "staleLists": {
+    "message": "Niet bijgewerkte verlanglijsten (stand van $1): $2"
+  },
   "readSignedIn": {
     "message": "Ingelogd lezen ($1)"
   },

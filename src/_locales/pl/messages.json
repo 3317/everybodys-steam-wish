@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Listy życzeń prywatne lub tylko dla znajomych: $1"
   },
+  "staleLists": {
+    "message": "Nieodświeżone listy życzeń (stan z $1): $2"
+  },
   "readSignedIn": {
     "message": "Odczytaj po zalogowaniu ($1)"
   },

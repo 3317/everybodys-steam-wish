@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "비공개 또는 친구 공개 찜 목록: $1"
   },
+  "staleLists": {
+    "message": "새로 고치지 못한 찜 목록($1 기준): $2"
+  },
   "readSignedIn": {
     "message": "로그인 상태로 읽기($1명)"
   },

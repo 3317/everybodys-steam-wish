@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Private or friends-only wishlists: $1"
   },
+  "staleLists": {
+    "message": "Wishlists not refreshed (as of $1): $2"
+  },
   "readSignedIn": {
     "message": "Read while signed in ($1)"
   },

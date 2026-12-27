@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Danh sách ước riêng tư hoặc chỉ bạn bè: $1"
   },
+  "staleLists": {
+    "message": "Danh sách ước chưa được làm mới (tính đến $1): $2"
+  },
   "readSignedIn": {
     "message": "Đọc khi đăng nhập ($1)"
   },

@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Soukromé seznamy přání nebo pouze pro přátele: $1"
   },
+  "staleLists": {
+    "message": "Neaktualizované seznamy přání (k $1): $2"
+  },
   "readSignedIn": {
     "message": "Načíst po přihlášení ($1)"
   },

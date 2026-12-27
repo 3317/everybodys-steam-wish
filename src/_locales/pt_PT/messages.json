@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Listas de desejos privadas ou só para amigos: $1"
   },
+  "staleLists": {
+    "message": "Listas de desejos não atualizadas (a $1): $2"
+  },
   "readSignedIn": {
     "message": "Ler com sessão iniciada ($1)"
   },

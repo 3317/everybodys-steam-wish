@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Wishlist privat atau hanya teman: $1"
   },
+  "staleLists": {
+    "message": "Wishlist yang belum diperbarui (per $1): $2"
+  },
   "readSignedIn": {
     "message": "Baca saat login ($1)"
   },

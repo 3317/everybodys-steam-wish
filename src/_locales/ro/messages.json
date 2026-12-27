@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Liste de dorințe private sau numai pentru prieteni: $1"
   },
+  "staleLists": {
+    "message": "Liste de dorințe neactualizate (la $1): $2"
+  },
   "readSignedIn": {
     "message": "Citește fiind conectat ($1)"
   },

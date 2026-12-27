@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Privát vagy csak barátoknak látható kívánságlisták: $1"
   },
+  "staleLists": {
+    "message": "Nem frissített kívánságlisták (ekkori állapot: $1): $2"
+  },
   "readSignedIn": {
     "message": "Olvasás belépve ($1)"
   },

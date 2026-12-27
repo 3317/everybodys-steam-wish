@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "私人或僅限好友的願望清單：$1"
   },
+  "staleLists": {
+    "message": "未能更新的願望清單（截至 $1）：$2"
+  },
   "readSignedIn": {
     "message": "以登入狀態讀取（$1）"
   },

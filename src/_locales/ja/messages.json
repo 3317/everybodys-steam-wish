@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "非公開またはフレンドのみのウィッシュリスト: $1人"
   },
+  "staleLists": {
+    "message": "最新にできなかったウィッシュリスト（$1時点）: $2人"
+  },
   "readSignedIn": {
     "message": "ログイン状態で読み込む（$1人）"
   },

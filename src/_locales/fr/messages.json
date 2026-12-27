@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Listes de souhaits privées ou réservées aux contacts : $1"
   },
+  "staleLists": {
+    "message": "Listes de souhaits non actualisées (au $1) : $2"
+  },
   "readSignedIn": {
     "message": "Lire en étant connecté ($1)"
   },

@@ -164,6 +164,9 @@
   "privateLists": {
     "message": "Gizli veya yalnızca arkadaşlara açık istek listeleri: $1"
   },
+  "staleLists": {
+    "message": "Yenilenemeyen istek listeleri ($1 itibarıyla): $2"
+  },
   "readSignedIn": {
     "message": "Giriş yapmış olarak oku ($1)"
   },
