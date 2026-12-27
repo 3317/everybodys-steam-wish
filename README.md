@@ -45,9 +45,6 @@ Node.js 22.2以上で `node tools/build.mjs` を実行します。依存パッ�
 - パスワード、Cookieの値、アクセストークン、APIキーは読み取りも保存もしません。
 - 非公開設定を回避しません。
 
-ただし、[Steam利用規約](https://store.steampowered.com/subscriber_agreement/)の4.Cは、スクリプト等の自動化によるSteamの利用を広く禁じています。
-この設計はリスクを減らすためのもので、Valveの許可や安全を保証するものではありません。
-
 データの扱いは [PRIVACY.md](PRIVACY.md)、ストア申請用の文面は [STORE.md](STORE.md) にあります。
 
 ライセンスは [MIT](LICENSE) です。不具合や訳文の修正は [Issues](https://github.com/3317/everybodys-steam-wish/issues) へお願いします。
