@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Tata letak halaman Steam telah berubah. Ekstensi ini perlu diperbarui."
   },
+  "errStorage": {
+    "message": "Data yang tersimpan di browser ini tidak dapat dibaca atau ditulis."
+  },
   "errNoFamily": {
     "message": "Anggota keluarga tidak ditemukan. Periksa apakah tab yang terbuka menampilkan keluarga Anda, atau tambahkan anggota di pengaturan."
   },

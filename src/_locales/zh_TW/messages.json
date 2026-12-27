@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Steam 的頁面結構已變更。此擴充功能需要更新。"
   },
+  "errStorage": {
+    "message": "無法讀取或寫入此瀏覽器中儲存的資料。"
+  },
   "errNoFamily": {
     "message": "找不到親友群組成員。請確認開啟的分頁是否顯示您的親友群組，或在設定中新增成員。"
   },

@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "De paginaopbouw van Steam is gewijzigd. Deze extensie moet worden bijgewerkt."
   },
+  "errStorage": {
+    "message": "De opgeslagen gegevens in deze browser konden niet worden gelezen of geschreven."
+  },
   "errNoFamily": {
     "message": "Geen gezinsleden gevonden. Controleer of het geopende tabblad je gezin toont of voeg leden toe in de instellingen."
   },

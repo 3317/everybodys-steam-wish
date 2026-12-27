@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Der Seitenaufbau von Steam hat sich geändert. Diese Erweiterung muss aktualisiert werden."
   },
+  "errStorage": {
+    "message": "Die gespeicherten Daten in diesem Browser konnten nicht gelesen oder geschrieben werden."
+  },
   "errNoFamily": {
     "message": "Keine Familienmitglieder gefunden. Prüfen Sie, ob der geöffnete Tab Ihre Familie zeigt, oder fügen Sie Mitglieder in den Einstellungen hinzu."
   },

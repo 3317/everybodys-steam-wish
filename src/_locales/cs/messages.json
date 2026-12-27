@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Struktura stránek služby Steam se změnila. Toto rozšíření je třeba aktualizovat."
   },
+  "errStorage": {
+    "message": "Uložená data v tomto prohlížeči se nepodařilo načíst nebo zapsat."
+  },
   "errNoFamily": {
     "message": "Nebyli nalezeni žádní členové rodiny. Zkontrolujte, zda otevřená karta zobrazuje vaši rodinu, nebo přidejte členy v nastavení."
   },

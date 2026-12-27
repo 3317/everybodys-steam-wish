@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "A Steam oldalainak felépítése megváltozott. A bővítményt frissíteni kell."
   },
+  "errStorage": {
+    "message": "Az ebben a böngészőben mentett adatokat nem sikerült olvasni vagy írni."
+  },
   "errNoFamily": {
     "message": "Nem található családtag. Ellenőrizd, hogy a megnyitott lapon látszik-e a családod, vagy adj hozzá tagokat a beállításokban."
   },

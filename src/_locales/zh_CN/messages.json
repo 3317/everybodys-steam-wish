@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Steam 的页面结构已更改。此扩展程序需要更新。"
   },
+  "errStorage": {
+    "message": "无法读取或写入此浏览器中保存的数据。"
+  },
   "errNoFamily": {
     "message": "未找到家庭成员。请检查打开的标签页是否显示您的家庭，或在设置中添加成员。"
   },

@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Bố cục trang của Steam đã thay đổi. Tiện ích này cần được cập nhật."
   },
+  "errStorage": {
+    "message": "Không thể đọc hoặc ghi dữ liệu đã lưu trong trình duyệt này."
+  },
   "errNoFamily": {
     "message": "Không tìm thấy thành viên gia đình. Hãy kiểm tra thẻ đã mở có hiện gia đình của bạn không, hoặc thêm thành viên trong phần thiết lập."
   },

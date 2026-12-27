@@ -60,6 +60,9 @@ let running = null;
 const peopleToKeep = () => new Set([saved.self, ...saved.friends, ...saved.family, ...saved.added].filter(Boolean));
 
 async function save() {
+  try { await write(); } catch (e) { storageFailed(e); }
+}
+async function write() {
   const keep = peopleToKeep();
   const relatives = new Set([saved.self, ...saved.family]);
   const pick = (map, ids) => Object.fromEntries([...map].filter(([id]) => ids.has(id)));
@@ -71,7 +74,13 @@ async function save() {
   if (!detailsChanged) return;
   detailsChanged = false;
   const items = [...details].map(([appid, item]) => [appid, detailsAt.get(appid), item]);
-  await api.storage.local.set({ details: { language: steamLanguage(), region: saved.settings.region, items } });
+  await api.storage.local.set({ details: { language: steamLanguage(), region: saved.settings.region, items } })
+    .catch((e) => { detailsChanged = true; throw e; });
+}
+/** Offers to start over: it frees the space, and gets past data that cannot be read. */
+function storageFailed(e) {
+  console.error(e);
+  if ($('notice').hidden) notice(t('errStorage'), button('trash', t('erase'), erase)); // never hide an earlier problem
 }
 
 async function restore() {
@@ -213,9 +222,13 @@ const loadMembers = (url) => job(async (signal) => {
   group = { url, ids: found.map((p) => p.id), more };
 });
 
-const addPeople = (text) => job(async (signal) => {
+function addPeople(text) {
+  const lines = text.split(/\n/).map((s) => s.trim()).filter(Boolean);
+  return lines.length > MAX_PEOPLE ? notice(t('tooMany', MAX_PEOPLE)) : job((signal) => readProfiles(lines, signal));
+}
+async function readProfiles(lines, signal) {
   const failed = [];
-  for (const line of text.split(/\n/).map((s) => s.trim()).filter(Boolean).slice(0, 50)) {
+  for (const line of lines) {
     const url = normalizeProfile(line);
     try {
       if (!url) throw new steam.SteamError('notFound');
@@ -228,7 +241,7 @@ const addPeople = (text) => job(async (signal) => {
     }
   }
   if (failed.length) notice(t('errNotFound', failed.join(', ')));
-});
+}
 
 function roundUp() {
   const ids = chosen(), filters = saved.filters[tab];
@@ -241,13 +254,16 @@ function roundUp() {
         .catch((e) => { if (e.name === 'AbortError' || e.code === 'busy') throw e; });
       if (me) people.set(me.id, me);
     }
-    const todo = ids.filter((id) => !(Date.now() - wishlists.get(id)?.at < FRESH_FOR));
+    const lastLook = (list) => list?.checked ?? list?.at;
+    const todo = ids.filter((id) => !(Date.now() - lastLook(wishlists.get(id)) < FRESH_FOR));
     let done = 0;
     for (const id of todo) {
       progress(t('progressWishlists', ++done, todo.length));
       const fresh = await steam.loadPublicWishlist(id, signal);
-      // Keep a friends-only list that was read while signed in; the public API cannot see it.
-      if (fresh.status === 'ok' || !wishlists.has(id)) wishlists.set(id, { ...fresh, at: Date.now() });
+      const old = wishlists.get(id), now = Date.now();
+      // Keep a friends-only list that was read while signed in; the public API cannot see it. It keeps its age.
+      const keep = fresh.status === 'hidden' && old && old.status !== 'hidden';
+      wishlists.set(id, keep ? { ...old, checked: now } : { ...fresh, at: now });
     }
     await loadDetails(ids, signal);
     await loadLibraries(filters, signal);
@@ -319,9 +335,8 @@ function completeTab() {
 /** Looks for a new version at most once a day. Being offline is no reason to bother anyone. */
 async function checkUpdate() {
   if (!fromZip() || !saved.settings.updates || Date.now() - saved.update?.at < 24 * HOUR) return;
-  const version = await latestVersion();
-  if (!version) return;
-  saved.update = { at: Date.now(), version };
+  const version = await latestVersion() ?? saved.update?.version;
+  saved.update = { at: Date.now(), version }; // a failed look counts too
   save();
   renderUpdate();
 }
@@ -644,11 +659,17 @@ function render() {
 }
 
 // ---- Start
-await restore();
+const restored = await restore().then(() => true, async (e) => {
+  await setLanguage('auto');
+  storageFailed(e);
+});
 pruneImages();
 applyTheme();
 renderTexts();
 $('panelToggle').addEventListener('click', () => { saved.panel = !saved.panel; save(); renderFrame(); });
 $('run').addEventListener('click', roundUp);
 $('stop').addEventListener('click', () => running?.abort());
-if (saved.agreed) start(); else render();
+if (!restored) { // only the notice, so nothing is overwritten
+  document.body.classList.add('no-side');
+  $('panelToggle').hidden = true;
+} else if (saved.agreed) start(); else render();

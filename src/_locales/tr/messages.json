@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Steam'in sayfa düzeni değişti. Bu uzantının güncellenmesi gerekiyor."
   },
+  "errStorage": {
+    "message": "Bu tarayıcıda kayıtlı veriler okunamadı veya yazılamadı."
+  },
   "errNoFamily": {
     "message": "Aile üyesi bulunamadı. Açılan sekmede ailenizin görünüp görünmediğini kontrol edin veya ayarlardan üye ekleyin."
   },

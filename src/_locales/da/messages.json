@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Steams sideopbygning er ændret. Denne udvidelse skal opdateres."
   },
+  "errStorage": {
+    "message": "Gemte data i denne browser kunne ikke læses eller skrives."
+  },
   "errNoFamily": {
     "message": "Ingen familiemedlemmer fundet. Tjek, om den åbne fane viser din familie, eller tilføj medlemmer i indstillingerne."
   },

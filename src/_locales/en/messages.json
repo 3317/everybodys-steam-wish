@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Steam's page layout has changed. This extension needs an update."
   },
+  "errStorage": {
+    "message": "The data saved in this browser could not be read or written."
+  },
   "errNoFamily": {
     "message": "No family members were found. Check whether the opened tab shows your family, or add members in the settings."
   },

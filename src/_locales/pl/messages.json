@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Układ stron Steam uległ zmianie. To rozszerzenie wymaga aktualizacji."
   },
+  "errStorage": {
+    "message": "Nie udało się odczytać lub zapisać danych w tej przeglądarce."
+  },
   "errNoFamily": {
     "message": "Nie znaleziono członków rodziny. Sprawdź, czy otwarta karta pokazuje twoją rodzinę, lub dodaj członków w ustawieniach."
   },

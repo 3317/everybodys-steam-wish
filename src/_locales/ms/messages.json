@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Susun atur halaman Steam telah berubah. Sambungan ini perlu dikemas kini."
   },
+  "errStorage": {
+    "message": "Data yang disimpan dalam pelayar ini tidak dapat dibaca atau ditulis."
+  },
   "errNoFamily": {
     "message": "Tiada ahli keluarga dijumpai. Semak sama ada tab yang dibuka menunjukkan keluarga anda, atau tambah ahli dalam tetapan."
   },

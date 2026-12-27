@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Steams sidlayout har ändrats. Tillägget behöver uppdateras."
   },
+  "errStorage": {
+    "message": "Sparade data i den här webbläsaren kunde inte läsas eller skrivas."
+  },
   "errNoFamily": {
     "message": "Inga familjemedlemmar hittades. Kontrollera om den öppnade fliken visar din familj eller lägg till medlemmar i inställningarna."
   },

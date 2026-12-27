@@ -88,6 +88,7 @@ test('every language has every text, with the same placeholders', () => {
   const used = [...src.matchAll(/\bt\('(\w+)'|: '(err\w+)'/g)].map((m) => m[1] ?? m[2]);
   assert.ok(used.length > 60);
   for (const key of used) assert.ok(en[key], key);
+  for (const key of ['friends', 'family', 'groups', 'settings', 'onSale', 'released', 'hideOwn', 'hideFamily', 'language', 'theme', 'startTab', 'updateCheck', 'region', 'showAdult']) assert.ok(en[key], key);
   for (const key of ['wanted', 'discount', 'price', 'review', 'release', 'name']) assert.ok(en[`sort_${key}`], key);
   assert.deepEqual(readdirSync(new URL('../src/_locales', import.meta.url)).sort(), Object.keys(LOCALES).sort());
   const subs = (s) => [...new Set(s.match(/\$\d/g))].sort().join();

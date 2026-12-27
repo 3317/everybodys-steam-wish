@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Steamin sivurakenne on muuttunut. Laajennus on päivitettävä."
   },
+  "errStorage": {
+    "message": "Tähän selaimeen tallennettuja tietoja ei voitu lukea tai kirjoittaa."
+  },
   "errNoFamily": {
     "message": "Perheenjäseniä ei löytynyt. Tarkista, näkyykö perheesi avatussa välilehdessä, tai lisää jäseniä asetuksissa."
   },

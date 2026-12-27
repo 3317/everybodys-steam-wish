@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Steams sideoppsett er endret. Denne utvidelsen må oppdateres."
   },
+  "errStorage": {
+    "message": "Lagrede data i denne nettleseren kunne ikke leses eller skrives."
+  },
   "errNoFamily": {
     "message": "Fant ingen familiemedlemmer. Sjekk om den åpne fanen viser familien din, eller legg til medlemmer i innstillingene."
   },

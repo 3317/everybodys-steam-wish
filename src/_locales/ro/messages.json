@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "Structura paginilor Steam s-a schimbat. Extensia trebuie actualizată."
   },
+  "errStorage": {
+    "message": "Datele salvate în acest browser nu au putut fi citite sau scrise."
+  },
   "errNoFamily": {
     "message": "Nu s-au găsit membri ai familiei. Verifică dacă fila deschisă arată familia ta sau adaugă membri în setări."
   },

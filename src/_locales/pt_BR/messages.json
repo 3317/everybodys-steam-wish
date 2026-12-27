@@ -194,6 +194,9 @@
   "errChanged": {
     "message": "A estrutura das páginas do Steam mudou. Esta extensão precisa ser atualizada."
   },
+  "errStorage": {
+    "message": "Não foi possível ler ou gravar os dados salvos neste navegador."
+  },
   "errNoFamily": {
     "message": "Nenhum membro da família encontrado. Verifique se a aba aberta mostra a sua família ou adicione membros nas configurações."
   },

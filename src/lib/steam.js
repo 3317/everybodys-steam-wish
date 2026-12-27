@@ -14,14 +14,13 @@ export class SteamError extends Error {
   constructor(code) { super(code); this.code = code; }
 }
 
-let nextSlot = 0;
-async function takeSlot(signal) {
-  const now = Date.now();
-  const at = Math.max(now, nextSlot);
-  nextSlot = at + GAP_MS;
-  if (at > now) await new Promise((resolve) => setTimeout(resolve, at - now));
-  signal?.throwIfAborted();
-}
+/** Resolves when a request may start. The lock is shared by all open pages, so the pace holds across tabs too. */
+const takeSlot = (signal) => new Promise((resolve, reject) => {
+  navigator.locks.request('steam', { signal }, () => {
+    resolve();
+    return new Promise((release) => setTimeout(release, GAP_MS));
+  }).catch(reject);
+});
 
 /** `signedIn: false` sends no cookies, so the request is not tied to the user's Steam account. */
 async function get(url, { signedIn = false, signal } = {}) {
@@ -88,7 +87,7 @@ export async function loadPublicWishlist(steamId, signal) {
   if (eresult === 15) return { status: 'hidden', apps: [] };
   if (eresult !== 1) throw new SteamError('network');
   const { response } = await res.json();
-  return { status: 'ok', apps: (response?.items ?? []).map((i) => i.appid) };
+  return { status: 'ok', apps: (response?.items ?? []).map((i) => i.appid).filter(Number.isInteger) };
 }
 
 /** Friends-only wishlist, read from the same page the signed-in user could open by hand. */
