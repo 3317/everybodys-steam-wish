@@ -1,4 +1,4 @@
-// Tells people who installed from the GitHub zip about new versions. Store installs are updated by the browser.
+// Tells people who installed from the GitHub zip about new versions.
 const api = globalThis.browser ?? globalThis.chrome;
 export const REPO = '3317/everybodys-steam-wish';
 
@@ -8,7 +8,7 @@ export function isNewer(version, than) {
   return false;
 }
 
-/** Only the Chromium zip is offered on GitHub, and stores add `update_url` to the manifest. */
+/** Only the Chromium zip is offered on GitHub. An `update_url` in the manifest means the browser updates it. */
 export function fromZip() {
   const manifest = api.runtime.getManifest();
   return Boolean(manifest.minimum_chrome_version) && !manifest.update_url;

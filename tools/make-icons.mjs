@@ -55,5 +55,4 @@ function png(size) {
   head.writeUInt32BE(size, 0); head.writeUInt32BE(size, 4); head.set([8, 6, 0, 0, 0], 8);
   return Buffer.concat([Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]), chunk('IHDR', head), chunk('IDAT', deflateSync(Buffer.concat(rows))), chunk('IEND', Buffer.alloc(0))]);
 }
-writeFileSync(new URL('../store/logo-300.png', import.meta.url), png(300)); // Edge Add-ons
 for (const s of [16, 32, 48, 128]) writeFileSync(new URL(`../src/icons/star-${s}.png`, import.meta.url), png(s));

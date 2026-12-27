@@ -1,4 +1,4 @@
-// For releases only: src/ already works as is in Chrome and Edge. This makes the Firefox variant and the store zips.
+// For releases only: src/ already works as is in Chrome and Edge. This makes the Firefox variant and the zips.
 import { cpSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
