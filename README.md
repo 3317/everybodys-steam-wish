@@ -27,7 +27,15 @@ Steamのフレンド・ファミリー・グループのウィッシュリスト
 Steamが提供する30言語すべてに対応しています。文言は `locales/<コード>.json` にあります。
 「ウィッシュリスト」「ライブラリ」などの用語はSteamクライアントの公式訳に合わせました。それ以外の文は機械的に作った訳で、日本語以外は母語話者の確認を受けていません。
 
-## 導入（開発版）
+## 入れ方（Chrome / Edge / Brave / Opera / Vivaldi）
+
+1. [リリース](https://github.com/3317/everybodys-steam-wish/releases/latest)から `everybodys-steam-wish-…-chromium.zip` をダウンロードし、解凍します。
+2. `chrome://extensions`（Edgeは `edge://extensions`）を開き、デベロッパーモードをオンにします。
+3. 「パッケージ化されていない拡張機能を読み込む」で、`manifest.json` が入っているフォルダーを選びます。
+
+解凍したフォルダーは、使っている間は消したり動かしたりしないでください。自動更新はされません。新しい版にするときは、同じフォルダーの中身を入れ替えて、拡張機能の画面で再読み込みします。
+
+## 自分でビルドする
 
 Node.js 22.2以上で `node tools/build.mjs` を実行します。依存パッケージはありません。
 
