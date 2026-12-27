@@ -1,7 +1,7 @@
-# みんなのSteamウィッシュリスト
+# みんなのSteamウィッシュリスト / Everybody's Steam Wish
 
 Steamのフレンド・ファミリー・グループのウィッシュリストをまとめ、**みんなが欲しがっているゲームを人数順**に表示する非公式のブラウザ拡張機能です。
-*Available in all 30 Steam languages. English name: Everybody's Steam Wish (unofficial, not affiliated with Valve).*
+*Available in all 30 Steam languages. Totals up your friends', family's and groups' Steam wishlists. Unofficial, not affiliated with Valve.*
 
 ![画面例（人物とゲームはすべて架空）](docs/screenshot.png)
 
