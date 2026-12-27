@@ -48,6 +48,6 @@ Steamが提供する30言語すべてに対応しています。文言は `src/_
 - パスワード、Cookieの値、アクセストークン、APIキーは読み取りも保存もしません。
 - 非公開設定を回避しません。
 
-データの扱いは [PRIVACY.md](PRIVACY.md)、ストア申請用の文面は [STORE.md](STORE.md) にあります。
+データの扱いは [PRIVACY.md](PRIVACY.md) にあります。
 
 ライセンスは [MIT](LICENSE) です。不具合や訳文の修正は [Issues](https://github.com/3317/everybodys-steam-wish/issues) へお願いします。
