@@ -1,7 +1,13 @@
 {
   "addons": {
     "everybodys-steam-wish@sumire-irozuki": {
-      "updates": []
+      "updates": [
+        {
+          "version": "1.1.1",
+          "update_link": "https://github.com/3317/everybodys-steam-wish/releases/download/v1.1.1/everybodys-steam-wish-1.1.1.xpi",
+          "update_hash": "sha256:7562b9e090e93a10dbc7032914d763aed5b6383835e5d68187ecc60981fa3226"
+        }
+      ]
     }
   }
 }
