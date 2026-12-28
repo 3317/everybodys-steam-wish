@@ -9,7 +9,7 @@ The code is plain JavaScript: nothing is minified, bundled or downloaded, and th
    node tools/build.mjs
    ```
 
-The Firefox add-on is then in `dist/firefox`, and zipped in `dist/everybodys-steam-wish-<version>-firefox.zip`.
+The Firefox add-on is then in `dist/firefox`, and zipped in `dist/everybodys-steam-wish-<version>-firefox.zip`. The version listed on addons.mozilla.org is in `dist/firefox-store` and `…-firefox-store.zip`: the same without `update_url`.
 
 `tools/build.mjs` copies `src/` and changes only this for Firefox:
 

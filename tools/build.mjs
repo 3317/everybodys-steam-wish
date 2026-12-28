@@ -20,6 +20,10 @@ const firefox = {
   },
 };
 
+// addons.mozilla.org updates its listed version itself. It takes each version number only once, listed or signed.
+const { update_url, ...gecko } = firefox.browser_specific_settings.gecko;
+const firefoxStore = { ...firefox, browser_specific_settings: { gecko } };
+
 function zip(dir, file) {
   const parts = [], central = [];
   let offset = 0;
@@ -63,16 +67,17 @@ function leaveOutUpdates(out) {
 }
 
 rmSync(join(root, 'dist'), { recursive: true, force: true });
-for (const name of ['chromium', 'store', 'firefox']) {
+for (const name of ['chromium', 'store', 'firefox', 'firefox-store']) {
   const out = join(root, 'dist', name);
   cpSync(join(root, 'src'), out, { recursive: true });
-  if (name === 'firefox') writeFileSync(join(out, 'manifest.json'), JSON.stringify(firefox, null, 2));
+  const manifest = { firefox, 'firefox-store': firefoxStore }[name];
+  if (manifest) writeFileSync(join(out, 'manifest.json'), JSON.stringify(manifest, null, 2));
   if (name !== 'chromium') leaveOutUpdates(out);
   zip(out, join(root, 'dist', `everybodys-steam-wish-${base.version}-${name}.zip`));
   console.log(`dist/${name}`);
 }
 
-// Mozilla's reviewers rebuild the Firefox variant from this.
+// Mozilla's reviewers rebuild the Firefox variants from this.
 const source = join(root, 'dist', 'firefox-source');
 for (const name of ['src', 'tools', 'package.json', 'LICENSE']) cpSync(join(root, name), join(source, name), { recursive: true });
 cpSync(join(root, 'tools', 'BUILD.md'), join(source, 'README.md'));
