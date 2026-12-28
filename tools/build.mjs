@@ -1,4 +1,4 @@
-// For releases only: src/ already works as is in Chrome and Edge. This makes the Firefox variant and the zips.
+// For releases only: src/ already works as is in Chrome and Edge. This makes the Firefox and store variants and the zips.
 import { cpSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -13,6 +13,8 @@ const firefox = {
   browser_specific_settings: {
     gecko: {
       id: 'everybodys-steam-wish@sumire-irozuki', strict_min_version: '140.0',
+      // Firefox installs new versions listed here by itself. Not allowed in a version listed on addons.mozilla.org.
+      update_url: 'https://raw.githubusercontent.com/3317/everybodys-steam-wish/main/firefox-updates.json',
       data_collection_permissions: { required: ['personallyIdentifyingInfo', 'websiteContent'] },
     },
   },
@@ -43,11 +45,36 @@ function zip(dir, file) {
   writeFileSync(file, Buffer.concat([...parts, dirData, end]));
 }
 
+/** Stores and Firefox update extensions themselves, so those variants leave out everything marked "zip only" in src/. */
+function leaveOutUpdates(out) {
+  rmSync(join(out, 'lib', 'update.js'));
+  for (const name of ['app.js', 'app.html', 'background.js']) {
+    const text = readFileSync(join(out, name), 'utf8')
+      .replace(/^.*zip only: start[^]*?zip only: end.*\r?\n/gm, '').replace(/^.*zip only.*\r?\n/gm, '');
+    if (/update\.js|checkUpdate|renderUpdate|fromZip|api\.github\.com|runtime\.reload/.test(text)) throw new Error(`${name}: a line about updates is not marked`);
+    writeFileSync(join(out, name), text);
+  }
+  for (const code of readdirSync(join(out, '_locales'))) {
+    const file = join(out, '_locales', code, 'messages.json');
+    const texts = JSON.parse(readFileSync(file, 'utf8'));
+    for (const key of ['updateCheck', 'updateHint', 'updateAvailable', 'updateHow', 'download', 'reload']) delete texts[key];
+    writeFileSync(file, JSON.stringify(texts, null, 2));
+  }
+}
+
 rmSync(join(root, 'dist'), { recursive: true, force: true });
-for (const name of ['chromium', 'firefox']) {
+for (const name of ['chromium', 'store', 'firefox']) {
   const out = join(root, 'dist', name);
   cpSync(join(root, 'src'), out, { recursive: true });
   if (name === 'firefox') writeFileSync(join(out, 'manifest.json'), JSON.stringify(firefox, null, 2));
+  if (name !== 'chromium') leaveOutUpdates(out);
   zip(out, join(root, 'dist', `everybodys-steam-wish-${base.version}-${name}.zip`));
   console.log(`dist/${name}`);
 }
+
+// Mozilla's reviewers rebuild the Firefox variant from this.
+const source = join(root, 'dist', 'firefox-source');
+for (const name of ['src', 'tools', 'package.json', 'LICENSE']) cpSync(join(root, name), join(source, name), { recursive: true });
+cpSync(join(root, 'tools', 'BUILD.md'), join(source, 'README.md'));
+zip(source, join(root, 'dist', `everybodys-steam-wish-${base.version}-firefox-source.zip`));
+console.log('dist/firefox-source');

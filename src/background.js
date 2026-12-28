@@ -1,4 +1,4 @@
-// Background work: show the roundup page from the toolbar button, and again after an update.
+// Background work: show the roundup page from the toolbar button.
 const api = globalThis.browser ?? globalThis.chrome;
 
 /** Goes to the page if it is already open; two of them would overwrite each other's saved data. */
@@ -11,6 +11,7 @@ async function open() {
 }
 api.action.onClicked.addListener(open);
 
+// zip only: start
 // "Reload" in the update notice closes the page along with the old version; bring it back.
 api.runtime.onInstalled.addListener(async () => {
   const { reopen } = await api.storage.local.get('reopen');
@@ -18,3 +19,4 @@ api.runtime.onInstalled.addListener(async () => {
   await api.storage.local.remove('reopen');
   open();
 });
+// zip only: end

@@ -5,7 +5,7 @@ import { icon } from './lib/icons.js';
 import { clearImages, pruneImages, showSaved } from './lib/images.js';
 import { matchFamily, normalizeGroupUrl, normalizeProfile } from './lib/parse.js';
 import * as steam from './lib/steam.js';
-import { REPO, currentVersion, fromZip, isNewer, latestVersion } from './lib/update.js';
+import { REPO, currentVersion, fromZip, isNewer, latestVersion } from './lib/update.js'; // zip only
 
 const api = globalThis.browser ?? globalThis.chrome;
 const $ = (id) => document.getElementById(id);
@@ -17,7 +17,7 @@ const HOUR = 60 * 60 * 1000;
 const KEEP_FOR = 7 * 24 * HOUR;  // saved data is shown for this long
 const FRESH_FOR = HOUR;          // pressing the button re-reads anything older
 const ORIGINS = ['https://steamcommunity.com/*', 'https://store.steampowered.com/*', 'https://api.steampowered.com/*'];
-const PRIVACY_URL = `https://github.com/${REPO}/blob/main/PRIVACY.md`;
+const PRIVACY_URL = 'https://github.com/3317/everybodys-steam-wish/blob/main/PRIVACY.md';
 const REGIONS = 'AE AR AT AU AZ BD BE BG BO BR BY CA CH CL CN CO CR CY CZ DE DK EC EE ES FI FR GB GE GR HK HR HU ID IE IL IN IS IT JP KR KW KZ LK LT LU LV MA MX MY NL NO NZ OM PE PH PK PL PT PY QA RO RS RU SA SE SG SI SK TH TR TW UA US UY VN ZA'.split(' ');
 const TABS = { friends: 'friends', family: 'family', group: 'groups', settings: 'settings' };
 const NO_FILTERS = { sort: 'wanted', min: 1, sale: false, released: false, hideOwn: false, hideFamily: false };
@@ -35,9 +35,12 @@ const saved = {
   self: null, people: {}, friends: [], family: [], added: [], wishlists: {}, owned: {},
   off: { friends: [], family: [] }, // people unticked in each list
   filters: { friends: { ...NO_FILTERS }, family: { ...NO_FILTERS }, group: { ...NO_FILTERS } },
-  settings: { region: guessRegion(), language: 'auto', theme: 'auto', adult: false, startTab: 'last', updates: true },
+  settings: {
+    region: guessRegion(), language: 'auto', theme: 'auto', adult: false, startTab: 'last',
+    updates: true, // zip only
+  },
   lastTab: 'friends', panel: true,
-  update: null, // {at, version} of the last look for a new version
+  update: null, // {at, version} of the last look for a new version; zip only
   agreed: false, // nothing is read from Steam before the user accepts the notice
 };
 const people = new Map();     // id -> {id, name, avatar}
@@ -333,6 +336,7 @@ function completeTab() {
   job(async (signal) => { await loadDetails(ids, signal); await loadLibraries(filters, signal); }, 'store');
 }
 
+// zip only: start
 /** Looks for a new version at most once a day. Being offline is no reason to bother anyone. */
 async function checkUpdate() {
   if (!fromZip() || !saved.settings.updates || Date.now() - saved.update?.at < 24 * HOUR) return;
@@ -350,6 +354,7 @@ function renderUpdate() {
     button('refresh', t('reload'), async () => { await api.storage.local.set({ reopen: true }); api.runtime.reload(); }),
     h('p', { className: 'hint' }, t('updateHow')));
 }
+// zip only: end
 
 // ---- Rendering: frame
 function openTab(key) {
@@ -379,7 +384,7 @@ function renderFrame() {
   $('results').hidden = !saved.agreed || tab === 'settings';
   $('settings').hidden = !saved.agreed || tab !== 'settings';
   $('progress').hidden = !running;
-  renderUpdate();
+  renderUpdate(); // zip only
 }
 
 // ---- Rendering: side panel
@@ -588,10 +593,13 @@ function renderSettings() {
       })),
       row('theme', 'theme', choose('theme', [auto, ['light', t('light')], ['dark', t('dark')]], applyTheme)),
       row('panel', 'startTab', choose('startTab', [['last', t('lastTab')], ...['friends', 'family', 'group'].map((key) => [key, t(TABS[key])])])),
+      // zip only: start
       ...(fromZip() ? [
         row('refresh', 'updateCheck', h('input', { type: 'checkbox', id: 'set-updates', checked: settings.updates, onchange: (e) => { settings.updates = e.target.checked; save(); renderUpdate(); checkUpdate(); } })),
         h('p', { className: 'hint' }, t('updateHint')),
-      ] : [])),
+      ] : []),
+      // zip only: end
+    ),
     section('store', t('secStore'),
       row('globe', 'region', choose('region', regions, forgetDetails)),
       row('adult', 'showAdult', h('input', { type: 'checkbox', id: 'set-adult', checked: settings.adult, onchange: (e) => { settings.adult = e.target.checked; save(); } }))),
@@ -648,7 +656,7 @@ async function start() {
   saved.agreed = true;
   await save();
   render();
-  checkUpdate();
+  checkUpdate(); // zip only
   if (await api.permissions.contains({ origins: ORIGINS })) completeTab(); else askPermission();
 }
 
