@@ -53,6 +53,39 @@
   "run": {
     "message": "Wunschlisten auswerten ($1)"
   },
+  "loading": {
+    "message": "Wird geladen…"
+  },
+  "runLibrary": {
+    "message": "Bibliothek auswerten"
+  },
+  "outputFree": {
+    "message": "Kostenlose Spiele auflisten"
+  },
+  "outputHint": {
+    "message": "Listet Namen und URLs Ihrer Spiele auf, die derzeit im Shop kostenlos sind."
+  },
+  "freeMarkdown": {
+    "message": "Kostenlose Spiele (Markdown)"
+  },
+  "copy": {
+    "message": "Kopieren"
+  },
+  "exportMarkdown": {
+    "message": "Exportieren"
+  },
+  "exportMarkdownHint": {
+    "message": "Markdown-Datei (.md) herunterladen"
+  },
+  "copied": {
+    "message": "Kopiert"
+  },
+  "copyHint": {
+    "message": "Markieren und kopieren Sie diesen Text."
+  },
+  "secondsLeft": {
+    "message": "Noch $1 Sek."
+  },
   "tooMany": {
     "message": "Wählen Sie höchstens $1 Personen auf einmal."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Veröffentlicht"
+  },
+  "excludeFree": {
+    "message": "Kostenlose Spiele ausschließen"
+  },
+  "familyOnly": {
+    "message": "Spiele ohne Familienfreigabe ausschließen"
   },
   "hideOwn": {
     "message": "Meine Bibliothek ausblenden"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Shop"
   },
+  "safety": {
+    "message": "Sicherheit"
+  },
+  "cooldown": {
+    "message": "Wartezeit zwischen Auswertungen"
+  },
+  "cooldownHint": {
+    "message": "Nach jeder Auswertung oder Auflistung kostenloser Spiele sind beide Aktionen in allen Tabs eine Minute lang gesperrt."
+  },
   "secData": {
     "message": "Gespeicherte Daten"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Wählen Sie Personen aus und werten Sie dann ihre Wunschlisten aus."
   },
+  "libraryHint": {
+    "message": "Melden Sie sich im Steam-Shop an, um Ihre Spiele auszuwerten."
+  },
   "noMatch": {
     "message": "Keine Spiele entsprechen diesen Filtern."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Wunschlisten: $1 · Spiele: $2"
+  },
+  "librarySummary": {
+    "message": "Angezeigte eigene Spiele ($1)"
   },
   "topOnly": {
     "message": "Die ersten $1 werden angezeigt"
@@ -186,7 +240,7 @@
     "message": "Sie sind nicht bei Steam angemeldet. Melden Sie sich an und versuchen Sie es erneut."
   },
   "errBusy": {
-    "message": "Steam begrenzt die Anfragen, daher wurde angehalten. Bisher Gelesenes bleibt erhalten. Warten Sie einige Minuten und drücken Sie dieselbe Schaltfläche, um fortzufahren."
+    "message": "Steam begrenzt die Anzahl der Anfragen. Bereits geladene Daten bleiben erhalten. Warten Sie einige Minuten und versuchen Sie es erneut."
   },
   "errNetwork": {
     "message": "Steam konnte nicht gelesen werden. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Gruppen"
+  },
+  "myLibrary": {
+    "message": "Meine Bibliothek"
   },
   "settings": {
     "message": "Einstellungen"
@@ -267,10 +324,13 @@
     "message": "Bevor Sie beginnen"
   },
   "consentRead": {
-    "message": "Liest bei der Nutzung von Steam: Ihre Freundesliste, Familie und Gruppen, die Wunschlisten der gewählten Personen, Bibliotheken (nur wenn Sie sie ausblenden) und Spielinformationen."
+    "message": "Die Erweiterung liest Ihre Freundesliste, Ihre Familie und Gruppen, ausgewählte Wunschlisten und Spieldaten von Steam. Sie liest auch Bibliotheken, wenn Sie Spiele im Besitz ausblenden oder „Meine Bibliothek“ nutzen."
+  },
+  "consentLibrary": {
+    "message": "„Meine Bibliothek“ ist standardmäßig deaktiviert. Die Funktion zeigt anhand der Spiele, die Sie besitzen, Ihre Sammlung an und ermittelt, welche davon gerade kostenlos sind. Sie können die Namen und Shop-Links kopieren oder als Markdown speichern. Nichts wird automatisch veröffentlicht."
   },
   "consentSend": {
-    "message": "Sendet die SteamIDs dieser Personen nur an Steam. Wo nötig, wird Ihre Steam-Anmeldung verwendet. Nichts geht an den Entwickler oder andere."
+    "message": "Steam-IDs, Spiel-IDs, Sprache und Region werden nur an Steam gesendet. Bei Bedarf wird Ihre Steam-Anmeldung verwendet. Der Entwickler erhält diese Daten nie."
   },
   "consentStore": {
     "message": "Speichert die Ergebnisse in diesem Browser, damit sie beim nächsten Mal erscheinen. Löschen können Sie sie in den Einstellungen."

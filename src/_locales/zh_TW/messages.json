@@ -53,6 +53,39 @@
   "run": {
     "message": "彙整願望清單（$1 人）"
   },
+  "loading": {
+    "message": "載入中…"
+  },
+  "runLibrary": {
+    "message": "彙整收藏庫"
+  },
+  "outputFree": {
+    "message": "列出免費遊戲"
+  },
+  "outputHint": {
+    "message": "列出您擁有且目前在商店免費的遊戲名稱和網址。"
+  },
+  "freeMarkdown": {
+    "message": "免費遊戲（Markdown）"
+  },
+  "copy": {
+    "message": "複製"
+  },
+  "exportMarkdown": {
+    "message": "匯出"
+  },
+  "exportMarkdownHint": {
+    "message": "下載 Markdown 檔案（.md）"
+  },
+  "copied": {
+    "message": "已複製"
+  },
+  "copyHint": {
+    "message": "請選取並複製這段文字。"
+  },
+  "secondsLeft": {
+    "message": "剩餘 $1 秒"
+  },
   "tooMany": {
     "message": "一次最多選擇 $1 人。"
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "已發行"
+  },
+  "excludeFree": {
+    "message": "排除免費遊戲"
+  },
+  "familyOnly": {
+    "message": "排除不支援親友共享的遊戲"
   },
   "hideOwn": {
     "message": "隱藏我收藏庫中的遊戲"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "商店"
   },
+  "safety": {
+    "message": "安全"
+  },
+  "cooldown": {
+    "message": "彙整冷卻時間"
+  },
+  "cooldownHint": {
+    "message": "按下彙整或列出免費遊戲後，所有分頁的這兩項操作都會暫停 1 分鐘。"
+  },
   "secData": {
     "message": "已儲存的資料"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "選擇使用者，然後彙整他們的願望清單。"
   },
+  "libraryHint": {
+    "message": "請登入 Steam 商店，彙整您擁有的遊戲。"
+  },
   "noMatch": {
     "message": "沒有符合條件的遊戲。"
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "願望清單：$1 · 遊戲：$2"
+  },
+  "librarySummary": {
+    "message": "顯示已擁有的遊戲 $1 款"
   },
   "topOnly": {
     "message": "顯示前 $1 款"
@@ -186,7 +240,7 @@
     "message": "您尚未登入 Steam。請登入後再試一次。"
   },
   "errBusy": {
-    "message": "Steam 正在限制要求，因此已停止。已讀取的內容會保留。請等待幾分鐘，然後按同一個按鈕繼續。"
+    "message": "Steam 正在限制請求頻率。已載入的結果會保留。請稍候幾分鐘再試一次。"
   },
   "errNetwork": {
     "message": "無法從 Steam 讀取。請檢查網路連線後再試一次。"
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "群組"
+  },
+  "myLibrary": {
+    "message": "我的收藏庫"
   },
   "settings": {
     "message": "設定"
@@ -267,10 +324,13 @@
     "message": "開始之前"
   },
   "consentRead": {
-    "message": "使用時會從 Steam 讀取：您的好友名單、親友群組與群組，所選使用者的願望清單，收藏庫（僅在您隱藏收藏庫中的遊戲時），以及遊戲資訊。"
+    "message": "從 Steam 讀取您的好友名單、親友群組與群組、所選使用者的願望清單和遊戲資訊。隱藏已擁有的遊戲或使用「我的收藏庫」時，也會讀取收藏庫。"
+  },
+  "consentLibrary": {
+    "message": "「我的收藏庫」（預設關閉）會根據您擁有的遊戲清單顯示您的收藏，並找出其中目前免費的遊戲。您可以複製這些遊戲的名稱和商店連結，或將其儲存為 Markdown 檔案。擴充功能不會自動發布任何內容。"
   },
   "consentSend": {
-    "message": "僅向 Steam 傳送這些使用者的 SteamID。必要時會使用您的 Steam 登入狀態。不會向開發者或任何第三方傳送任何內容。"
+    "message": "SteamID、遊戲 ID、語言和地區資訊只會傳送給 Steam。必要時會使用您的 Steam 登入狀態。開發者不會收到這些資料。"
   },
   "consentStore": {
     "message": "結果會儲存在此瀏覽器中，以便下次顯示。您可以在設定中清除。"

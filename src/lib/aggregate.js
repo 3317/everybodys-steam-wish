@@ -29,13 +29,19 @@ const SORTS = {
 };
 
 /** Applies the toolbar. `details` maps appid -> parsed store item, null when Steam no longer lists it. */
-export function view(games, details, { sort = 'wanted', min = 1, sale = false, released = false, adult = false, search = '', owned = new Set() }) {
+export function view(games, details, {
+  sort = 'wanted', min = 1, sale = false, released = false, adult = false, search = '', owned = new Set(),
+  excludeFree = false, familyOnly = false, gamesOnly = false,
+}) {
   const words = search.toLocaleLowerCase().split(/\s+/).filter(Boolean);
   return games
     .map((g) => ({ ...g, info: details.get(g.appid) }))
     .filter(({ appid, info, wanters }) => {
       if (owned.has(appid)) return false;
       if (info === null || wanters.length < min) return false;
+      if (excludeFree && info?.free !== false) return false;
+      if (familyOnly && !info?.familySharing) return false;
+      if (gamesOnly && !info?.isGame) return false;
       if (info === undefined) return !sale && !released && !words.length;
       return (!sale || info.discount > 0)
         && (!released || (info.released != null && info.released * 1000 <= Date.now()))

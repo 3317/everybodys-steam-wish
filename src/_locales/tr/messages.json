@@ -53,6 +53,39 @@
   "run": {
     "message": "İstek listelerini birleştir ($1)"
   },
+  "loading": {
+    "message": "Yükleniyor…"
+  },
+  "runLibrary": {
+    "message": "Oyunlarımı listele"
+  },
+  "outputFree": {
+    "message": "Ücretsiz oyunları listele"
+  },
+  "outputHint": {
+    "message": "Sahip olduğunuz ve şu anda mağazada ücretsiz olan oyunların adlarını ve URL’lerini listeler."
+  },
+  "freeMarkdown": {
+    "message": "Ücretsiz oyunlar (Markdown)"
+  },
+  "copy": {
+    "message": "Kopyala"
+  },
+  "exportMarkdown": {
+    "message": "Dışa aktar"
+  },
+  "exportMarkdownHint": {
+    "message": "Markdown dosyası (.md) indir"
+  },
+  "copied": {
+    "message": "Kopyalandı"
+  },
+  "copyHint": {
+    "message": "Bu metni seçip kopyalayın."
+  },
+  "secondsLeft": {
+    "message": "$1 sn. kaldı"
+  },
   "tooMany": {
     "message": "Bir seferde en fazla $1 kişi seçin."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Çıkmış"
+  },
+  "excludeFree": {
+    "message": "Ücretsiz oyunları hariç tut"
+  },
+  "familyOnly": {
+    "message": "Aile Paylaşımı desteklemeyen oyunları hariç tut"
   },
   "hideOwn": {
     "message": "Kütüphanemi gizle"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Mağaza"
   },
+  "safety": {
+    "message": "Güvenlik"
+  },
+  "cooldown": {
+    "message": "İşlemler arasında bekleme"
+  },
+  "cooldownHint": {
+    "message": "İstek listelerini birleştirdiğinizde, oyunlarınızı veya ücretsiz oyunları listelediğinizde üç işlem de tüm sekmelerde bir dakika devre dışı kalır."
+  },
   "secData": {
     "message": "Kayıtlı veriler"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Kişileri seçin, ardından istek listelerini birleştirin."
   },
+  "libraryHint": {
+    "message": "Sahip olduğunuz oyunları listelemek için Steam Mağazasına giriş yapın."
+  },
   "noMatch": {
     "message": "Bu filtrelere uyan oyun yok."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "İstek listesi: $1 · Oyun: $2"
+  },
+  "librarySummary": {
+    "message": "Kütüphanenizden gösterilen oyunlar ($1)"
   },
   "topOnly": {
     "message": "İlk $1 gösteriliyor"
@@ -186,7 +240,7 @@
     "message": "Steam'e giriş yapmadınız. Giriş yapıp tekrar deneyin."
   },
   "errBusy": {
-    "message": "Steam istekleri sınırladığı için işlem durduruldu. Şimdiye kadar okunanlar korundu. Birkaç dakika bekleyin, ardından devam etmek için aynı düğmeye basın."
+    "message": "Steam istek sayısını sınırlıyor. Şimdiye kadar yüklenen sonuçlar korundu. Birkaç dakika bekleyip tekrar deneyin."
   },
   "errNetwork": {
     "message": "Steam'den okunamadı. Bağlantınızı kontrol edip tekrar deneyin."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Gruplar"
+  },
+  "myLibrary": {
+    "message": "Kütüphanem"
   },
   "settings": {
     "message": "Ayarlar"
@@ -267,10 +324,13 @@
     "message": "Başlamadan önce"
   },
   "consentRead": {
-    "message": "Kullandığınızda Steam'den şunları okur: arkadaş listeniz, aileniz ve gruplarınız, seçtiğiniz kişilerin istek listeleri, kütüphaneler (yalnızca gizlediğinizde) ve oyun bilgileri."
+    "message": "Eklenti Steam’den arkadaş listenizi, ailenizi ve gruplarınızı, seçilen istek listelerini ve oyun bilgilerini okur. Sahip olduğunuz oyunları gizlediğinizde veya Kütüphanem sekmesini kullandığınızda kütüphaneleri de okur."
+  },
+  "consentLibrary": {
+    "message": "Kütüphanem (varsayılan olarak kapalı), koleksiyonunuzu göstermek ve şu anda ücretsiz olan oyunları bulmak için sahip olduğunuz oyunların listesini kullanır. Oyun adlarını ve mağaza bağlantılarını kopyalayabilir veya Markdown biçiminde kaydedebilirsiniz. Hiçbir şey otomatik olarak paylaşılmaz."
   },
   "consentSend": {
-    "message": "Bu kişilerin SteamID'lerini yalnızca Steam'e gönderir. Gerektiğinde Steam girişiniz kullanılır. Geliştiriciye veya başkasına hiçbir şey gönderilmez."
+    "message": "SteamID’ler, oyun kimlikleri, dil ve bölge bilgileri yalnızca Steam’e gönderilir. Gerektiğinde Steam oturumunuz kullanılır. Geliştirici bu verileri hiçbir zaman almaz."
   },
   "consentStore": {
     "message": "Sonuçları bir dahaki sefere göstermek için bu tarayıcıda saklar. Ayarlardan silebilirsiniz."

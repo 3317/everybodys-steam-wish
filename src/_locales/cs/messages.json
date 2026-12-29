@@ -53,6 +53,39 @@
   "run": {
     "message": "Shrnout seznamy přání ($1)"
   },
+  "loading": {
+    "message": "Načítání…"
+  },
+  "runLibrary": {
+    "message": "Shrnout knihovnu"
+  },
+  "outputFree": {
+    "message": "Vypsat hry zdarma"
+  },
+  "outputHint": {
+    "message": "Vypíše názvy a adresy URL her, které vlastníte a které jsou nyní v obchodě zdarma."
+  },
+  "freeMarkdown": {
+    "message": "Hry zdarma (Markdown)"
+  },
+  "copy": {
+    "message": "Kopírovat"
+  },
+  "exportMarkdown": {
+    "message": "Exportovat"
+  },
+  "exportMarkdownHint": {
+    "message": "Stáhnout soubor ve formátu Markdown (.md)"
+  },
+  "copied": {
+    "message": "Zkopírováno"
+  },
+  "copyHint": {
+    "message": "Označte a zkopírujte tento text."
+  },
+  "secondsLeft": {
+    "message": "Zbývá $1 s"
+  },
   "tooMany": {
     "message": "Nejvyšší počet lidí najednou: $1."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Vydané"
+  },
+  "excludeFree": {
+    "message": "Vyloučit hry zdarma"
+  },
+  "familyOnly": {
+    "message": "Vyloučit hry bez rodinného sdílení"
   },
   "hideOwn": {
     "message": "Skrýt mou knihovnu"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Obchod"
   },
+  "safety": {
+    "message": "Bezpečnost"
+  },
+  "cooldown": {
+    "message": "Pauza mezi souhrny"
+  },
+  "cooldownHint": {
+    "message": "Po vytvoření souhrnu nebo výpisu her zdarma nebudou obě akce po dobu jedné minuty dostupné na žádné kartě."
+  },
   "secData": {
     "message": "Uložená data"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Vyberte lidi a poté shrňte jejich seznamy přání."
   },
+  "libraryHint": {
+    "message": "Chcete-li vytvořit souhrn svých her, přihlaste se do obchodu Steam."
+  },
   "noMatch": {
     "message": "Těmto filtrům neodpovídají žádné hry."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Seznamy přání: $1 · Hry: $2"
+  },
+  "librarySummary": {
+    "message": "Zobrazené hry z knihovny ($1)"
   },
   "topOnly": {
     "message": "Zobrazeno prvních $1"
@@ -186,7 +240,7 @@
     "message": "Nejste přihlášeni ke službě Steam. Přihlaste se a zkuste to znovu."
   },
   "errBusy": {
-    "message": "Steam omezuje počet požadavků, proto se načítání zastavilo. Již načtená data zůstala zachována. Počkejte několik minut a pokračujte stisknutím stejného tlačítka."
+    "message": "Steam omezuje počet požadavků. Již načtená data zůstala zachována. Počkejte několik minut a zkuste to znovu."
   },
   "errNetwork": {
     "message": "Ze služby Steam se nepodařilo načíst data. Zkontrolujte připojení a zkuste to znovu."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Skupiny"
+  },
+  "myLibrary": {
+    "message": "Moje knihovna"
   },
   "settings": {
     "message": "Nastavení"
@@ -267,10 +324,13 @@
     "message": "Než začnete"
   },
   "consentRead": {
-    "message": "Při použití čte ze služby Steam: váš seznam přátel, rodinu a skupiny, seznamy přání vybraných lidí, knihovny (jen pokud je skrýváte) a informace o hrách."
+    "message": "Rozšíření čte ze služby Steam váš seznam přátel, rodinu a skupiny, vybrané seznamy přání a údaje o hrách. Pokud skrýváte vlastněné hry nebo používáte kartu Moje knihovna, čte také knihovny."
+  },
+  "consentLibrary": {
+    "message": "Funkce Moje knihovna je ve výchozím nastavení vypnutá. Podle seznamu her, které vlastníte, zobrazí vaši sbírku a zjistí, které hry jsou právě zdarma. Jejich názvy a odkazy na obchod můžete zkopírovat nebo uložit ve formátu Markdown. Nic se automaticky nezveřejňuje."
   },
   "consentSend": {
-    "message": "SteamID těchto lidí odesílá pouze službě Steam. Kde je to nutné, používá vaše přihlášení ke službě Steam. Vývojáři ani nikomu jinému se nic neposílá."
+    "message": "SteamID, ID her, jazyk a oblast se odesílají pouze službě Steam. V případě potřeby se použije vaše přihlášení ke službě Steam. Vývojář tyto údaje nikdy neobdrží."
   },
   "consentStore": {
     "message": "Výsledky uchovává v tomto prohlížeči, aby se příště zobrazily. Smazat je můžete v nastavení."

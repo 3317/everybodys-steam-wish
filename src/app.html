@@ -19,7 +19,10 @@
     <div id="source"></div>
     <div id="pickTools"></div>
     <ul id="people"></ul>
-    <div id="runBar"><button class="primary" id="run"></button></div>
+    <div id="runBar">
+      <button class="primary" id="run"></button>
+      <span id="cooldown" class="hint" role="timer" hidden></span>
+    </div>
   </aside>
   <button id="panelToggle" type="button" aria-controls="side"></button>
   <main id="panel" role="tabpanel">
@@ -28,6 +31,14 @@
     <div id="progress" role="status" hidden><span id="progressText"></span><button id="stop"></button></div>
     <section id="consent" hidden></section>
     <section id="results">
+      <div id="libraryTools" hidden>
+        <div id="libraryActions">
+          <button class="primary" id="runLibrary"></button>
+          <button id="outputFree" aria-describedby="outputHint"></button>
+        </div>
+        <p class="hint" id="outputHint"></p>
+        <div id="freeOutput" hidden></div>
+      </div>
       <div id="toolbar" hidden></div>
       <p id="status" role="status"></p>
       <div id="hidden" hidden></div>

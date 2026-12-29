@@ -53,6 +53,39 @@
   "run": {
     "message": "Reunir listas de deseados ($1)"
   },
+  "loading": {
+    "message": "Cargando…"
+  },
+  "runLibrary": {
+    "message": "Reunir juegos de la biblioteca"
+  },
+  "outputFree": {
+    "message": "Listar juegos gratuitos"
+  },
+  "outputHint": {
+    "message": "Crea una lista con los nombres y las URL de tus juegos que ahora son gratuitos en la tienda."
+  },
+  "freeMarkdown": {
+    "message": "Juegos gratuitos (Markdown)"
+  },
+  "copy": {
+    "message": "Copiar"
+  },
+  "exportMarkdown": {
+    "message": "Exportar"
+  },
+  "exportMarkdownHint": {
+    "message": "Descargar un archivo Markdown (.md)"
+  },
+  "copied": {
+    "message": "Copiado"
+  },
+  "copyHint": {
+    "message": "Selecciona este texto y cópialo."
+  },
+  "secondsLeft": {
+    "message": "Quedan $1 s"
+  },
   "tooMany": {
     "message": "Elige $1 personas como máximo a la vez."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Ya disponibles"
+  },
+  "excludeFree": {
+    "message": "Excluir juegos gratuitos"
+  },
+  "familyOnly": {
+    "message": "Excluir juegos sin préstamo familiar"
   },
   "hideOwn": {
     "message": "Ocultar mi biblioteca"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Tienda"
   },
+  "safety": {
+    "message": "Seguridad"
+  },
+  "cooldown": {
+    "message": "Espera entre consultas"
+  },
+  "cooldownHint": {
+    "message": "Reunir listas, reunir juegos y listar juegos gratuitos comparten una espera de un minuto en todas las pestañas."
+  },
   "secData": {
     "message": "Datos guardados"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Elige personas y luego reúne sus listas de deseados."
   },
+  "libraryHint": {
+    "message": "Inicia sesión en la tienda de Steam para reunir tus juegos."
+  },
   "noMatch": {
     "message": "Ningún juego coincide con estos filtros."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Listas de deseados: $1 · Juegos: $2"
+  },
+  "librarySummary": {
+    "message": "Juegos en propiedad mostrados ($1)"
   },
   "topOnly": {
     "message": "Se muestran los $1 primeros"
@@ -186,7 +240,7 @@
     "message": "No iniciaste sesión en Steam. Inicia sesión e inténtalo de nuevo."
   },
   "errBusy": {
-    "message": "Steam está limitando las solicitudes, así que se detuvo. Lo leído hasta ahora se conserva. Espera unos minutos y presiona el mismo botón para continuar."
+    "message": "Steam está limitando las solicitudes. Se conservan los resultados cargados hasta ahora. Espera unos minutos y vuelve a intentarlo."
   },
   "errNetwork": {
     "message": "No se pudo leer de Steam. Verifica tu conexión e inténtalo de nuevo."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Grupos"
+  },
+  "myLibrary": {
+    "message": "Mi biblioteca"
   },
   "settings": {
     "message": "Configuraciones"
@@ -267,10 +324,13 @@
     "message": "Antes de empezar"
   },
   "consentRead": {
-    "message": "Al usarla, lee de Steam: tu lista de amigos, familia y grupos, las listas de deseados de las personas que elijas, bibliotecas (solo cuando las ocultas) e información de juegos."
+    "message": "La extensión lee de Steam tu lista de amigos, familia y grupos, las listas de deseados que elijas y la información de los juegos. También lee las bibliotecas si ocultas los juegos en propiedad o usas “Mi biblioteca”."
+  },
+  "consentLibrary": {
+    "message": "“Mi biblioteca” está desactivada de forma predeterminada. Usa la lista de juegos que tienes para mostrar tu colección y encontrar los que ahora son gratis. Puedes copiar sus nombres y enlaces a la tienda o guardarlos en formato Markdown. No se publica nada automáticamente."
   },
   "consentSend": {
-    "message": "Envía los SteamID de esas personas únicamente a Steam. Usa tu sesión de Steam cuando es necesario. No se envía nada al desarrollador ni a nadie más."
+    "message": "Los SteamID, los ID de los juegos, el idioma y la región se envían solo a Steam. Se usa tu sesión de Steam cuando es necesario. El desarrollador nunca recibe estos datos."
   },
   "consentStore": {
     "message": "Guarda los resultados en este navegador para mostrarlos la próxima vez. Puedes borrarlos en las configuraciones."

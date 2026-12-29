@@ -53,6 +53,39 @@
   "run": {
     "message": "Reunește listele de dorințe ($1)"
   },
+  "loading": {
+    "message": "Se încarcă…"
+  },
+  "runLibrary": {
+    "message": "Reunește jocurile mele"
+  },
+  "outputFree": {
+    "message": "Listează jocurile gratuite"
+  },
+  "outputHint": {
+    "message": "Listează numele și adresele URL ale jocurilor pe care le deții și care sunt acum gratuite în magazin."
+  },
+  "freeMarkdown": {
+    "message": "Jocuri gratuite (Markdown)"
+  },
+  "copy": {
+    "message": "Copiază"
+  },
+  "exportMarkdown": {
+    "message": "Exportă"
+  },
+  "exportMarkdownHint": {
+    "message": "Descarcă un fișier Markdown (.md)"
+  },
+  "copied": {
+    "message": "Copiat"
+  },
+  "copyHint": {
+    "message": "Selectează și copiază acest text."
+  },
+  "secondsLeft": {
+    "message": "Mai sunt $1 s"
+  },
   "tooMany": {
     "message": "Numărul maxim de persoane odată: $1."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Lansate"
+  },
+  "excludeFree": {
+    "message": "Exclude jocurile gratuite"
+  },
+  "familyOnly": {
+    "message": "Exclude jocurile fără partajare în familie"
   },
   "hideOwn": {
     "message": "Ascunde biblioteca mea"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Magazin"
   },
+  "safety": {
+    "message": "Siguranță"
+  },
+  "cooldown": {
+    "message": "Pauză între operațiuni"
+  },
+  "cooldownHint": {
+    "message": "După ce reunești listele sau jocurile ori listezi jocurile gratuite, toate cele trei acțiuni sunt suspendate timp de un minut în toate filele."
+  },
   "secData": {
     "message": "Date salvate"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Alege persoane, apoi reunește listele lor de dorințe."
   },
+  "libraryHint": {
+    "message": "Conectează-te la magazinul Steam pentru a reuni jocurile pe care le deții."
+  },
   "noMatch": {
     "message": "Niciun joc nu corespunde acestor filtre."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Liste de dorințe: $1 · Jocuri: $2"
+  },
+  "librarySummary": {
+    "message": "Jocuri din bibliotecă afișate ($1)"
   },
   "topOnly": {
     "message": "Se afișează primele $1"
@@ -186,7 +240,7 @@
     "message": "Nu ești conectat la Steam. Conectează-te, apoi încearcă din nou."
   },
   "errBusy": {
-    "message": "Steam limitează cererile, așa că operațiunea s-a oprit. Ce s-a citit până acum este păstrat. Așteaptă câteva minute, apoi apasă același buton pentru a continua."
+    "message": "Steam limitează numărul de cereri. Rezultatele încărcate până acum sunt păstrate. Așteaptă câteva minute și încearcă din nou."
   },
   "errNetwork": {
     "message": "Nu s-au putut citi datele de pe Steam. Verifică conexiunea și încearcă din nou."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Grupuri"
+  },
+  "myLibrary": {
+    "message": "Biblioteca mea"
   },
   "settings": {
     "message": "Setări"
@@ -267,10 +324,13 @@
     "message": "Înainte de a începe"
   },
   "consentRead": {
-    "message": "La utilizare, citește de pe Steam: lista ta de prieteni, familia și grupurile, listele de dorințe ale persoanelor alese, bibliotecile (doar când le ascunzi) și informații despre jocuri."
+    "message": "Extensia citește de pe Steam lista ta de prieteni, familia și grupurile, listele de dorințe selectate și informații despre jocuri. Citește și bibliotecile când ascunzi jocurile deținute sau folosești Biblioteca mea."
+  },
+  "consentLibrary": {
+    "message": "Funcția „Biblioteca mea” (dezactivată implicit) folosește lista jocurilor pe care le deții pentru a-ți afișa colecția și a găsi jocurile care sunt gratuite acum. Poți copia numele lor și linkurile către magazin sau le poți salva în format Markdown. Nu se publică nimic automat."
   },
   "consentSend": {
-    "message": "Trimite SteamID-urile acestor persoane numai către Steam. Conectarea ta la Steam este folosită unde este necesar. Nimic nu ajunge la dezvoltator sau la alții."
+    "message": "SteamID-urile, ID-urile jocurilor, limba și regiunea sunt trimise doar către Steam. Sesiunea ta Steam este folosită la nevoie. Dezvoltatorul nu primește niciodată aceste date."
   },
   "consentStore": {
     "message": "Păstrează rezultatele în acest browser pentru data viitoare. Le poți șterge din setări."

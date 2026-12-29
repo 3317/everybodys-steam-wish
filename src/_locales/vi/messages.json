@@ -53,6 +53,39 @@
   "run": {
     "message": "Tổng hợp danh sách ước ($1)"
   },
+  "loading": {
+    "message": "Đang tải…"
+  },
+  "runLibrary": {
+    "message": "Tổng hợp thư viện"
+  },
+  "outputFree": {
+    "message": "Liệt kê trò chơi miễn phí"
+  },
+  "outputHint": {
+    "message": "Liệt kê tên và URL của những trò chơi bạn sở hữu hiện đang miễn phí trên cửa hàng."
+  },
+  "freeMarkdown": {
+    "message": "Trò chơi miễn phí (Markdown)"
+  },
+  "copy": {
+    "message": "Sao chép"
+  },
+  "exportMarkdown": {
+    "message": "Xuất"
+  },
+  "exportMarkdownHint": {
+    "message": "Tải về tệp Markdown (.md)"
+  },
+  "copied": {
+    "message": "Đã sao chép"
+  },
+  "copyHint": {
+    "message": "Chọn và sao chép văn bản này."
+  },
+  "secondsLeft": {
+    "message": "Còn $1 giây"
+  },
   "tooMany": {
     "message": "Mỗi lần chọn tối đa $1 người."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Đã phát hành"
+  },
+  "excludeFree": {
+    "message": "Loại trừ trò chơi miễn phí"
+  },
+  "familyOnly": {
+    "message": "Loại trừ trò chơi không hỗ trợ chia sẻ gia đình"
   },
   "hideOwn": {
     "message": "Ẩn thư viện của tôi"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Cửa hàng"
   },
+  "safety": {
+    "message": "An toàn"
+  },
+  "cooldown": {
+    "message": "Thời gian chờ giữa các lần tổng hợp"
+  },
+  "cooldownHint": {
+    "message": "Sau khi tổng hợp hoặc liệt kê trò chơi miễn phí, cả hai thao tác sẽ bị tạm dừng trong một phút trên mọi thẻ."
+  },
   "secData": {
     "message": "Dữ liệu đã lưu"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Chọn người, rồi tổng hợp danh sách ước của họ."
   },
+  "libraryHint": {
+    "message": "Đăng nhập vào cửa hàng Steam để tổng hợp trò chơi bạn sở hữu."
+  },
   "noMatch": {
     "message": "Không có trò chơi nào khớp với bộ lọc này."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Danh sách ước: $1 · Trò chơi: $2"
+  },
+  "librarySummary": {
+    "message": "Đang hiển thị $1 trò chơi bạn sở hữu"
   },
   "topOnly": {
     "message": "Hiển thị $1 mục đầu"
@@ -186,7 +240,7 @@
     "message": "Bạn chưa đăng nhập Steam. Hãy đăng nhập rồi thử lại."
   },
   "errBusy": {
-    "message": "Steam đang giới hạn yêu cầu nên quá trình đã dừng. Dữ liệu đã đọc được giữ lại. Hãy đợi vài phút rồi nhấn cùng nút đó để tiếp tục."
+    "message": "Steam đang giới hạn số lượng yêu cầu. Các kết quả đã tải vẫn được giữ lại. Vui lòng đợi vài phút rồi thử lại."
   },
   "errNetwork": {
     "message": "Không thể đọc từ Steam. Hãy kiểm tra kết nối và thử lại."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Nhóm"
+  },
+  "myLibrary": {
+    "message": "Thư viện của tôi"
   },
   "settings": {
     "message": "Thiết lập"
@@ -267,10 +324,13 @@
     "message": "Trước khi bắt đầu"
   },
   "consentRead": {
-    "message": "Khi sử dụng, đọc từ Steam: danh sách bạn bè, gia đình và nhóm của bạn, danh sách ước của những người bạn chọn, thư viện (chỉ khi bạn ẩn chúng) và thông tin trò chơi."
+    "message": "Tiện ích đọc danh sách bạn bè, gia đình, nhóm, các danh sách ước đã chọn và thông tin trò chơi từ Steam. Tiện ích cũng đọc thư viện khi bạn ẩn trò chơi đã sở hữu hoặc dùng Thư viện của tôi."
+  },
+  "consentLibrary": {
+    "message": "“Thư viện của tôi” (mặc định tắt) dùng danh sách trò chơi bạn sở hữu để hiển thị bộ sưu tập và tìm những trò chơi hiện đang miễn phí. Bạn có thể sao chép tên và liên kết đến trang cửa hàng của các trò chơi này hoặc lưu chúng ở định dạng Markdown. Không có nội dung nào được tự động đăng."
   },
   "consentSend": {
-    "message": "Chỉ gửi SteamID của những người đó tới Steam. Đăng nhập Steam của bạn được dùng khi cần. Không gửi gì cho nhà phát triển hay bên khác."
+    "message": "SteamID, ID trò chơi, ngôn ngữ và khu vực chỉ được gửi đến Steam. Tiện ích dùng phiên đăng nhập Steam của bạn khi cần. Nhà phát triển không bao giờ nhận được dữ liệu này."
   },
   "consentStore": {
     "message": "Lưu kết quả trong trình duyệt này để hiện lại lần sau. Bạn có thể xóa trong phần thiết lập."

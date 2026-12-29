@@ -53,6 +53,39 @@
   "run": {
     "message": "Rangkum wishlist ($1)"
   },
+  "loading": {
+    "message": "Memuat…"
+  },
+  "runLibrary": {
+    "message": "Rangkum perpustakaan"
+  },
+  "outputFree": {
+    "message": "Tampilkan daftar game gratis"
+  },
+  "outputHint": {
+    "message": "Mencantumkan nama dan URL game milik Anda yang saat ini gratis di toko."
+  },
+  "freeMarkdown": {
+    "message": "Game gratis (Markdown)"
+  },
+  "copy": {
+    "message": "Salin"
+  },
+  "exportMarkdown": {
+    "message": "Ekspor"
+  },
+  "exportMarkdownHint": {
+    "message": "Unduh file Markdown (.md)"
+  },
+  "copied": {
+    "message": "Disalin"
+  },
+  "copyHint": {
+    "message": "Pilih dan salin teks ini."
+  },
+  "secondsLeft": {
+    "message": "Sisa $1 dtk"
+  },
   "tooMany": {
     "message": "Pilih maksimal $1 orang sekaligus."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Sudah rilis"
+  },
+  "excludeFree": {
+    "message": "Kecualikan game gratis"
+  },
+  "familyOnly": {
+    "message": "Kecualikan game tanpa fitur Berbagi Keluarga"
   },
   "hideOwn": {
     "message": "Sembunyikan perpustakaan saya"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Toko"
   },
+  "safety": {
+    "message": "Keamanan"
+  },
+  "cooldown": {
+    "message": "Jeda antarproses"
+  },
+  "cooldownHint": {
+    "message": "Setelah merangkum atau menampilkan daftar game gratis, kedua tindakan ini tidak tersedia selama satu menit di semua tab."
+  },
   "secData": {
     "message": "Data tersimpan"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Pilih orang, lalu rangkum wishlist mereka."
   },
+  "libraryHint": {
+    "message": "Masuk ke Toko Steam untuk merangkum game yang Anda miliki."
+  },
   "noMatch": {
     "message": "Tidak ada game yang cocok dengan filter ini."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Wishlist: $1 · Game: $2"
+  },
+  "librarySummary": {
+    "message": "Game milik Anda yang ditampilkan ($1)"
   },
   "topOnly": {
     "message": "Menampilkan $1 teratas"
@@ -186,7 +240,7 @@
     "message": "Anda belum login ke Steam. Login, lalu coba lagi."
   },
   "errBusy": {
-    "message": "Steam membatasi permintaan, jadi proses dihentikan. Data yang sudah dibaca tetap disimpan. Tunggu beberapa menit, lalu tekan tombol yang sama untuk melanjutkan."
+    "message": "Steam sedang membatasi jumlah permintaan. Hasil yang sudah dimuat tetap disimpan. Tunggu beberapa menit, lalu coba lagi."
   },
   "errNetwork": {
     "message": "Tidak dapat membaca dari Steam. Periksa koneksi Anda dan coba lagi."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Grup"
+  },
+  "myLibrary": {
+    "message": "Perpustakaan Saya"
   },
   "settings": {
     "message": "Pengaturan"
@@ -267,10 +324,13 @@
     "message": "Sebelum memulai"
   },
   "consentRead": {
-    "message": "Saat digunakan, membaca dari Steam: daftar teman, keluarga, dan grup Anda, wishlist orang yang Anda pilih, perpustakaan (hanya saat disembunyikan), dan informasi game."
+    "message": "Ekstensi membaca daftar teman, keluarga, grup, wishlist yang dipilih, dan informasi game dari Steam. Ekstensi juga membaca perpustakaan saat Anda menyembunyikan game yang dimiliki atau menggunakan Perpustakaan Saya."
+  },
+  "consentLibrary": {
+    "message": "Perpustakaan Saya (nonaktif secara default) menggunakan daftar game yang Anda miliki untuk menampilkan koleksi Anda dan mencari game yang saat ini gratis. Anda dapat menyalin nama game dan tautan ke toko atau menyimpannya dalam format Markdown. Tidak ada yang dipublikasikan secara otomatis."
   },
   "consentSend": {
-    "message": "Mengirim SteamID orang-orang tersebut hanya ke Steam. Login Steam Anda digunakan bila diperlukan. Tidak ada yang dikirim ke pengembang atau pihak lain."
+    "message": "SteamID, ID game, bahasa, dan wilayah hanya dikirim ke Steam. Sesi login Steam Anda digunakan bila perlu. Pengembang tidak pernah menerima data ini."
   },
   "consentStore": {
     "message": "Menyimpan hasil di browser ini agar muncul lagi nanti. Anda dapat menghapusnya di pengaturan."

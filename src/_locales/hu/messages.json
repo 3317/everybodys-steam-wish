@@ -53,6 +53,39 @@
   "run": {
     "message": "Kívánságlisták összesítése ($1)"
   },
+  "loading": {
+    "message": "Betöltés…"
+  },
+  "runLibrary": {
+    "message": "Könyvtár összesítése"
+  },
+  "outputFree": {
+    "message": "Ingyenes játékok listázása"
+  },
+  "outputHint": {
+    "message": "Listázza azoknak a játékaidnak a nevét és URL-jét, amelyek jelenleg ingyenesek az áruházban."
+  },
+  "freeMarkdown": {
+    "message": "Ingyenes játékok (Markdown)"
+  },
+  "copy": {
+    "message": "Másolás"
+  },
+  "exportMarkdown": {
+    "message": "Exportálás"
+  },
+  "exportMarkdownHint": {
+    "message": "Markdown-fájl (.md) letöltése"
+  },
+  "copied": {
+    "message": "Másolva"
+  },
+  "copyHint": {
+    "message": "Jelöld ki és másold ki ezt a szöveget."
+  },
+  "secondsLeft": {
+    "message": "Még $1 mp"
+  },
   "tooMany": {
     "message": "Egyszerre legfeljebb $1 személyt választhatsz."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Megjelent"
+  },
+  "excludeFree": {
+    "message": "Ingyenes játékok kizárása"
+  },
+  "familyOnly": {
+    "message": "Családi megosztást nem támogató játékok kizárása"
   },
   "hideOwn": {
     "message": "Saját könyvtár elrejtése"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Áruház"
   },
+  "safety": {
+    "message": "Biztonság"
+  },
+  "cooldown": {
+    "message": "Összesítések közötti várakozás"
+  },
+  "cooldownHint": {
+    "message": "Összesítés vagy az ingyenes játékok listázása után egy percig egyik lapon sem érhető el a két művelet."
+  },
   "secData": {
     "message": "Mentett adatok"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Válassz ki személyeket, majd összesítsd a kívánságlistáikat."
   },
+  "libraryHint": {
+    "message": "Jelentkezz be a Steam Áruházba a játékaid összesítéséhez."
+  },
   "noMatch": {
     "message": "Nincs a szűrőknek megfelelő játék."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Kívánságlisták: $1 · Játékok: $2"
+  },
+  "librarySummary": {
+    "message": "Megjelenített saját játékok ($1)"
   },
   "topOnly": {
     "message": "Az első $1 látható"
@@ -186,7 +240,7 @@
     "message": "Nem vagy belépve a Steambe. Lépj be, majd próbáld újra."
   },
   "errBusy": {
-    "message": "A Steam korlátozza a kéréseket, ezért a művelet leállt. Az eddig beolvasott adatok megmaradtak. Várj néhány percet, majd a folytatáshoz nyomd meg ugyanazt a gombot."
+    "message": "A Steam korlátozza a kérések számát. Az eddig betöltött adatok megmaradtak. Várj néhány percet, majd próbáld újra."
   },
   "errNetwork": {
     "message": "Nem sikerült olvasni a Steamről. Ellenőrizd a kapcsolatot, és próbáld újra."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Csoportok"
+  },
+  "myLibrary": {
+    "message": "Saját könyvtár"
   },
   "settings": {
     "message": "Beállítások"
@@ -267,10 +324,13 @@
     "message": "Mielőtt elkezded"
   },
   "consentRead": {
-    "message": "Használatkor ezeket olvassa a Steamről: barátlistád, családod és csoportjaid, a kiválasztott személyek kívánságlistái, könyvtárak (csak ha elrejted őket) és játékadatok."
+    "message": "A bővítmény beolvassa a Steamről a barátlistádat, családodat és csoportjaidat, a kiválasztott kívánságlistákat és a játékadatokat. Ha elrejted a már meglévő játékokat, vagy a Saját könyvtár lapot használod, a könyvtárakat is beolvassa."
+  },
+  "consentLibrary": {
+    "message": "A Saját könyvtár alapértelmezés szerint ki van kapcsolva. A birtokodban lévő játékok listája alapján megjeleníti a gyűjteményedet, és megkeresi a jelenleg ingyenes játékokat. A címüket és az áruházi hivatkozásukat kimásolhatod vagy Markdown formátumban mentheted. Semmi sem kerül közzétételre automatikusan."
   },
   "consentSend": {
-    "message": "Ezeknek a személyeknek a SteamID-jét csak a Steamnek küldi el. Szükség esetén a Steam belépésedet használja. A fejlesztőnek vagy másnak semmit sem küld."
+    "message": "A SteamID-ket, a játékazonosítókat, a nyelvet és a régiót csak a Steam kapja meg. A bővítmény szükség esetén a Steam-bejelentkezésedet használja. A fejlesztő soha nem kapja meg ezeket az adatokat."
   },
   "consentStore": {
     "message": "Az eredményeket ebben a böngészőben tárolja, hogy legközelebb is megjelenjenek. A beállításokban törölheted őket."

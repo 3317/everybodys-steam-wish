@@ -53,6 +53,39 @@
   "run": {
     "message": "汇总愿望单（$1 人）"
   },
+  "loading": {
+    "message": "正在加载…"
+  },
+  "runLibrary": {
+    "message": "汇总库中游戏"
+  },
+  "outputFree": {
+    "message": "列出免费游戏"
+  },
+  "outputHint": {
+    "message": "列出您拥有且目前在商店免费的游戏名称和网址。"
+  },
+  "freeMarkdown": {
+    "message": "免费游戏（Markdown）"
+  },
+  "copy": {
+    "message": "复制"
+  },
+  "exportMarkdown": {
+    "message": "导出"
+  },
+  "exportMarkdownHint": {
+    "message": "下载 Markdown 文件（.md）"
+  },
+  "copied": {
+    "message": "已复制"
+  },
+  "copyHint": {
+    "message": "请选择并复制这段文本。"
+  },
+  "secondsLeft": {
+    "message": "还剩 $1 秒"
+  },
   "tooMany": {
     "message": "一次最多选择 $1 人。"
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "已发行"
+  },
+  "excludeFree": {
+    "message": "排除免费游戏"
+  },
+  "familyOnly": {
+    "message": "排除不支持家庭共享的游戏"
   },
   "hideOwn": {
     "message": "隐藏我库中的游戏"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "商店"
   },
+  "safety": {
+    "message": "安全"
+  },
+  "cooldown": {
+    "message": "汇总冷却时间"
+  },
+  "cooldownHint": {
+    "message": "点击汇总或列出免费游戏后，所有标签页中的这两项操作都将暂停 1 分钟。"
+  },
   "secData": {
     "message": "已保存的数据"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "选择用户，然后汇总他们的愿望单。"
   },
+  "libraryHint": {
+    "message": "请登录 Steam 商店，汇总您拥有的游戏。"
+  },
   "noMatch": {
     "message": "没有符合条件的游戏。"
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "愿望单：$1 · 游戏：$2"
+  },
+  "librarySummary": {
+    "message": "显示已拥有的游戏 $1 款"
   },
   "topOnly": {
     "message": "显示前 $1 款"
@@ -186,7 +240,7 @@
     "message": "您尚未登录 Steam。请登录后重试。"
   },
   "errBusy": {
-    "message": "Steam 正在限制请求，因此已停止。已读取的内容会保留。请等待几分钟，然后按同一按钮继续。"
+    "message": "Steam 正在限制请求频率。已加载的结果会保留。请等待几分钟后重试。"
   },
   "errNetwork": {
     "message": "无法从 Steam 读取。请检查网络连接后重试。"
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "组"
+  },
+  "myLibrary": {
+    "message": "我的库"
   },
   "settings": {
     "message": "设置"
@@ -267,10 +324,13 @@
     "message": "开始之前"
   },
   "consentRead": {
-    "message": "使用时会从 Steam 读取：您的好友列表、家庭和组，所选用户的愿望单，库（仅在您隐藏库中的游戏时），以及游戏信息。"
+    "message": "从 Steam 读取您的好友列表、家庭和组、所选用户的愿望单以及游戏信息。隐藏已拥有的游戏或使用“我的库”时，还会读取游戏库。"
+  },
+  "consentLibrary": {
+    "message": "“我的库”（默认关闭）会根据您拥有的游戏列表展示您的收藏，并找出其中目前免费的游戏。您可以复制这些游戏的名称和商店链接，或将其保存为 Markdown 文件。扩展不会自动发布任何内容。"
   },
   "consentSend": {
-    "message": "仅向 Steam 发送这些用户的 SteamID。必要时会使用您的 Steam 登录状态。不会向开发者或任何第三方发送任何内容。"
+    "message": "SteamID、游戏 ID、语言和地区信息仅发送给 Steam。必要时会使用您的 Steam 登录状态。开发者不会收到这些数据。"
   },
   "consentStore": {
     "message": "结果保存在此浏览器中，以便下次显示。您可以在设置中清除。"

@@ -53,6 +53,39 @@
   "run": {
     "message": "Kokoa toivelistat ($1)"
   },
+  "loading": {
+    "message": "Ladataan…"
+  },
+  "runLibrary": {
+    "message": "Kokoa omat pelit"
+  },
+  "outputFree": {
+    "message": "Listaa ilmaiset pelit"
+  },
+  "outputHint": {
+    "message": "Listaa omistamiesi, tällä hetkellä kaupassa ilmaisten pelien nimet ja verkko-osoitteet."
+  },
+  "freeMarkdown": {
+    "message": "Ilmaiset pelit (Markdown)"
+  },
+  "copy": {
+    "message": "Kopioi"
+  },
+  "exportMarkdown": {
+    "message": "Vie"
+  },
+  "exportMarkdownHint": {
+    "message": "Lataa Markdown-tiedosto (.md)"
+  },
+  "copied": {
+    "message": "Kopioitu"
+  },
+  "copyHint": {
+    "message": "Valitse ja kopioi tämä teksti."
+  },
+  "secondsLeft": {
+    "message": "$1 s jäljellä"
+  },
   "tooMany": {
     "message": "Valitse enintään $1 henkilöä kerralla."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Julkaistut"
+  },
+  "excludeFree": {
+    "message": "Jätä ilmaiset pelit pois"
+  },
+  "familyOnly": {
+    "message": "Jätä perhejaon ulkopuoliset pelit pois"
   },
   "hideOwn": {
     "message": "Piilota oma kirjasto"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Kauppa"
   },
+  "safety": {
+    "message": "Turvallisuus"
+  },
+  "cooldown": {
+    "message": "Koontien välinen tauko"
+  },
+  "cooldownHint": {
+    "message": "Kun kokoat listat tai pelit tai listaat ilmaiset pelit, kaikki kolme toimintoa ovat minuutin ajan poissa käytöstä kaikilla välilehdillä."
+  },
   "secData": {
     "message": "Tallennetut tiedot"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Valitse henkilöt ja kokoa sitten heidän toivelistansa."
   },
+  "libraryHint": {
+    "message": "Kirjaudu Steam-kauppaan, jotta voit koota omistamasi pelit."
+  },
   "noMatch": {
     "message": "Mikään peli ei vastaa näitä suodattimia."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Toivelistat: $1 · Pelit: $2"
+  },
+  "librarySummary": {
+    "message": "Näytetyt oman kirjaston pelit ($1)"
   },
   "topOnly": {
     "message": "Näytetään ensimmäiset $1"
@@ -186,7 +240,7 @@
     "message": "Et ole kirjautunut Steamiin. Kirjaudu sisään ja yritä uudelleen."
   },
   "errBusy": {
-    "message": "Steam rajoittaa pyyntöjä, joten toiminto pysäytettiin. Jo luetut tiedot säilyvät. Odota muutama minuutti ja jatka painamalla samaa painiketta."
+    "message": "Steam rajoittaa pyyntöjen määrää. Jo ladatut tiedot säilyvät. Odota muutama minuutti ja yritä uudelleen."
   },
   "errNetwork": {
     "message": "Steamista ei voitu lukea. Tarkista yhteytesi ja yritä uudelleen."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Ryhmät"
+  },
+  "myLibrary": {
+    "message": "Oma kirjasto"
   },
   "settings": {
     "message": "Asetukset"
@@ -267,10 +324,13 @@
     "message": "Ennen kuin aloitat"
   },
   "consentRead": {
-    "message": "Lukee käytettäessä Steamista: kaverilistasi, perheesi ja ryhmäsi, valitsemiesi henkilöiden toivelistat, kirjastot (vain kun piilotat ne) ja pelien tiedot."
+    "message": "Laajennus lukee Steamista kaverilistasi, perheesi ja ryhmäsi, valitut toivelistat ja pelien tiedot. Se lukee myös kirjastot, kun piilotat omistetut pelit tai käytät Oma kirjasto -välilehteä."
+  },
+  "consentLibrary": {
+    "message": "Oma kirjasto on oletuksena pois käytöstä. Se näyttää kokoelmasi omistamiesi pelien luettelon perusteella ja etsii siitä pelit, jotka ovat nyt ilmaisia. Voit kopioida pelien nimet ja kauppalinkit tai tallentaa ne Markdown-muodossa. Mitään ei julkaista automaattisesti."
   },
   "consentSend": {
-    "message": "Lähettää näiden henkilöiden SteamID:t vain Steamille. Steam-kirjautumistasi käytetään tarvittaessa. Kehittäjälle tai muille ei lähetetä mitään."
+    "message": "SteamID:t, pelien tunnisteet, kieli ja alue lähetetään vain Steamille. Steam-kirjautumistasi käytetään tarvittaessa. Kehittäjä ei koskaan saa näitä tietoja."
   },
   "consentStore": {
     "message": "Säilyttää tulokset tässä selaimessa seuraavaa kertaa varten. Voit poistaa ne asetuksissa."

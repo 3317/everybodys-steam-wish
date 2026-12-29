@@ -150,9 +150,25 @@ export function parseOwnedGames(jsonText, steamId) {
   }
 }
 
+/** A free weekend may set is_free even when the game still costs money to keep. */
+function isFree(item, buy, price, bundle) {
+  if (!buy) return item.is_free === true && !item.is_free_temporarily && !item.free_weekend;
+  if (bundle || buy.recurrence_info || buy.free_with_master_sub_appid) return false;
+  if (item.free_weekend && !buy.is_free_to_keep) return false;
+  if (buy.free_to_keep_ends && buy.free_to_keep_ends * 1000 <= Date.now()) return false;
+  // A missing price is unknown unless the offer explicitly says it is a giveaway.
+  return price === 0 || (buy.final_price_in_cents === undefined && (buy.is_free_to_keep === true || buy.discount_pct === 100));
+}
+
 export function parseStoreItem(item) {
   if (item.success !== 1 || !item.appid) return null;
   const buy = item.best_purchase_option;
+  const price = /^\d+$/.test(buy?.final_price_in_cents) ? Number(buy.final_price_in_cents) : null;
+  // Steam's "best" option is sometimes a bundle; its price is not the price of the game alone.
+  const bundle = buy && (buy.bundleid || buy.included_game_count > 1);
+  const features = item.categories?.feature_categoryids;
+  const comingSoon = item.is_coming_soon || item.release?.is_coming_soon;
+  const released = comingSoon ? null : item.release?.steam_release_date ?? null;
   const { asset_url_format: format, header } = item.assets ?? {};
   return {
     appid: item.appid,
@@ -160,14 +176,15 @@ export function parseStoreItem(item) {
     image: format && header
       ? `https://shared.fastly.steamstatic.com/store_item_assets/${format.replace('${FILENAME}', header)}` : '',
     adult: (item.content_descriptorids ?? []).some((d) => d === 3 || d === 4),
-    free: Boolean(item.is_free),
-    price: buy ? Number(buy.final_price_in_cents) : null,
+    isGame: item.type === 0, // EStoreAppType.Game, excluding DLC, demos and software
+    familySharing: Array.isArray(features) && features.includes(62), // Steam Store's Family Sharing category
+    free: !comingSoon && (released == null || released * 1000 <= Date.now()) && isFree(item, buy, price, bundle),
+    price,
     priceText: buy?.formatted_final_price ?? '',
     originalText: buy?.discount_pct ? buy.formatted_original_price ?? '' : '',
     discount: buy?.discount_pct ?? 0,
-    // Steam's "best" option is sometimes a bundle; its price is not the price of the game alone.
-    bundle: buy && (buy.bundleid || buy.included_game_count > 1) ? buy.purchase_option_name : '',
-    released: item.release?.is_coming_soon ? null : item.release?.steam_release_date ?? null,
+    bundle: bundle ? buy.purchase_option_name : '',
+    released,
     reviewPct: item.reviews?.summary_filtered?.percent_positive ?? null,
     reviewText: item.reviews?.summary_filtered?.review_score_label ?? '',
     reviewCount: item.reviews?.summary_filtered?.review_count ?? 0,

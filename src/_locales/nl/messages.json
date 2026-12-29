@@ -53,6 +53,39 @@
   "run": {
     "message": "Verlanglijsten samenvoegen ($1)"
   },
+  "loading": {
+    "message": "Laden…"
+  },
+  "runLibrary": {
+    "message": "Mijn spellen verzamelen"
+  },
+  "outputFree": {
+    "message": "Gratis spellen weergeven"
+  },
+  "outputHint": {
+    "message": "Geeft een lijst met namen en URL’s van de spellen die je bezit en die nu gratis zijn in de winkel."
+  },
+  "freeMarkdown": {
+    "message": "Gratis spellen (Markdown)"
+  },
+  "copy": {
+    "message": "Kopiëren"
+  },
+  "exportMarkdown": {
+    "message": "Exporteren"
+  },
+  "exportMarkdownHint": {
+    "message": "Een Markdown-bestand (.md) downloaden"
+  },
+  "copied": {
+    "message": "Gekopieerd"
+  },
+  "copyHint": {
+    "message": "Selecteer en kopieer deze tekst."
+  },
+  "secondsLeft": {
+    "message": "Nog $1 s"
+  },
   "tooMany": {
     "message": "Kies maximaal $1 personen tegelijk."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Uitgebracht"
+  },
+  "excludeFree": {
+    "message": "Gratis spellen uitsluiten"
+  },
+  "familyOnly": {
+    "message": "Spellen zonder gezinsdeling uitsluiten"
   },
   "hideOwn": {
     "message": "Mijn bibliotheek verbergen"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Winkel"
   },
+  "safety": {
+    "message": "Veiligheid"
+  },
+  "cooldown": {
+    "message": "Wachttijd tussen overzichten"
+  },
+  "cooldownHint": {
+    "message": "Na het maken van een overzicht of een lijst met gratis spellen zijn beide acties één minuut lang op alle tabbladen uitgeschakeld."
+  },
   "secData": {
     "message": "Opgeslagen gegevens"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Kies personen en voeg dan hun verlanglijsten samen."
   },
+  "libraryHint": {
+    "message": "Meld je aan bij de Steam-winkel om je spellen te verzamelen."
+  },
   "noMatch": {
     "message": "Geen spellen voldoen aan deze filters."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Verlanglijsten: $1 · Spellen: $2"
+  },
+  "librarySummary": {
+    "message": "Getoonde spellen uit je bibliotheek ($1)"
   },
   "topOnly": {
     "message": "De eerste $1 worden getoond"
@@ -186,7 +240,7 @@
     "message": "Je bent niet ingelogd bij Steam. Log in en probeer het opnieuw."
   },
   "errBusy": {
-    "message": "Steam beperkt het aantal verzoeken, dus dit is gestopt. Wat al gelezen is, blijft bewaard. Wacht een paar minuten en druk op dezelfde knop om door te gaan."
+    "message": "Steam beperkt het aantal verzoeken. De al geladen resultaten blijven bewaard. Wacht een paar minuten en probeer het opnieuw."
   },
   "errNetwork": {
     "message": "Kan niet lezen van Steam. Controleer je verbinding en probeer het opnieuw."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Groepen"
+  },
+  "myLibrary": {
+    "message": "Mijn bibliotheek"
   },
   "settings": {
     "message": "Instellingen"
@@ -267,10 +324,13 @@
     "message": "Voordat je begint"
   },
   "consentRead": {
-    "message": "Leest bij gebruik van Steam: je vriendenlijst, gezin en groepen, de verlanglijsten van gekozen personen, bibliotheken (alleen als je ze verbergt) en spelinformatie."
+    "message": "De extensie leest je vriendenlijst, gezin, groepen, geselecteerde verlanglijsten en spelinformatie van Steam. Ook leest ze bibliotheken als je spellen in bezit verbergt of Mijn bibliotheek gebruikt."
+  },
+  "consentLibrary": {
+    "message": "Mijn bibliotheek (standaard uit) gebruikt de lijst met spellen die je bezit om je collectie te tonen en te zien welke spellen nu gratis zijn. Je kunt de namen en winkellinks kopiëren of opslaan als Markdown. Er wordt niets automatisch gepubliceerd."
   },
   "consentSend": {
-    "message": "Stuurt de SteamID's van deze personen alleen naar Steam. Je Steam-login wordt gebruikt waar dat nodig is. Er gaat niets naar de ontwikkelaar of anderen."
+    "message": "SteamID's, spel-ID's, taal en regio worden alleen naar Steam gestuurd. Je Steam-login wordt gebruikt als dat nodig is. De ontwikkelaar ontvangt deze gegevens nooit."
   },
   "consentStore": {
     "message": "Bewaart de resultaten in deze browser voor de volgende keer. Je kunt ze wissen in de instellingen."

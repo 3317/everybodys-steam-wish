@@ -1,8 +1,11 @@
 import { aggregate, view } from './lib/aggregate.js';
+import { claimCooldown, secondsLeft } from './lib/cooldown.js';
+import { clearDetails, readDetails, saveDetails } from './lib/detail-cache.js';
 import { readFamily } from './lib/family.js';
 import { LOCALES, localeTag, setLanguage, steamLanguage, t } from './lib/i18n.js';
 import { icon } from './lib/icons.js';
 import { clearImages, pruneImages, showSaved } from './lib/images.js';
+import { freeGamesMarkdown, libraryView, storeUrl } from './lib/library.js';
 import { matchFamily, normalizeGroupUrl, normalizeProfile } from './lib/parse.js';
 import * as steam from './lib/steam.js';
 import { REPO, currentVersion, fromZip, isNewer, latestVersion } from './lib/update.js'; // zip only
@@ -15,12 +18,12 @@ const MAX_GAMES = 2000;
 const PAGE = 50;
 const HOUR = 60 * 60 * 1000;
 const KEEP_FOR = 7 * 24 * HOUR;  // saved data is shown for this long
-const FRESH_FOR = HOUR;          // pressing the button re-reads anything older
 const ORIGINS = ['https://steamcommunity.com/*', 'https://store.steampowered.com/*', 'https://api.steampowered.com/*'];
 const PRIVACY_URL = 'https://github.com/3317/everybodys-steam-wish/blob/main/PRIVACY.md';
 const REGIONS = 'AE AR AT AU AZ BD BE BG BO BR BY CA CH CL CN CO CR CY CZ DE DK EC EE ES FI FR GB GE GR HK HR HU ID IE IL IN IS IT JP KR KW KZ LK LT LU LV MA MX MY NL NO NZ OM PE PH PK PL PT PY QA RO RS RU SA SE SG SI SK TH TR TW UA US UY VN ZA'.split(' ');
-const TABS = { friends: 'friends', family: 'family', group: 'groups', settings: 'settings' };
-const NO_FILTERS = { sort: 'wanted', min: 1, sale: false, released: false, hideOwn: false, hideFamily: false };
+const TABS = { friends: 'friends', family: 'family', group: 'groups', library: 'myLibrary', settings: 'settings' };
+const GAME_FILTERS = { sale: false, released: false, excludeFree: false, familyOnly: false };
+const NO_FILTERS = { ...GAME_FILTERS, sort: 'wanted', min: 1, hideOwn: false, hideFamily: false };
 
 function guessRegion() {
   for (const lang of [api.i18n.getUILanguage(), ...navigator.languages]) {
@@ -34,9 +37,12 @@ function guessRegion() {
 const saved = {
   self: null, people: {}, friends: [], family: [], added: [], wishlists: {}, owned: {},
   off: { friends: [], family: [] }, // people unticked in each list
-  filters: { friends: { ...NO_FILTERS }, family: { ...NO_FILTERS }, group: { ...NO_FILTERS } },
+  filters: {
+    friends: { ...NO_FILTERS }, family: { ...NO_FILTERS }, group: { ...NO_FILTERS },
+    library: { ...GAME_FILTERS, sort: 'name' },
+  },
   settings: {
-    region: guessRegion(), language: 'auto', theme: 'auto', adult: false, startTab: 'last',
+    region: guessRegion(), language: 'auto', theme: 'auto', adult: false, startTab: 'last', cooldown: true, myLibrary: false,
     updates: true, // zip only
   },
   lastTab: 'friends', panel: true,
@@ -45,19 +51,28 @@ const saved = {
 };
 const people = new Map();     // id -> {id, name, avatar}
 const wishlists = new Map();  // id -> {status, apps, at}
-const owned = new Map();      // id -> {apps, at}, for the user and family only
+// The store can return our own apps before we have a community profile ID.
+const SELF = 'self';
+const owned = new Map();      // SELF or family SteamID -> {apps, at, listed}
 const details = new Map();    // appid -> store item | null
 const detailsAt = new Map();  // appid -> when it was read
 let detailsChanged = false;
 const off = { friends: new Set(), family: new Set(), group: new Set() };
-const searches = { friends: '', family: '', group: '' };
+const searches = { friends: '', family: '', group: '', library: '' };
 let groups = [];
 let group = { url: '', ids: [], more: false };
 let tab = 'friends';
-let games = [];
 let matches = []; // games after filtering and sorting; the first `shown` are on the page
 let shown = PAGE;
 let running = null;
+let cooldownUntil = 0, cooldownTimer;
+let freeOutput = null; // A completed export, never saved or reused for another region.
+
+const visibleTabs = () => Object.keys(TABS).filter((key) => key !== 'library' || saved.settings.myLibrary);
+const listedApps = () => {
+  const mine = owned.get(SELF);
+  return mine?.listed ? mine.apps : null;
+};
 
 // Group members are strangers, so nothing about them is written to disk.
 const peopleToKeep = () => new Set([saved.self, ...saved.friends, ...saved.family, ...saved.added].filter(Boolean));
@@ -67,7 +82,7 @@ async function save() {
 }
 async function write() {
   const keep = peopleToKeep();
-  const relatives = new Set([saved.self, ...saved.family]);
+  const relatives = new Set([SELF, ...saved.family]);
   const pick = (map, ids) => Object.fromEntries([...map].filter(([id]) => ids.has(id)));
   saved.people = pick(people, keep);
   saved.wishlists = pick(wishlists, keep);
@@ -77,7 +92,7 @@ async function write() {
   if (!detailsChanged) return;
   detailsChanged = false;
   const items = [...details].map(([appid, item]) => [appid, detailsAt.get(appid), item]);
-  await api.storage.local.set({ details: { language: steamLanguage(), region: saved.settings.region, items } })
+  await saveDetails(api.storage.local, { language: steamLanguage(), region: saved.settings.region, items })
     .catch((e) => { detailsChanged = true; throw e; });
 }
 /** Offers to start over: it frees the space, and gets past data that cannot be read. */
@@ -87,11 +102,14 @@ function storageFailed(e) {
 }
 
 async function restore() {
-  const { state, details: store } = await api.storage.local.get(['state', 'details']);
+  const { state, details: snapshot, cooldownUntil: until } = await api.storage.local.get(['state', 'details', 'cooldownUntil']);
+  cooldownUntil = until ?? 0;
   if (state) {
     for (const key of Object.keys(saved)) {
       if (state[key] === undefined) continue;
-      saved[key] = ['settings', 'filters'].includes(key) ? { ...saved[key], ...state[key] } : state[key];
+      if (key === 'filters') {
+        for (const [name, filters] of Object.entries(saved.filters)) Object.assign(filters, state.filters[name]);
+      } else saved[key] = key === 'settings' ? { ...saved.settings, ...state.settings } : state[key];
     }
     if (state.country) saved.settings.region = state.country; // versions before the settings tab
     if (!state.off && saved.self) saved.off.friends = [saved.self];
@@ -99,14 +117,15 @@ async function restore() {
   const recent = ([, value]) => Date.now() - value.at < KEEP_FOR;
   for (const p of Object.values(saved.people)) people.set(p.id, p);
   for (const [id, w] of Object.entries(saved.wishlists).filter(recent)) wishlists.set(id, w);
-  for (const [id, o] of Object.entries(saved.owned).filter(recent)) owned.set(id, o);
+  for (const [id, o] of Object.entries(saved.owned).filter(recent)) owned.set(id === saved.self ? SELF : id, o);
   for (const list of ['friends', 'family']) off[list] = new Set(saved.off[list]);
   await setLanguage(saved.settings.language);
+  const store = await readDetails(snapshot);
   if (store?.language === steamLanguage() && (store.region ?? store.country) === saved.settings.region) {
     for (const [appid, at, item] of store.items) if (Date.now() - at < KEEP_FOR) { details.set(appid, item); detailsAt.set(appid, at); }
   }
   const start = saved.settings.startTab === 'last' ? saved.lastTab : saved.settings.startTab;
-  tab = TABS[start] ? start : 'friends';
+  tab = visibleTabs().includes(start) ? start : 'friends';
 }
 
 const addedOnly = () => saved.added.filter((id) => !saved.friends.includes(id) && id !== saved.self);
@@ -130,6 +149,16 @@ function h(tag, props = {}, ...children) {
   return el;
 }
 const button = (name, text, onclick, props = {}) => h('button', { type: 'button', onclick, ...props }, icon(name), text);
+function setActionLabel(el, action, name, text = t(action)) {
+  const loading = running?.action === action;
+  el.setAttribute('aria-busy', String(loading));
+  el.replaceChildren(icon(loading ? 'refresh' : name), loading ? t('loading') : text);
+}
+function loadButton(name, action, onclick, { text, ...props } = {}) {
+  const el = h('button', { type: 'button', onclick, disabled: Boolean(running), ...props });
+  setActionLabel(el, action, name, text);
+  return el;
+}
 const options = (entries, value) => entries.map(([v, text]) => h('option', { value: v, selected: v === value }, text));
 const number = (n) => n.toLocaleString(localeTag());
 const dateTime = (at) => new Date(at).toLocaleString(localeTag(), { dateStyle: 'short', timeStyle: 'short' });
@@ -166,20 +195,21 @@ function showError(e, jobSite = 'community') {
 }
 
 /** Runs one job at a time, with a stop button. */
-async function job(fn, site) {
+async function job(action, fn, site) {
   if (running || !saved.agreed) return;
-  running = new AbortController();
+  const controller = new AbortController();
+  running = { action, controller };
   notice('');
-  progress('…');
+  progress(t('loading'));
   render();
   try {
     if (!(await api.permissions.contains({ origins: ORIGINS }))) { askPermission(); return; }
-    await fn(running.signal);
+    await fn(controller.signal);
   } catch (e) {
     showError(e, site);
   } finally {
-    running = null;
     await save();
+    running = null;
     render();
   }
 }
@@ -190,11 +220,33 @@ function askPermission() {
 }
 
 // ---- Jobs
+/** The three explicit actions share a single deadline, independent of how long a request takes. */
+function collect(action, fn, site) {
+  const pressedAt = Date.now();
+  if (saved.settings.cooldown && secondsLeft(cooldownUntil, pressedAt)) return;
+  return job(action, async (signal) => {
+    if (saved.settings.cooldown) {
+      try {
+        const claim = await navigator.locks.request('collection', { signal }, () => claimCooldown(api.storage.local, pressedAt));
+        cooldownUntil = claim.until;
+        updateCooldown();
+        if (!claim.started) return;
+      } catch (e) {
+        if (e.name !== 'AbortError') storageFailed(e);
+        return;
+      }
+    }
+    shown = PAGE;
+    await fn(signal);
+  }, site);
+}
+
 async function readFriends(signal) {
   const { self, friends } = await steam.loadFriends(signal);
   if (saved.self && saved.self !== self.id) {
     saved.family = []; saved.added = [];
     wishlists.clear(); owned.clear();
+    freeOutput = null;
     off.friends.clear(); off.family.clear();
   }
   if (saved.self !== self.id) off.friends.add(self.id);
@@ -204,9 +256,9 @@ async function readFriends(signal) {
   for (const p of friends) people.set(p.id, p);
   saved.friends = friends.map((p) => p.id);
 }
-const loadFriends = () => job(readFriends);
+const loadFriends = () => job('loadFriends', readFriends);
 
-const importFamily = () => job(async (signal) => {
+const importFamily = () => job('importFamily', async (signal) => {
   const cards = await readFamily(api, signal);
   await readFriends(signal); // current names and avatars, to tell who is who
   const { ids, unmatched } = matchFamily(cards, saved.friends.map((id) => people.get(id)));
@@ -216,9 +268,9 @@ const importFamily = () => job(async (signal) => {
   tab = saved.lastTab = 'family';
 }, 'store');
 
-const loadGroups = () => job(async (signal) => { groups = await steam.loadGroups(signal); });
+const loadGroups = () => job('loadGroups', async (signal) => { groups = await steam.loadGroups(signal); });
 
-const loadMembers = (url) => job(async (signal) => {
+const loadMembers = (url) => job('showMembers', async (signal) => {
   group = { url, ids: [], more: false };
   const { people: found, more } = await steam.loadGroupMembers(url, signal);
   for (const p of found) if (!people.has(p.id)) people.set(p.id, p);
@@ -228,7 +280,7 @@ const loadMembers = (url) => job(async (signal) => {
 
 function addPeople(text) {
   const lines = text.split(/\n/).map((s) => s.trim()).filter(Boolean);
-  return lines.length > MAX_PEOPLE ? notice(t('tooMany', MAX_PEOPLE)) : job((signal) => readProfiles(lines, signal));
+  return lines.length > MAX_PEOPLE ? notice(t('tooMany', MAX_PEOPLE)) : job('add', (signal) => readProfiles(lines, signal));
 }
 async function readProfiles(lines, signal) {
   const failed = [];
@@ -249,91 +301,116 @@ async function readProfiles(lines, signal) {
 
 function roundUp() {
   const ids = chosen(), filters = saved.filters[tab];
+  if (!ids.length) return;
   if (ids.length > MAX_PEOPLE) return notice(t('tooMany', MAX_PEOPLE));
-  shown = PAGE;
-  return job(async (signal) => {
+  return collect('run', async (signal) => {
     if (saved.self && !people.get(saved.self)?.avatar) {
       // Only cosmetic, so a failure here must not stop the round-up.
       const me = await steam.loadProfile(`https://steamcommunity.com/profiles/${saved.self}`, signal)
         .catch((e) => { if (e.name === 'AbortError' || e.code === 'busy') throw e; });
       if (me) people.set(me.id, me);
     }
-    const lastLook = (list) => list?.checked ?? list?.at;
-    const todo = ids.filter((id) => !(Date.now() - lastLook(wishlists.get(id)) < FRESH_FOR));
     let done = 0;
-    for (const id of todo) {
-      progress(t('progressWishlists', ++done, todo.length));
+    for (const id of ids) {
+      progress(t('progressWishlists', ++done, ids.length));
       const fresh = await steam.loadPublicWishlist(id, signal);
       const old = wishlists.get(id), now = Date.now();
       // Keep a friends-only list that was read while signed in; the public API cannot see it. It keeps its age.
       const keep = fresh.status === 'hidden' && old && old.status !== 'hidden';
       wishlists.set(id, keep ? { ...old, checked: now } : { ...fresh, at: now });
     }
-    await loadDetails(ids, signal);
-    await loadLibraries(filters, signal);
+    await loadDetails(topApps(ids), signal);
+    await loadLibraries(filters, signal, { refresh: true });
   });
 }
 
 function retrySignedIn(retry) {
-  const ids = chosen();
-  return job(async (signal) => {
+  const ids = chosen(), filters = saved.filters[tab];
+  return job('readSignedIn', async (signal) => {
     let done = 0;
     for (const id of retry) {
       progress(t('progressWishlists', ++done, retry.length));
       wishlists.set(id, { ...(await steam.loadWishlistSignedIn(id, signal)), at: Date.now() });
     }
-    await loadDetails(ids, signal);
+    await loadDetails(topApps(ids), signal);
+    await loadLibraries(filters, signal, { refresh: true });
   }, 'store');
 }
 
-const topGames = (ids) => aggregate(ids, wishlists).slice(0, MAX_GAMES);
+const topApps = (ids) => aggregate(ids, wishlists).slice(0, MAX_GAMES).map((g) => g.appid);
+// Earlier versions saved prices without the app type and Family Sharing category.
+const needsDetails = (id) => {
+  const info = details.get(id);
+  return info !== null && info?.familySharing === undefined;
+};
 
-async function loadDetails(ids, signal) {
-  const want = topGames(ids).map((g) => g.appid).filter((id) => !(Date.now() - detailsAt.get(id) < FRESH_FOR));
+/** Manual runs pass all relevant apps. Automatic completion passes only missing IDs. */
+async function loadDetails(apps, signal, { progressive = true } = {}) {
   let done = 0;
-  for await (const batch of steam.loadDetails(want, { language: steamLanguage(), country: saved.settings.region }, signal)) {
+  if (apps.length) progress(t('progressGames', done, apps.length));
+  for await (const batch of steam.loadDetails(apps, { language: steamLanguage(), country: saved.settings.region }, signal)) {
     for (const [id, item] of batch) { details.set(id, item); detailsAt.set(id, Date.now()); }
     detailsChanged = true;
     done += batch.size;
-    progress(t('progressGames', done, want.length));
-    if (tab !== 'settings') renderResults();
+    progress(t('progressGames', done, apps.length));
+    if (progressive && tab !== 'settings') renderResults();
   }
 }
 
-/** Whose libraries the ticked filters need. The family's library includes the user's own. */
-const librariesFor = (filters) => [...new Set([
-  ...(filters.hideOwn || filters.hideFamily ? [saved.self] : []),
-  ...(filters.hideFamily ? saved.family : []),
-])];
+function collectLibrary(exportFree) {
+  freeOutput = null;
+  return collect(exportFree ? 'outputFree' : 'runLibrary', async (signal) => {
+    progress(t('progressLibraries', 1, 1));
+    const apps = await steam.loadOwnApps(signal);
+    owned.set(SELF, { apps, at: Date.now(), listed: true });
+    // Check today's offers for every app, even outside the current filters and the wishlist top 2,000.
+    await loadDetails(apps, signal, { progressive: !exportFree });
+    signal.throwIfAborted();
+    if (exportFree) freeOutput = { text: freeGamesMarkdown(apps, details, saved.settings.adult), at: Date.now() };
+  }, 'store');
+}
 
-async function loadLibraries(filters, signal) {
+/** Whose libraries the ticked filters need. The family's library includes the user's own. */
+const librariesFor = (filters) => [
+  ...(filters.hideOwn || filters.hideFamily ? [SELF] : []),
+  ...(filters.hideFamily ? saved.family.filter((id) => id !== saved.self) : []),
+];
+
+async function loadLibraries(filters, signal, { refresh = false } = {}) {
   let ids = librariesFor(filters);
   try {
     if (ids.length && !saved.self) { await readFriends(signal); ids = librariesFor(filters); }
-    const todo = ids.filter((id) => !(Date.now() - owned.get(id)?.at < FRESH_FOR));
+    const todo = refresh ? ids : ids.filter((id) => !owned.has(id));
     let done = 0;
     for (const id of todo) {
       progress(t('progressLibraries', ++done, todo.length));
-      const apps = await (id === saved.self ? steam.loadOwnApps(signal) : steam.loadOwnedGames(id, signal));
-      owned.set(id, { apps, at: Date.now() });
+      const apps = await (id === SELF ? steam.loadOwnApps(signal) : steam.loadOwnedGames(id, signal));
+      if (id === SELF) freeOutput = null;
+      owned.set(id, { apps, at: Date.now(), listed: owned.get(id)?.listed });
     }
   } catch (e) {
     // A filter that is ticked but not working would mislead, so untick what could not be loaded.
-    if (!owned.has(saved.self)) filters.hideOwn = false;
+    if (!owned.has(SELF)) filters.hideOwn = false;
     if (ids.some((id) => !owned.has(id))) filters.hideFamily = false;
     throw e;
   }
   const empty = ids.filter((id) => !owned.get(id).apps.length);
-  if (empty.length) notice(t('libraryUnreadable', empty.map(nameOf).join(', ')));
+  if (empty.length) notice(t('libraryUnreadable', empty.map((id) => nameOf(id === SELF ? saved.self : id)).join(', ')));
 }
 
 /** Reads whatever the open tab shows but does not have yet, e.g. after the language or a tab was changed. */
 function completeTab() {
   if (tab === 'settings' || running) return;
+  if (tab === 'library') {
+    const missing = listedApps()?.filter(needsDetails);
+    if (missing?.length) job(null, (signal) => loadDetails(missing, signal), 'store');
+    return;
+  }
   const ids = chosen(), filters = saved.filters[tab];
-  const incomplete = topGames(ids).some((g) => !details.has(g.appid)) || librariesFor(filters).some((id) => !owned.has(id));
+  const missing = topApps(ids).filter(needsDetails);
+  const incomplete = missing.length || librariesFor(filters).some((id) => !owned.has(id));
   if (!incomplete || !ids.some((id) => wishlists.has(id))) return;
-  job(async (signal) => { await loadDetails(ids, signal); await loadLibraries(filters, signal); }, 'store');
+  job(null, async (signal) => { await loadDetails(missing, signal); await loadLibraries(filters, signal); }, 'store');
 }
 
 // zip only: start
@@ -370,20 +447,24 @@ function openTab(key) {
 
 function renderFrame() {
   const active = document.activeElement?.id;
-  $('tabs').replaceChildren(...Object.entries(TABS).map(([key, label]) => h('button', {
+  $('tabs').replaceChildren(...visibleTabs().map((key) => h('button', {
     type: 'button', role: 'tab', id: `tab-${key}`, 'aria-selected': String(key === tab), 'aria-controls': 'panel',
     onclick: () => openTab(key),
-  }, icon(key), t(label) + (key === 'friends' && addedOnly().length ? '＋' : ''))));
+  }, icon(key), t(TABS[key]) + (key === 'friends' && addedOnly().length ? '＋' : ''))));
   if (active?.startsWith('tab-')) $(active)?.focus({ preventScroll: true });
   $('panel').setAttribute('aria-labelledby', `tab-${tab}`);
-  document.body.classList.toggle('no-side', !saved.agreed || tab === 'settings' || !saved.panel);
+  const hasSide = saved.agreed && tab !== 'settings' && tab !== 'library';
+  document.body.classList.toggle('no-side', !hasSide || !saved.panel);
   $('tabs').hidden = !saved.agreed;
   $('consent').hidden = saved.agreed;
-  $('panelToggle').hidden = !saved.agreed || tab === 'settings';
+  $('panelToggle').hidden = !hasSide;
   $('panelToggle').setAttribute('aria-expanded', String(saved.panel));
   $('results').hidden = !saved.agreed || tab === 'settings';
+  $('libraryTools').hidden = tab !== 'library';
+  $(tab === 'library' ? 'libraryActions' : 'runBar').append($('cooldown'));
   $('settings').hidden = !saved.agreed || tab !== 'settings';
   $('progress').hidden = !running;
+  renderRun();
   renderUpdate(); // zip only
 }
 
@@ -391,11 +472,11 @@ function renderFrame() {
 function renderSource() {
   const parts = {
     friends: () => [
-      button(saved.friends.length ? 'refresh' : 'import', t('loadFriends'), loadFriends),
+      loadButton(saved.friends.length ? 'refresh' : 'import', 'loadFriends', loadFriends),
       saved.friends.length ? null : h('p', { className: 'hint' }, t('signInHint')),
     ],
     // Once imported, reading the family again lives in the settings.
-    family: () => (hasFamily() ? [] : [button('import', t('importFamily'), importFamily), h('p', { className: 'hint' }, t('importHint'))]),
+    family: () => (hasFamily() ? [] : [loadButton('import', 'importFamily', importFamily), h('p', { className: 'hint' }, t('importHint'))]),
     group: () => {
       const input = h('input', { type: 'url', placeholder: t('groupUrl'), 'aria-label': t('groupUrl'), value: group.url });
       const go = () => {
@@ -404,17 +485,16 @@ function renderSource() {
       };
       return [
         groups.length
-          ? h('select', { 'aria-label': t('chooseGroup'), onchange: (e) => { if (e.target.value) loadMembers(e.target.value); } },
+          ? h('select', { 'aria-label': t('chooseGroup'), disabled: Boolean(running), onchange: (e) => { if (e.target.value) loadMembers(e.target.value); } },
             ...options([['', t('chooseGroup')], ...groups.map((g) => [g.url, g.name])], group.url))
-          : button('import', t('loadGroups'), loadGroups),
+          : loadButton('import', 'loadGroups', loadGroups),
         input,
-        button('friends', t('showMembers'), go),
+        loadButton('friends', 'showMembers', go),
         group.more ? h('p', { className: 'hint' }, t('groupMore', group.ids.length)) : null,
       ];
     },
   };
   $('source').replaceChildren(...parts[tab]().filter(Boolean));
-  for (const el of $('source').querySelectorAll('button, select')) el.disabled = Boolean(running);
 }
 
 function personRow(id) {
@@ -441,11 +521,25 @@ function renderPeople() {
     button('all', t('selectAll'), pick('delete'), { className: 'bare', id: 'selectAll' }),
     button('none', t('selectNone'), pick('add'), { className: 'bare', id: 'selectNone' }),
   ] : []));
-  renderRun();
 }
 function renderRun() {
-  $('run').replaceChildren(icon('star'), t('run', chosen().length));
-  $('run').disabled = !chosen().length || Boolean(running);
+  const count = chosen().length;
+  setActionLabel($('run'), 'run', 'star', t('run', count));
+  setActionLabel($('runLibrary'), 'runLibrary', 'library');
+  setActionLabel($('outputFree'), 'outputFree', 'copy');
+  updateCooldown(count);
+}
+
+function updateCooldown(count = chosen().length) {
+  clearTimeout(cooldownTimer);
+  const now = Date.now();
+  const left = saved.settings.cooldown ? secondsLeft(cooldownUntil, now) : 0;
+  const disabled = Boolean(running || left);
+  $('run').disabled = disabled || !count;
+  $('runLibrary').disabled = $('outputFree').disabled = disabled;
+  $('cooldown').hidden = !left;
+  $('cooldown').textContent = left ? t('secondsLeft', number(left)) : '';
+  if (left) cooldownTimer = setTimeout(() => updateCooldown(count), cooldownUntil - now - (left - 1) * 1000);
 }
 
 /** Ticking people re-totals instantly from what is already loaded; no network. */
@@ -456,30 +550,69 @@ function selectionChanged() {
 }
 
 // ---- Rendering: results
+function renderFreeOutput() {
+  const out = $('freeOutput');
+  out.hidden = freeOutput === null;
+  out.replaceChildren();
+  if (!freeOutput) return;
+  const title = h('strong', {}, t('freeMarkdown'));
+  if (!freeOutput.text) return out.append(title, h('p', { className: 'hint' }, t('noMatch')));
+  const lines = freeOutput.text.split('\n').length;
+  title.append(` · ${number(lines)}`);
+  const text = h('textarea', {
+    id: 'freeMarkdown', readOnly: true, spellcheck: false, value: freeOutput.text,
+    rows: Math.min(8, lines + 1), 'aria-label': t('freeMarkdown'),
+  });
+  const status = h('span', { className: 'hint', role: 'status' }, t('pricesAsOf', dateTime(freeOutput.at)));
+  const copy = button('copy', t('copy'), async () => {
+    try {
+      await navigator.clipboard.writeText(text.value);
+      status.textContent = t('copied');
+    } catch {
+      text.focus();
+      text.select();
+      status.textContent = t('copyHint');
+    }
+  }, { id: 'copyFree' });
+  const download = button('import', t('exportMarkdown'), () => {
+    const file = new Blob([text.value], { type: 'text/markdown;charset=utf-8' });
+    const href = URL.createObjectURL(file);
+    h('a', { href, download: 'steam-free-games.md' }).click();
+    // Give the browser time to start the download before releasing the file.
+    setTimeout(() => URL.revokeObjectURL(href), 1000);
+  }, { id: 'downloadFree', title: t('exportMarkdownHint') });
+  const actions = h('span', { className: 'fileActions' }, copy, download);
+  out.append(h('div', { className: 'row' }, title, status, actions), text);
+}
+
 function renderToolbar() {
   const filters = saved.filters[tab];
+  const library = tab === 'library';
   const set = (key, value) => { filters[key] = value; shown = PAGE; save(); };
   const field = (name, control, className = 'field') => h('label', { className }, icon(name), control);
   const toggle = (key, name, label, onchange = renderResults) => h('label', { className: 'chip' },
     h('input', { type: 'checkbox', id: key, checked: filters[key], disabled: Boolean(running) && key.startsWith('hide'),
       onchange: (e) => { set(key, e.target.checked); onchange(); } }), icon(name), t(label));
-  const libraries = () => job((signal) => loadLibraries(filters, signal), 'store');
+  const libraries = () => job(null, (signal) => loadLibraries(filters, signal), 'store');
   const search = h('input', { type: 'search', id: 'search', placeholder: t('search'), 'aria-label': t('search'), value: searches[tab],
     oninput: (e) => { searches[tab] = e.target.value; shown = PAGE; renderResults(); } });
-  const sorts = ['wanted', 'discount', 'price', 'review', 'release', 'name'].map((s) => [s, t(`sort_${s}`)]);
+  const sorts = ['wanted', 'discount', 'price', 'review', 'release', 'name']
+    .filter((s) => !library || s !== 'wanted').map((s) => [s, t(`sort_${s}`)]);
   $('toolbar').replaceChildren(
     field('search', search, 'field grow'),
     field('sort', h('select', { id: 'sort', 'aria-label': t('sort'), onchange: (e) => { set('sort', e.target.value); renderResults(); } }, ...options(sorts, filters.sort))),
-    field('friends', h('select', { id: 'min', 'aria-label': t('sort_wanted'), onchange: (e) => { set('min', Number(e.target.value)); renderResults(); } },
-      ...options([1, 2, 3, 5, 10].map((n) => [n, t('minN', n)]), filters.min))),
+    ...(library ? [] : [field('friends', h('select', { id: 'min', 'aria-label': t('sort_wanted'), onchange: (e) => { set('min', Number(e.target.value)); renderResults(); } },
+      ...options([1, 2, 3, 5, 10].map((n) => [n, t('minN', n)]), filters.min)))]),
     toggle('sale', 'tag', 'onSale'),
     toggle('released', 'calendar', 'released'),
-    toggle('hideOwn', 'library', 'hideOwn', libraries),
-    ...(hasFamily() ? [toggle('hideFamily', 'family', 'hideFamily', libraries)] : []));
+    toggle('excludeFree', 'tag', 'excludeFree'),
+    toggle('familyOnly', 'family', 'familyOnly'),
+    ...(library ? [] : [toggle('hideOwn', 'library', 'hideOwn', libraries)]),
+    ...(!library && hasFamily() ? [toggle('hideFamily', 'family', 'hideFamily', libraries)] : []));
 }
 
 function gameRow({ appid, wanters, info }) {
-  const url = `https://store.steampowered.com/app/${appid}/`;
+  const url = storeUrl(appid);
   const link = (props, child) => h('a', { href: url, target: '_blank', rel: 'noopener', ...props }, child);
   const isOut = info?.released != null && info.released * 1000 <= Date.now();
   const meta = info ? [
@@ -498,10 +631,10 @@ function gameRow({ appid, wanters, info }) {
     h('div', { className: 'game' },
       link({}, info?.name ?? `App ${appid}`),
       h('div', { className: 'meta' }, ...meta),
-      h('details', { className: 'wanters' },
+      wanters.length ? h('details', { className: 'wanters' },
         h('summary', { title: label }, h('span', { className: 'badge', role: 'img', 'aria-label': label }, String(wanters.length)),
           ...wanters.slice(0, 8).map(avatar), wanters.length > 8 ? `+${wanters.length - 8}` : null),
-        h('ul', {}, ...wanters.map((id) => h('li', {}, avatar(id), nameOf(id)))))),
+        h('ul', {}, ...wanters.map((id) => h('li', {}, avatar(id), nameOf(id))))) : null),
     price);
 }
 
@@ -523,40 +656,56 @@ function renderHidden(ids) {
   // Signed-in reading is only offered for people the user is connected to, never for group strangers.
   const mine = new Set([saved.self, ...saved.friends, ...saved.family]);
   // Lists the public API could not refresh, so they are older than the last round-up.
-  const stale = ids.filter((id) => wishlists.get(id)?.checked && Date.now() - wishlists.get(id).at > FRESH_FOR);
+  const stale = ids.filter((id) => wishlists.get(id)?.checked);
   const retry = [...unread, ...stale].filter((id) => mine.has(id));
   $('hidden').hidden = !unread.length && !stale.length;
   $('hidden').replaceChildren(icon('lock'),
     ...(unread.length ? [h('span', {}, t('privateLists', unread.length))] : []),
     ...(stale.length ? [h('span', {}, t('staleLists', dateTime(Math.min(...stale.map((id) => wishlists.get(id).at))), stale.length))] : []),
     ...(retry.length ? [
-      button('signin', t('readSignedIn', retry.length), () => retrySignedIn(retry), { disabled: Boolean(running) }),
+      loadButton('signin', 'readSignedIn', () => retrySignedIn(retry), { text: t('readSignedIn', retry.length) }),
       h('p', { className: 'hint' }, t('readSignedInNote')),
     ] : []));
 }
 
-function renderResults() {
-  const ids = chosen(), filters = saved.filters[tab];
-  games = aggregate(ids, wishlists);
-  const top = games.slice(0, MAX_GAMES);
-  const hide = new Set(librariesFor(filters).flatMap((id) => owned.get(id)?.apps ?? []));
-  matches = view(top, details, { ...filters, search: searches[tab], adult: saved.settings.adult, owned: hide });
+function showGames(results, appids, summary) {
+  matches = results;
   $('games').replaceChildren(...matches.slice(0, shown).map(gameRow));
   watchEnd();
+  $('toolbar').hidden = !appids.length;
+  const oldest = appids.reduce((at, id) => Math.min(at, detailsAt.get(id) ?? at), Date.now());
+  $('status').textContent = [
+    ...summary,
+    Date.now() - oldest > HOUR ? t('pricesAsOf', dateTime(oldest)) : '',
+    appids.length && !matches.length && !running ? t('noMatch') : '',
+  ].filter(Boolean).join(' · ');
+}
+
+function renderResults() {
+  const filters = { ...saved.filters[tab], search: searches[tab], adult: saved.settings.adult };
+  if (tab === 'library') {
+    const apps = listedApps();
+    const results = libraryView(apps ?? [], details, filters);
+    $('hidden').hidden = true;
+    $('empty').hidden = Boolean(apps);
+    $('empty').replaceChildren(icon(tab), h('h2', {}, t('myLibrary')), h('p', {}, t('libraryHint')));
+    return showGames(results, apps ?? [], apps ? [t('librarySummary', number(results.length))] : []);
+  }
+  const ids = chosen();
+  const games = aggregate(ids, wishlists);
+  const top = games.slice(0, MAX_GAMES);
+  const hide = new Set(librariesFor(filters).flatMap((id) => owned.get(id)?.apps ?? []));
+  const results = view(top, details, { ...filters, owned: hide });
   renderHidden(ids);
   const read = ids.filter((id) => wishlists.get(id)?.status === 'ok').length;
-  $('toolbar').hidden = !games.length;
   $('empty').hidden = ids.some((id) => wishlists.has(id));
   $('empty').replaceChildren(icon(tab), h('h2', {}, t('emptyTitle')), h('p', {}, t('emptyBody')));
   const inLibrary = top.filter((g) => hide.has(g.appid)).length;
-  const oldest = top.reduce((at, g) => Math.min(at, detailsAt.get(g.appid) ?? at), Date.now());
-  $('status').textContent = [
+  showGames(results, top.map((g) => g.appid), [
     read ? t('summary', number(read), number(games.length)) : '',
     inLibrary ? t('hiddenByLibrary', number(inLibrary)) : '',
     games.length > MAX_GAMES ? t('topOnly', number(MAX_GAMES)) : '',
-    Date.now() - oldest > FRESH_FOR ? t('pricesAsOf', dateTime(oldest)) : '',
-    games.length && !matches.length ? t('noMatch') : '',
-  ].filter(Boolean).join(' · ');
+  ]);
 }
 
 // ---- Rendering: settings
@@ -575,7 +724,11 @@ function renderSettings() {
   const personList = (ids, remove) => (ids.length ? h('ul', {}, ...ids.map((id) => h('li', {},
     avatar(id), h('span', { className: 'name' }, nameOf(id)),
     button('trash', '', () => { remove(id); save(); render(); }, { className: 'bare', title: t('remove'), 'aria-label': `${t('remove')}: ${nameOf(id)}`, ...busy })))) : null);
-  const forgetDetails = () => { details.clear(); detailsAt.clear(); detailsChanged = true; };
+  const forgetDetails = () => { details.clear(); detailsAt.clear(); detailsChanged = true; freeOutput = null; };
+  const checkbox = (key, after, props = {}) => h('input', {
+    type: 'checkbox', id: `set-${key}`, checked: settings[key], ...busy, ...props,
+    onchange: (e) => { settings[key] = e.target.checked; after?.(); save(); },
+  });
 
   const regionName = new Intl.DisplayNames([localeTag()], { type: 'region' });
   const regions = REGIONS.map((r) => [r, regionName.of(r)]).sort((a, b) => a[1].localeCompare(b[1], localeTag()));
@@ -592,7 +745,7 @@ function renderSettings() {
         renderTexts();
       })),
       row('theme', 'theme', choose('theme', [auto, ['light', t('light')], ['dark', t('dark')]], applyTheme)),
-      row('panel', 'startTab', choose('startTab', [['last', t('lastTab')], ...['friends', 'family', 'group'].map((key) => [key, t(TABS[key])])])),
+      row('panel', 'startTab', choose('startTab', [['last', t('lastTab')], ...visibleTabs().filter((key) => key !== 'settings').map((key) => [key, t(TABS[key])])])),
       // zip only: start
       ...(fromZip() ? [
         row('refresh', 'updateCheck', h('input', { type: 'checkbox', id: 'set-updates', checked: settings.updates, onchange: (e) => { settings.updates = e.target.checked; save(); renderUpdate(); checkUpdate(); } })),
@@ -602,16 +755,35 @@ function renderSettings() {
     ),
     section('store', t('secStore'),
       row('globe', 'region', choose('region', regions, forgetDetails)),
-      row('adult', 'showAdult', h('input', { type: 'checkbox', id: 'set-adult', checked: settings.adult, onchange: (e) => { settings.adult = e.target.checked; save(); } }))),
+      row('adult', 'showAdult', checkbox('adult', () => { freeOutput = null; })),
+      h('h4', {}, t('safety')),
+      row('clock', 'cooldown', checkbox('cooldown', () => {
+        if (!settings.cooldown) {
+          cooldownUntil = 0;
+          api.storage.local.remove('cooldownUntil').catch(storageFailed);
+        }
+        updateCooldown();
+      })),
+      h('p', { className: 'hint' }, t('cooldownHint'))),
+    section('beta', 'BETA',
+      row('library', 'myLibrary', checkbox('myLibrary', () => {
+        if (!settings.myLibrary) {
+          freeOutput = null;
+          if (settings.startTab === 'library') settings.startTab = 'last';
+        }
+        render();
+        $('set-myLibrary').focus();
+      }, { 'aria-describedby': 'libraryPrivacy' })),
+      h('p', { id: 'libraryPrivacy', className: 'hint' }, t('consentLibrary'))),
     section('family', t('family'),
-      button('import', t('importFamily'), importFamily, busy),
+      loadButton('import', 'importFamily', importFamily),
       h('p', { className: 'hint' }, t('importHint')),
       personList(saved.family, (id) => { saved.family = saved.family.filter((x) => x !== id); off.family.delete(id); }),
       others.length ? h('select', { id: 'addFamily', 'aria-label': t('addToFamily'), ...busy, onchange: (e) => { saved.family.push(e.target.value); save(); render(); } },
         ...options([['', t('addToFamily')], ...others.map((id) => [id, nameOf(id)])], '')) : null),
     section('friends', t('addPeople'),
       h('p', { className: 'hint' }, t('addHint')), box,
-      button('add', t('add'), () => addPeople(box.value), { id: 'addPeople', ...busy }),
+      loadButton('add', 'add', () => addPeople(box.value), { id: 'addPeople' }),
       personList(saved.added, (id) => { saved.added = saved.added.filter((x) => x !== id); off.friends.delete(id); })),
     section('data', t('secData'), button('trash', t('erase'), erase, { id: 'erase', ...busy })));
 }
@@ -623,7 +795,7 @@ async function erase(e) {
     return;
   }
   await api.storage.local.clear();
-  await clearImages();
+  await Promise.all([clearImages(), clearDetails()]);
   location.reload();
 }
 
@@ -638,6 +810,7 @@ function renderTexts() {
   $('panelToggle').title = t('panel');
   $('panelToggle').setAttribute('aria-label', t('panel'));
   $('stop').replaceChildren(icon('stop'), t('stop'));
+  $('outputHint').textContent = t('outputHint');
   document.querySelector('footer').replaceChildren(icon('info'), h('span', {}, t('about'), ' ',
     h('a', { href: PRIVACY_URL, target: '_blank', rel: 'noopener' }, t('privacyPolicy'))));
 }
@@ -646,6 +819,7 @@ function renderConsent() {
   $('consent').replaceChildren(
     h('h2', {}, t('consentTitle')),
     h('p', {}, icon('import'), h('span', {}, t('consentRead'))),
+    h('p', {}, icon('library'), h('span', {}, t('consentLibrary'))),
     h('p', {}, icon('globe'), h('span', {}, t('consentSend'))),
     h('p', {}, icon('data'), h('span', {}, t('consentStore'))),
     h('div', { className: 'row' },
@@ -664,8 +838,12 @@ function render() {
   renderFrame();
   if (!saved.agreed) { renderConsent(); return; }
   if (tab === 'settings') { renderSettings(); return; }
-  renderSource();
-  renderPeople();
+  if (tab === 'library') {
+    renderFreeOutput();
+  } else {
+    renderSource();
+    renderPeople();
+  }
   renderToolbar();
   renderResults();
 }
@@ -680,7 +858,14 @@ applyTheme();
 renderTexts();
 $('panelToggle').addEventListener('click', () => { saved.panel = !saved.panel; save(); renderFrame(); });
 $('run').addEventListener('click', roundUp);
-$('stop').addEventListener('click', () => running?.abort());
+$('runLibrary').addEventListener('click', () => collectLibrary(false));
+$('outputFree').addEventListener('click', () => collectLibrary(true));
+api.storage.onChanged.addListener((changes, area) => {
+  if (area !== 'local' || !changes.cooldownUntil) return;
+  cooldownUntil = changes.cooldownUntil.newValue ?? 0;
+  updateCooldown();
+});
+$('stop').addEventListener('click', () => running?.controller.abort());
 if (!restored) { // only the notice, so nothing is overwritten
   document.body.classList.add('no-side');
   $('panelToggle').hidden = true;

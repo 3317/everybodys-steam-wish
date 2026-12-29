@@ -53,6 +53,39 @@
   "run": {
     "message": "Saml ønskelister ($1)"
   },
+  "loading": {
+    "message": "Indlæser…"
+  },
+  "runLibrary": {
+    "message": "Saml mine spil"
+  },
+  "outputFree": {
+    "message": "Vis liste over gratis spil"
+  },
+  "outputHint": {
+    "message": "Viser navne og webadresser på de spil, du ejer, som lige nu er gratis i butikken."
+  },
+  "freeMarkdown": {
+    "message": "Gratis spil (Markdown)"
+  },
+  "copy": {
+    "message": "Kopiér"
+  },
+  "exportMarkdown": {
+    "message": "Eksportér"
+  },
+  "exportMarkdownHint": {
+    "message": "Download en Markdown-fil (.md)"
+  },
+  "copied": {
+    "message": "Kopieret"
+  },
+  "copyHint": {
+    "message": "Markér og kopiér denne tekst."
+  },
+  "secondsLeft": {
+    "message": "$1 sek. tilbage"
+  },
   "tooMany": {
     "message": "Vælg højst $1 personer ad gangen."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Udgivet"
+  },
+  "excludeFree": {
+    "message": "Udelad gratis spil"
+  },
+  "familyOnly": {
+    "message": "Udelad spil uden familiedeling"
   },
   "hideOwn": {
     "message": "Skjul mit bibliotek"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Butik"
   },
+  "safety": {
+    "message": "Sikkerhed"
+  },
+  "cooldown": {
+    "message": "Ventetid mellem opgørelser"
+  },
+  "cooldownHint": {
+    "message": "Når du samler lister eller spil eller får vist listen over gratis spil, sættes alle tre handlinger på pause i ét minut på alle faner."
+  },
   "secData": {
     "message": "Gemte data"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Vælg personer, og saml derefter deres ønskelister."
   },
+  "libraryHint": {
+    "message": "Log ind i Steam-butikken for at samle de spil, du ejer."
+  },
   "noMatch": {
     "message": "Ingen spil passer til disse filtre."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Ønskelister: $1 · Spil: $2"
+  },
+  "librarySummary": {
+    "message": "Viste spil fra dit bibliotek ($1)"
   },
   "topOnly": {
     "message": "Viser de første $1"
@@ -186,7 +240,7 @@
     "message": "Du er ikke logget på Steam. Log på, og prøv igen."
   },
   "errBusy": {
-    "message": "Steam begrænser antallet af forespørgsler, så handlingen blev stoppet. Det, der er læst, er gemt. Vent et par minutter, og tryk på samme knap for at fortsætte."
+    "message": "Steam begrænser antallet af forespørgsler. De data, der allerede er indlæst, er gemt. Vent et par minutter, og prøv igen."
   },
   "errNetwork": {
     "message": "Kunne ikke læse fra Steam. Tjek din forbindelse, og prøv igen."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Grupper"
+  },
+  "myLibrary": {
+    "message": "Mit bibliotek"
   },
   "settings": {
     "message": "Indstillinger"
@@ -267,10 +324,13 @@
     "message": "Før du starter"
   },
   "consentRead": {
-    "message": "Læser fra Steam, når du bruger den: din venneliste, familie og grupper, ønskelister for de personer, du vælger, biblioteker (kun når du skjuler dem) og spiloplysninger."
+    "message": "Udvidelsen læser din venneliste, familie og grupper, valgte ønskelister og spiloplysninger fra Steam. Den læser også biblioteker, når du skjuler spil, du ejer, eller bruger Mit bibliotek."
+  },
+  "consentLibrary": {
+    "message": "Mit bibliotek (som standard slået fra) bruger listen over spil, du ejer, til at vise din samling og finde de spil, der er gratis lige nu. Du kan kopiere deres navne og links til butikken eller gemme dem som Markdown. Intet offentliggøres automatisk."
   },
   "consentSend": {
-    "message": "Sender disse personers SteamID kun til Steam. Dit Steam-login bruges, hvor det er nødvendigt. Intet sendes til udvikleren eller andre."
+    "message": "SteamID’er, spil-id’er, sprog og region sendes kun til Steam. Dit Steam-login bruges efter behov. Udvikleren modtager aldrig disse oplysninger."
   },
   "consentStore": {
     "message": "Gemmer resultaterne i denne browser, så de vises næste gang. Du kan slette dem i indstillingerne."

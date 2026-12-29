@@ -2,11 +2,55 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import { aggregate, view } from '../src/lib/aggregate.js';
+import { claimCooldown, secondsLeft } from '../src/lib/cooldown.js';
+import { freeGamesMarkdown, libraryView } from '../src/lib/library.js';
+import { loadDetails, loadOwnApps, loadPublicWishlist } from '../src/lib/steam.js';
 import { accountToSteamId, matchFamily, normalizeGroupUrl, normalizeProfile, parseOwnedGames, parseSelfId, parseStoreItem, parseWishlistPage } from '../src/lib/parse.js';
 import { isNewer } from '../src/lib/update.js';
 import { LOCALES, matchLocale } from '../src/lib/i18n.js';
 
 const A = '76561190000000001', B = '76561190000000002', C = '76561190000000003';
+
+test('one cooldown starts on the first press and rejected presses do not extend it', async () => {
+  const data = {};
+  const storage = {
+    get: async () => ({ ...data }),
+    set: async (changes) => Object.assign(data, changes),
+  };
+  assert.deepEqual(await claimCooldown(storage, 1000), { started: true, until: 61000 });
+  assert.equal(secondsLeft(data.cooldownUntil, 1000), 60);
+  assert.equal(secondsLeft(data.cooldownUntil, 60999), 1);
+  assert.deepEqual(await claimCooldown(storage, 60999), { started: false, until: 61000 });
+  assert.equal(secondsLeft(data.cooldownUntil, 61000), 0);
+  assert.equal(secondsLeft(data.cooldownUntil, 62000), 0);
+  assert.deepEqual(await claimCooldown(storage, 61000), { started: true, until: 121000 });
+});
+
+test('a second Steam request bypasses the browser cache and returns changed wishlists, ownership and prices', async (t) => {
+  const locks = { request: async (_name, _options, grant) => { grant(); } };
+  t.mock.getter(globalThis, 'navigator', () => ({ locks }));
+  t.mock.method(globalThis, 'setTimeout', (release) => release());
+  let version = 1;
+  const fetch = t.mock.method(globalThis, 'fetch', async (url, options) => {
+    assert.equal(options.cache, 'no-store');
+    if (url.includes('dynamicstore/userdata')) {
+      assert.equal(options.credentials, 'include');
+      return Response.json({ rgOwnedApps: [version], rgOwnedPackages: [1] });
+    }
+    assert.equal(options.credentials, 'omit');
+    if (url.includes('GetWishlist')) return Response.json({ response: { items: [{ appid: version }] } });
+    assert.ok(url.includes('GetItems'));
+    const item = { id: 1, appid: 1, type: 0, success: 1, best_purchase_option: { final_price_in_cents: version * 100 } };
+    return Response.json({ response: { store_items: [item] } });
+  });
+  for (version of [1, 2]) {
+    assert.deepEqual((await loadPublicWishlist(A)).apps, [version]);
+    assert.deepEqual(await loadOwnApps(), [version]);
+    const { value } = await loadDetails([1], { language: 'japanese', country: 'JP' }).next();
+    assert.equal(value.get(1).price, version * 100);
+  }
+  assert.equal(fetch.mock.callCount(), 6);
+});
 
 test('counts each person once and puts the most wanted game first', () => {
   const lists = new Map([[A, { apps: [10, 20, 20] }], [B, { apps: [20] }], [C, { apps: [10, 20] }]]);
@@ -28,6 +72,70 @@ test('filters and sorts', () => {
   assert.deepEqual(ids({ search: 'sky blue' }), [1]);
   assert.deepEqual(ids({ sort: 'discount' }), [2, 1]);
   assert.deepEqual(ids({ owned: new Set([1]) }), [2]);
+});
+
+test('filters by Steam Family Sharing, price and game type even while details are loading', () => {
+  const item = (appid, feature_categoryids, extra) => [appid, parseStoreItem({
+    success: 1, appid, name: String(appid), type: 0, categories: { feature_categoryids }, ...extra,
+  })];
+  const details = new Map([
+    item(1, [22, 62]), item(2, [63], { is_free: true }), item(3, undefined),
+    item(4, [62], { type: 4 }), item(5, [62], { best_purchase_option: { final_price_in_cents: '0' } }),
+    [6, null],
+  ]);
+  const games = [1, 2, 3, 4, 5, 6, 7].map((appid) => ({ appid, wanters: [A] }));
+  const ids = (filters) => view(games, details, filters).map((g) => g.appid);
+  assert.deepEqual(ids({}), [1, 2, 3, 4, 5, 7]);
+  assert.deepEqual(ids({ excludeFree: true }), [1, 3, 4]);
+  assert.deepEqual(ids({ familyOnly: true }), [1, 4, 5]);
+  assert.deepEqual(ids({ familyOnly: true, excludeFree: true }), [1, 4]);
+  const library = games.map(({ appid }) => ({ appid, wanters: [] }));
+  const rows = view(library, details, { min: 0, gamesOnly: true, sort: 'price' });
+  assert.deepEqual(rows.map((g) => g.appid), [2, 5, 1, 3]);
+});
+
+test('free games include zero-price giveaways but not paid trials, bundles or unknown prices', () => {
+  const free = (buy, extra) => parseStoreItem({ success: 1, appid: 1, type: 0, best_purchase_option: buy, ...extra }).free;
+  const temporary = { is_free: true, is_free_temporarily: true };
+  assert.ok(free(undefined, { is_free: true }));
+  assert.ok(free({ final_price_in_cents: '0', discount_pct: 100, is_free_to_keep: true }, temporary));
+  assert.ok(free({ final_price_in_cents: 0 }));
+  assert.ok(free({ discount_pct: 100 }));
+  assert.ok(free({ is_free_to_keep: true }));
+  assert.ok(!free({ final_price_in_cents: '599' }, temporary));
+  assert.ok(!free(undefined, temporary));
+  assert.ok(!free(undefined, { is_free: true, free_weekend: {} }));
+  assert.ok(!free({ final_price_in_cents: '0', free_to_keep_ends: 1 }, temporary));
+  assert.ok(!free({ final_price_in_cents: '0', bundleid: 9 }));
+  assert.ok(!free({ discount_pct: 100, included_game_count: 2 }));
+  assert.ok(!free(undefined, { is_free: true, release: { is_coming_soon: true } }));
+  assert.ok(!free(undefined));
+  for (const price of [undefined, null, '', ' ', 'oops', '-1']) assert.ok(!free({ final_price_in_cents: price }));
+});
+
+test('library output lists free owned games as Markdown, respecting adult settings and escaping names', () => {
+  const game = (appid, name, extra) => [appid, parseStoreItem({ success: 1, appid, name, type: 0, is_free: true, ...extra })];
+  const details = new Map([
+    game(1, 'Z [one]\n*two*'),
+    game(2, 'A', { is_free: false, best_purchase_option: { final_price_in_cents: '0', discount_pct: 100 } }),
+    game(3, 'Paid', { is_free: false, best_purchase_option: { final_price_in_cents: '100' } }),
+    game(4, 'Adult', { content_descriptorids: [3] }), game(5, 'DLC', { type: 4 }),
+    game(6, 'Not owned'), [7, null],
+  ]);
+  const apps = [1, 2, 3, 4, 5, 7, 8];
+  assert.deepEqual(libraryView(apps, details, { excludeFree: true }).map((g) => g.appid), [3]);
+  assert.equal(freeGamesMarkdown(apps, details, false), [
+    '- [A](https://store.steampowered.com/app/2/)',
+    '- [Z \\[one\\] \\*two\\*](https://store.steampowered.com/app/1/)',
+  ].join('\n'));
+  assert.ok(freeGamesMarkdown(apps, details, true).includes('[Adult](https://store.steampowered.com/app/4/)'));
+  assert.equal(freeGamesMarkdown([3, 4, 5, 7, 8], details, false), '');
+});
+
+test('a library export includes owned games beyond the wishlist ranking limit', () => {
+  const apps = Array.from({ length: 2001 }, (_, i) => i + 1);
+  const details = new Map([[2001, { isGame: true, free: true, name: 'Last' }]]);
+  assert.equal(freeGamesMarkdown(apps, details, false), '- [Last](https://store.steampowered.com/app/2001/)');
 });
 
 test('accepts the ways people write a profile or group', () => {
@@ -88,7 +196,10 @@ test('every language has every text, with the same placeholders', () => {
   const used = [...src.matchAll(/\bt\('(\w+)'|: '(err\w+)'/g)].map((m) => m[1] ?? m[2]);
   assert.ok(used.length > 60);
   for (const key of used) assert.ok(en[key], key);
-  for (const key of ['friends', 'family', 'groups', 'settings', 'onSale', 'released', 'hideOwn', 'hideFamily', 'language', 'theme', 'startTab', 'updateCheck', 'region', 'showAdult']) assert.ok(en[key], key);
+  for (const key of [
+    'friends', 'family', 'groups', 'myLibrary', 'settings', 'onSale', 'released', 'excludeFree', 'familyOnly',
+    'hideOwn', 'hideFamily', 'language', 'theme', 'startTab', 'updateCheck', 'region', 'showAdult', 'cooldown',
+  ]) assert.ok(en[key], key);
   for (const key of ['wanted', 'discount', 'price', 'review', 'release', 'name']) assert.ok(en[`sort_${key}`], key);
   assert.deepEqual(readdirSync(new URL('../src/_locales', import.meta.url)).sort(), Object.keys(LOCALES).sort());
   const subs = (s) => [...new Set(s.match(/\$\d/g))].sort().join();

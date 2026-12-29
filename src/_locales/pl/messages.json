@@ -53,6 +53,39 @@
   "run": {
     "message": "Zestaw listy życzeń ($1)"
   },
+  "loading": {
+    "message": "Wczytywanie…"
+  },
+  "runLibrary": {
+    "message": "Zestaw moje gry"
+  },
+  "outputFree": {
+    "message": "Wyświetl listę darmowych gier"
+  },
+  "outputHint": {
+    "message": "Tworzy listę nazw i adresów URL posiadanych gier, które są teraz darmowe w sklepie."
+  },
+  "freeMarkdown": {
+    "message": "Darmowe gry (Markdown)"
+  },
+  "copy": {
+    "message": "Kopiuj"
+  },
+  "exportMarkdown": {
+    "message": "Eksportuj"
+  },
+  "exportMarkdownHint": {
+    "message": "Pobierz plik Markdown (.md)"
+  },
+  "copied": {
+    "message": "Skopiowano"
+  },
+  "copyHint": {
+    "message": "Zaznacz i skopiuj ten tekst."
+  },
+  "secondsLeft": {
+    "message": "Pozostało $1 s"
+  },
   "tooMany": {
     "message": "Maksymalna liczba osób naraz: $1."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Wydane"
+  },
+  "excludeFree": {
+    "message": "Wyklucz darmowe gry"
+  },
+  "familyOnly": {
+    "message": "Wyklucz gry bez udostępniania rodzinnego"
   },
   "hideOwn": {
     "message": "Ukryj moją bibliotekę"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Sklep"
   },
+  "safety": {
+    "message": "Bezpieczeństwo"
+  },
+  "cooldown": {
+    "message": "Przerwa między zestawieniami"
+  },
+  "cooldownHint": {
+    "message": "Po utworzeniu zestawienia lub listy darmowych gier obie czynności są niedostępne przez minutę we wszystkich kartach."
+  },
   "secData": {
     "message": "Zapisane dane"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Wybierz osoby, a następnie zestaw ich listy życzeń."
   },
+  "libraryHint": {
+    "message": "Zaloguj się w sklepie Steam, aby zestawić posiadane gry."
+  },
   "noMatch": {
     "message": "Żadne gry nie pasują do tych filtrów."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Listy życzeń: $1 · Gry: $2"
+  },
+  "librarySummary": {
+    "message": "Wyświetlone gry z biblioteki ($1)"
   },
   "topOnly": {
     "message": "Wyświetlanie pierwszych $1"
@@ -186,7 +240,7 @@
     "message": "Nie zalogowano do Steam. Zaloguj się i spróbuj ponownie."
   },
   "errBusy": {
-    "message": "Steam ogranicza liczbę żądań, więc zatrzymano działanie. Odczytane dane zostały zachowane. Odczekaj kilka minut i naciśnij ten sam przycisk, aby kontynuować."
+    "message": "Steam ogranicza liczbę żądań. Dotychczas wczytane wyniki zostały zachowane. Odczekaj kilka minut i spróbuj ponownie."
   },
   "errNetwork": {
     "message": "Nie udało się odczytać danych ze Steam. Sprawdź połączenie i spróbuj ponownie."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Grupy"
+  },
+  "myLibrary": {
+    "message": "Moja biblioteka"
   },
   "settings": {
     "message": "Ustawienia"
@@ -267,10 +324,13 @@
     "message": "Zanim zaczniesz"
   },
   "consentRead": {
-    "message": "Podczas używania odczytuje ze Steam: twoją listę znajomych, rodzinę i grupy, listy życzeń wybranych osób, biblioteki (tylko gdy je ukrywasz) oraz informacje o grach."
+    "message": "Rozszerzenie odczytuje ze Steam twoją listę znajomych, rodzinę i grupy, wybrane listy życzeń oraz informacje o grach. Odczytuje też biblioteki, gdy ukrywasz posiadane gry lub korzystasz z karty „Moja biblioteka”."
+  },
+  "consentLibrary": {
+    "message": "Funkcja „Moja biblioteka” (domyślnie wyłączona) korzysta z listy posiadanych gier, by pokazać twoją kolekcję i znaleźć gry, które są teraz darmowe. Możesz skopiować ich nazwy i linki do sklepu lub zapisać je w formacie Markdown. Nic nie jest publikowane automatycznie."
   },
   "consentSend": {
-    "message": "Wysyła SteamID tych osób wyłącznie do Steam. W razie potrzeby używa twojego logowania do Steam. Nic nie trafia do twórcy ani do innych."
+    "message": "Identyfikatory SteamID, identyfikatory gier, język i region są wysyłane tylko do Steam. W razie potrzeby rozszerzenie korzysta z twojej sesji Steam. Twórca nigdy nie otrzymuje tych danych."
   },
   "consentStore": {
     "message": "Przechowuje wyniki w tej przeglądarce, aby pokazać je następnym razem. Możesz je usunąć w ustawieniach."

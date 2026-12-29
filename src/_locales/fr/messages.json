@@ -53,6 +53,39 @@
   "run": {
     "message": "Regrouper les listes de souhaits ($1)"
   },
+  "loading": {
+    "message": "Chargement…"
+  },
+  "runLibrary": {
+    "message": "Regrouper mes jeux"
+  },
+  "outputFree": {
+    "message": "Lister les jeux gratuits"
+  },
+  "outputHint": {
+    "message": "Liste les noms et les URL des jeux de votre bibliothèque actuellement gratuits dans le magasin."
+  },
+  "freeMarkdown": {
+    "message": "Jeux gratuits (Markdown)"
+  },
+  "copy": {
+    "message": "Copier"
+  },
+  "exportMarkdown": {
+    "message": "Exporter"
+  },
+  "exportMarkdownHint": {
+    "message": "Télécharger un fichier Markdown (.md)"
+  },
+  "copied": {
+    "message": "Copié"
+  },
+  "copyHint": {
+    "message": "Sélectionnez et copiez ce texte."
+  },
+  "secondsLeft": {
+    "message": "Encore $1 s"
+  },
   "tooMany": {
     "message": "Choisissez $1 personnes maximum à la fois."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Déjà sorti"
+  },
+  "excludeFree": {
+    "message": "Exclure les jeux gratuits"
+  },
+  "familyOnly": {
+    "message": "Exclure les jeux sans partage familial"
   },
   "hideOwn": {
     "message": "Masquer ma bibliothèque"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Magasin"
   },
+  "safety": {
+    "message": "Sécurité"
+  },
+  "cooldown": {
+    "message": "Délai entre les opérations"
+  },
+  "cooldownHint": {
+    "message": "Après un regroupement ou un affichage des jeux gratuits, ces deux actions sont bloquées pendant une minute dans tous les onglets."
+  },
   "secData": {
     "message": "Données enregistrées"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Choisissez des personnes, puis regroupez leurs listes de souhaits."
   },
+  "libraryHint": {
+    "message": "Connectez-vous au magasin Steam pour regrouper vos jeux."
+  },
   "noMatch": {
     "message": "Aucun jeu ne correspond à ces filtres."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Listes de souhaits : $1 · Jeux : $2"
+  },
+  "librarySummary": {
+    "message": "Jeux possédés affichés ($1)"
   },
   "topOnly": {
     "message": "Affichage des $1 premiers"
@@ -186,7 +240,7 @@
     "message": "Vous n'êtes pas connecté à Steam. Connectez-vous, puis réessayez."
   },
   "errBusy": {
-    "message": "Steam limite les requêtes, l'opération a donc été arrêtée. Ce qui a été lu est conservé. Patientez quelques minutes, puis appuyez sur le même bouton pour continuer."
+    "message": "Steam limite le nombre de requêtes. Les résultats déjà chargés sont conservés. Patientez quelques minutes, puis réessayez."
   },
   "errNetwork": {
     "message": "Impossible de lire les données de Steam. Vérifiez votre connexion et réessayez."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Groupes"
+  },
+  "myLibrary": {
+    "message": "Ma bibliothèque"
   },
   "settings": {
     "message": "Paramètres"
@@ -267,10 +324,13 @@
     "message": "Avant de commencer"
   },
   "consentRead": {
-    "message": "Lit sur Steam lorsque vous l'utilisez : votre liste de contacts, famille et groupes, les listes de souhaits des personnes choisies, les bibliothèques (seulement si vous les masquez) et les informations des jeux."
+    "message": "L’extension lit sur Steam votre liste de contacts, votre famille, vos groupes, les listes de souhaits choisies et les informations sur les jeux. Elle lit aussi les bibliothèques si vous masquez les jeux possédés ou utilisez « Ma bibliothèque »."
+  },
+  "consentLibrary": {
+    "message": "« Ma bibliothèque » est désactivée par défaut. Cette fonction utilise la liste des jeux que vous possédez pour afficher votre collection et repérer les jeux actuellement gratuits. Vous pouvez copier leurs titres et les liens vers le magasin ou les enregistrer au format Markdown. Rien n’est publié automatiquement."
   },
   "consentSend": {
-    "message": "Envoie les SteamID de ces personnes uniquement à Steam. Votre connexion Steam est utilisée si nécessaire. Rien n'est envoyé au développeur ni à d'autres."
+    "message": "Seul Steam reçoit les SteamID, les identifiants des jeux, la langue et la région. Votre session Steam est utilisée si nécessaire. Le développeur ne reçoit jamais ces données."
   },
   "consentStore": {
     "message": "Conserve les résultats dans ce navigateur pour les afficher la prochaine fois. Vous pouvez les effacer dans les paramètres."

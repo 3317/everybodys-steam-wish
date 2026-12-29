@@ -53,6 +53,39 @@
   "run": {
     "message": "Sammanställ önskelistor ($1)"
   },
+  "loading": {
+    "message": "Läser in…"
+  },
+  "runLibrary": {
+    "message": "Sammanställ mitt bibliotek"
+  },
+  "outputFree": {
+    "message": "Lista gratisspel"
+  },
+  "outputHint": {
+    "message": "Listar namn och webbadresser för de spel du äger som just nu är gratis i butiken."
+  },
+  "freeMarkdown": {
+    "message": "Gratisspel (Markdown)"
+  },
+  "copy": {
+    "message": "Kopiera"
+  },
+  "exportMarkdown": {
+    "message": "Exportera"
+  },
+  "exportMarkdownHint": {
+    "message": "Hämta en Markdown-fil (.md)"
+  },
+  "copied": {
+    "message": "Kopierat"
+  },
+  "copyHint": {
+    "message": "Markera och kopiera texten."
+  },
+  "secondsLeft": {
+    "message": "$1 s kvar"
+  },
   "tooMany": {
     "message": "Välj högst $1 personer åt gången."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Släppta"
+  },
+  "excludeFree": {
+    "message": "Uteslut gratisspel"
+  },
+  "familyOnly": {
+    "message": "Uteslut spel utan familjedelning"
   },
   "hideOwn": {
     "message": "Dölj mitt bibliotek"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Butik"
   },
+  "safety": {
+    "message": "Säkerhet"
+  },
+  "cooldown": {
+    "message": "Väntetid mellan sammanställningar"
+  },
+  "cooldownHint": {
+    "message": "När du gör en sammanställning eller listar gratisspel inaktiveras båda åtgärderna i en minut på alla flikar."
+  },
   "secData": {
     "message": "Sparade data"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Välj personer och sammanställ sedan deras önskelistor."
   },
+  "libraryHint": {
+    "message": "Logga in i Steam-butiken för att sammanställa spelen du äger."
+  },
   "noMatch": {
     "message": "Inga spel matchar dessa filter."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Önskelistor: $1 · Spel: $2"
+  },
+  "librarySummary": {
+    "message": "Visade spel från ditt bibliotek ($1)"
   },
   "topOnly": {
     "message": "Visar de första $1"
@@ -186,7 +240,7 @@
     "message": "Du är inte inloggad på Steam. Logga in och försök igen."
   },
   "errBusy": {
-    "message": "Steam begränsar antalet förfrågningar, så detta stoppades. Det som redan lästs är sparat. Vänta några minuter och tryck på samma knapp för att fortsätta."
+    "message": "Steam begränsar antalet förfrågningar. Resultaten som redan har lästs in sparas. Vänta några minuter och försök igen."
   },
   "errNetwork": {
     "message": "Kunde inte läsa från Steam. Kontrollera anslutningen och försök igen."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Grupper"
+  },
+  "myLibrary": {
+    "message": "Mitt bibliotek"
   },
   "settings": {
     "message": "Inställningar"
@@ -267,10 +324,13 @@
     "message": "Innan du börjar"
   },
   "consentRead": {
-    "message": "Läser från Steam när du använder det: din vänlista, familj och grupper, önskelistor för personer du väljer, bibliotek (endast när du döljer dem) och spelinformation."
+    "message": "Tillägget läser din vänlista, familj och grupper, valda önskelistor och spelinformation från Steam. Det läser också bibliotek när du döljer spel du äger eller använder Mitt bibliotek."
+  },
+  "consentLibrary": {
+    "message": "Mitt bibliotek (avstängt som standard) använder listan över spel du äger för att visa din samling och hitta spel som är gratis just nu. Du kan kopiera namnen och länkarna till butiken eller spara dem i Markdown-format. Inget publiceras automatiskt."
   },
   "consentSend": {
-    "message": "Skickar dessa personers SteamID endast till Steam. Din Steam-inloggning används där det behövs. Inget skickas till utvecklaren eller någon annan."
+    "message": "Steam-ID:n, spel-ID:n, språk och region skickas bara till Steam. Din Steam-inloggning används vid behov. Utvecklaren får aldrig dessa uppgifter."
   },
   "consentStore": {
     "message": "Sparar resultaten i den här webbläsaren till nästa gång. Du kan radera dem i inställningarna."

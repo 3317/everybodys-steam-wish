@@ -53,6 +53,39 @@
   "run": {
     "message": "$1人のウィッシュリストを集計"
   },
+  "loading": {
+    "message": "読み込み中…"
+  },
+  "runLibrary": {
+    "message": "ライブラリを集計"
+  },
+  "outputFree": {
+    "message": "無料のゲームを出力"
+  },
+  "outputHint": {
+    "message": "現在のストア価格が無料の所有ゲームを、名前とURLのリストにします。"
+  },
+  "freeMarkdown": {
+    "message": "無料ゲーム（Markdown）"
+  },
+  "copy": {
+    "message": "コピー"
+  },
+  "exportMarkdown": {
+    "message": "アウトプット"
+  },
+  "exportMarkdownHint": {
+    "message": "Markdownファイル（.md）をダウンロード"
+  },
+  "copied": {
+    "message": "コピーしました"
+  },
+  "copyHint": {
+    "message": "このテキストを選択してコピーしてください。"
+  },
+  "secondsLeft": {
+    "message": "あと$1秒"
+  },
   "tooMany": {
     "message": "一度に集計できるのは$1人までです。"
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "発売済み"
+  },
+  "excludeFree": {
+    "message": "無料ゲームを除外"
+  },
+  "familyOnly": {
+    "message": "ファミリーリンク非対応のゲームを除外"
   },
   "hideOwn": {
     "message": "自分のライブラリを非表示"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "ストア"
   },
+  "safety": {
+    "message": "セーフティ"
+  },
+  "cooldown": {
+    "message": "集計クールダウン"
+  },
+  "cooldownHint": {
+    "message": "集計または「無料のゲームを出力」を押すと、1分間はどのタブでも集計と出力ができなくなります。"
+  },
   "secData": {
     "message": "保存データ"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "人を選んで、ウィッシュリストを集計してください。"
   },
+  "libraryHint": {
+    "message": "Steamストアにログインして、所有ゲームを集計してください。"
+  },
   "noMatch": {
     "message": "条件に合うゲームはありません。"
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "$1人分・$2本を集計"
+  },
+  "librarySummary": {
+    "message": "所有ゲームを$1本表示"
   },
   "topOnly": {
     "message": "上位$1本を表示"
@@ -186,7 +240,7 @@
     "message": "Steamにログインしていません。ログインしてからもう一度お試しください。"
   },
   "errBusy": {
-    "message": "Steamから一時的に制限されたため止めました。読み込んだ分は残っています。数分待って同じボタンを押すと、続きから再開します。"
+    "message": "Steamが一時的にリクエスト数を制限しています。読み込んだ分は残っています。数分待ってから、もう一度お試しください。"
   },
   "errNetwork": {
     "message": "Steamから読み込めませんでした。接続を確認して、もう一度お試しください。"
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "グループ"
+  },
+  "myLibrary": {
+    "message": "マイライブラリ"
   },
   "settings": {
     "message": "設定"
@@ -267,10 +324,13 @@
     "message": "はじめる前に"
   },
   "consentRead": {
-    "message": "使うときにSteamから読み取るもの: フレンドリスト、ファミリー、グループ、選んだ人のウィッシュリスト、ライブラリ（非表示にするときだけ）、ゲーム情報。"
+    "message": "Steamからフレンドリスト、ファミリー、グループ、選んだ人のウィッシュリスト、ゲーム情報を読み取ります。所有ゲームを非表示にするときは、自分やファミリーのライブラリも読み取ります。"
+  },
+  "consentLibrary": {
+    "message": "マイライブラリ（初期設定はオフ）は、自分の所有ゲームを読み取って一覧にし、現在無料の作品を抽出します。ゲーム名とストアURLはコピーするか、Markdownファイルに保存できます。自動で投稿されることはありません。"
   },
   "consentSend": {
-    "message": "それらの人のSteamIDを、Steamにだけ送ります。必要な場面では、あなたのSteamログインを使います。開発者や第三者には何も送りません。"
+    "message": "SteamID、ゲームID、言語、リージョンはSteamにだけ送ります。必要なときはSteamのログイン状態を使います。開発者にこれらの情報は送られません。"
   },
   "consentStore": {
     "message": "結果は次回も表示できるよう、このブラウザ内に保存します。設定からいつでも消去できます。"

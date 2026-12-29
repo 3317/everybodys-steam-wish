@@ -53,6 +53,39 @@
   "run": {
     "message": "Jumlahkan senarai hajat ($1)"
   },
+  "loading": {
+    "message": "Memuatkan…"
+  },
+  "runLibrary": {
+    "message": "Jumlahkan permainan dalam pustaka"
+  },
+  "outputFree": {
+    "message": "Senaraikan permainan percuma"
+  },
+  "outputHint": {
+    "message": "Menyenaraikan nama dan URL permainan milik anda yang kini percuma di kedai."
+  },
+  "freeMarkdown": {
+    "message": "Permainan percuma (Markdown)"
+  },
+  "copy": {
+    "message": "Salin"
+  },
+  "exportMarkdown": {
+    "message": "Eksport"
+  },
+  "exportMarkdownHint": {
+    "message": "Muat turun fail Markdown (.md)"
+  },
+  "copied": {
+    "message": "Disalin"
+  },
+  "copyHint": {
+    "message": "Pilih dan salin teks ini."
+  },
+  "secondsLeft": {
+    "message": "Baki $1 saat"
+  },
   "tooMany": {
     "message": "Pilih maksimum $1 orang pada satu masa."
   },
@@ -85,6 +118,12 @@
   },
   "released": {
     "message": "Telah dikeluarkan"
+  },
+  "excludeFree": {
+    "message": "Kecualikan permainan percuma"
+  },
+  "familyOnly": {
+    "message": "Kecualikan permainan tanpa perkongsian keluarga"
   },
   "hideOwn": {
     "message": "Sembunyikan pustaka saya"
@@ -119,6 +158,15 @@
   "secStore": {
     "message": "Gedung"
   },
+  "safety": {
+    "message": "Keselamatan"
+  },
+  "cooldown": {
+    "message": "Tempoh menunggu antara pengiraan"
+  },
+  "cooldownHint": {
+    "message": "Selepas anda membuat pengiraan atau menyenaraikan permainan percuma, kedua-dua tindakan tidak tersedia selama satu minit pada semua tab."
+  },
   "secData": {
     "message": "Data yang disimpan"
   },
@@ -140,6 +188,9 @@
   "emptyBody": {
     "message": "Pilih orang, kemudian jumlahkan senarai hajat mereka."
   },
+  "libraryHint": {
+    "message": "Log masuk ke Kedai Steam untuk menjumlahkan permainan yang anda miliki."
+  },
   "noMatch": {
     "message": "Tiada permainan yang sepadan dengan penapis ini."
   },
@@ -148,6 +199,9 @@
   },
   "summary": {
     "message": "Senarai hajat: $1 · Permainan: $2"
+  },
+  "librarySummary": {
+    "message": "Permainan milik anda yang dipaparkan ($1)"
   },
   "topOnly": {
     "message": "Menunjukkan $1 teratas"
@@ -186,7 +240,7 @@
     "message": "Anda belum mendaftar masuk ke Steam. Daftar masuk, kemudian cuba lagi."
   },
   "errBusy": {
-    "message": "Steam sedang mengehadkan permintaan, jadi proses dihentikan. Data yang telah dibaca dikekalkan. Tunggu beberapa minit, kemudian tekan butang yang sama untuk menyambung."
+    "message": "Steam sedang mengehadkan bilangan permintaan. Hasil yang telah dimuatkan dikekalkan. Tunggu beberapa minit, kemudian cuba lagi."
   },
   "errNetwork": {
     "message": "Tidak dapat membaca daripada Steam. Semak sambungan anda dan cuba lagi."
@@ -214,6 +268,9 @@
   },
   "groups": {
     "message": "Kumpulan"
+  },
+  "myLibrary": {
+    "message": "Pustaka saya"
   },
   "settings": {
     "message": "Tetapan"
@@ -267,10 +324,13 @@
     "message": "Sebelum bermula"
   },
   "consentRead": {
-    "message": "Apabila digunakan, membaca daripada Steam: senarai rakan, keluarga dan kumpulan anda, senarai hajat orang yang anda pilih, pustaka (hanya apabila disembunyikan) dan maklumat permainan."
+    "message": "Sambungan ini membaca senarai rakan, keluarga dan kumpulan anda, senarai hajat terpilih dan maklumat permainan daripada Steam. Pustaka juga dibaca apabila anda menyembunyikan permainan yang dimiliki atau menggunakan Pustaka saya."
+  },
+  "consentLibrary": {
+    "message": "Pustaka saya (dimatikan secara lalai) menggunakan senarai permainan yang anda miliki untuk memaparkan koleksi anda dan mencari permainan yang kini percuma. Anda boleh menyalin nama permainan dan pautan ke kedai atau menyimpannya dalam format Markdown. Tiada apa-apa yang disiarkan secara automatik."
   },
   "consentSend": {
-    "message": "Menghantar SteamID orang tersebut kepada Steam sahaja. Daftar masuk Steam anda digunakan apabila perlu. Tiada apa-apa dihantar kepada pembangun atau pihak lain."
+    "message": "SteamID, ID permainan, bahasa dan rantau hanya dihantar kepada Steam. Sesi log masuk Steam anda digunakan apabila perlu. Pembangun tidak pernah menerima data ini."
   },
   "consentStore": {
     "message": "Menyimpan keputusan dalam pelayar ini supaya dipaparkan lagi. Anda boleh memadamkannya dalam tetapan."

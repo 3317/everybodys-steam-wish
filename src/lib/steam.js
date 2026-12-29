@@ -27,7 +27,8 @@ async function get(url, { signedIn = false, signal } = {}) {
   await takeSlot(signal);
   let res;
   try {
-    res = await fetch(url, { credentials: signedIn ? 'include' : 'omit', signal });
+    // The page decides what needs fetching. Never fulfill a refresh from the HTTP cache.
+    res = await fetch(url, { credentials: signedIn ? 'include' : 'omit', signal, cache: 'no-store' });
   } catch (e) {
     if (e.name === 'AbortError') throw e;
     throw new SteamError('network');
@@ -103,10 +104,13 @@ export async function loadWishlistSignedIn(steamId, signal) {
 /** Everything the signed-in user owns, DLC included. */
 export async function loadOwnApps(signal) {
   const res = await get('https://store.steampowered.com/dynamicstore/userdata/', { signedIn: true, signal });
-  const data = await res.json().catch(() => { throw new SteamError('changed'); });
+  const data = await res.json().catch((e) => {
+    if (e.name === 'AbortError') throw e;
+    throw new SteamError('changed');
+  });
   if (!Array.isArray(data.rgOwnedApps)) throw new SteamError('changed');
   if (!data.rgOwnedPackages?.length) throw new SteamError('signedOut'); // every account has at least one
-  return data.rgOwnedApps;
+  return [...new Set(data.rgOwnedApps.filter((id) => Number.isInteger(id) && id > 0))];
 }
 
 /** Games (not DLC) shown on someone's games page, as far as they share it with the signed-in user. */
@@ -126,12 +130,13 @@ export async function* loadDetails(appids, { language, country }, signal) {
     const input = {
       ids: batch.map((appid) => ({ appid })),
       context: { language, country_code: country },
-      data_request: { include_assets: true, include_release: true, include_reviews: true },
+      data_request: { include_assets: true, include_release: true, include_reviews: true, include_categories: true },
     };
     const res = await get(`${API}/IStoreBrowseService/GetItems/v1/?input_json=${encodeURIComponent(JSON.stringify(input))}`, { signal });
     const { response } = await res.json();
+    if (!Array.isArray(response?.store_items)) throw new SteamError('changed');
     const out = new Map(batch.map((appid) => [appid, null]));
-    for (const raw of response?.store_items ?? []) {
+    for (const raw of response.store_items) {
       const item = parseStoreItem(raw);
       if (item) out.set(raw.id, item);
     }
