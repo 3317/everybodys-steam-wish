@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import { aggregate, view } from '../src/lib/aggregate.js';
+import { CONSENT_REVISION, consentStatus } from '../src/lib/consent.js';
 import { claimCooldown, secondsLeft } from '../src/lib/cooldown.js';
 import { freeGamesMarkdown, libraryView } from '../src/lib/library.js';
 import { loadDetails, loadOwnApps, loadPublicWishlist } from '../src/lib/steam.js';
@@ -10,6 +11,18 @@ import { isNewer } from '../src/lib/update.js';
 import { LOCALES, matchLocale } from '../src/lib/i18n.js';
 
 const A = '76561190000000001', B = '76561190000000002', C = '76561190000000003';
+
+test('first use and erased data require the initial notice', () => {
+  assert.equal(consentStatus(), 'initial');
+  assert.equal(consentStatus({}), 'initial');
+  assert.equal(consentStatus({ agreed: false, consentRevision: CONSENT_REVISION }), 'initial');
+});
+
+test('legacy consent and an outdated revision require renewed agreement', () => {
+  assert.equal(consentStatus({ agreed: true }), 'renew');
+  assert.equal(consentStatus({ agreed: true, consentRevision: CONSENT_REVISION - 1 }), 'renew');
+  assert.equal(consentStatus({ agreed: true, consentRevision: CONSENT_REVISION }), 'current');
+});
 
 test('one cooldown starts on the first press and rejected presses do not extend it', async () => {
   const data = {};

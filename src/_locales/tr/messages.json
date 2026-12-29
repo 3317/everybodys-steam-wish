@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Başlamadan önce"
   },
+  "reconsentTitle": {
+    "message": "Gizlilik politikası güncellendi"
+  },
+  "reconsentIntro": {
+    "message": "Lütfen güncellenen gizlilik politikasını inceleyin. Siz tekrar onay verene kadar eklenti Steam’e erişmeyecek."
+  },
+  "reconsentAgree": {
+    "message": "Kabul et ve devam et"
+  },
+  "reconsentLater": {
+    "message": "Şimdi değil"
+  },
   "consentRead": {
     "message": "Eklenti Steam’den arkadaş listenizi, ailenizi ve gruplarınızı, seçilen istek listelerini ve oyun bilgilerini okur. Sahip olduğunuz oyunları gizlediğinizde veya Kütüphanem sekmesini kullandığınızda kütüphaneleri de okur."
   },

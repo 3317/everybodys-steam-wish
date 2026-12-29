@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "開始之前"
   },
+  "reconsentTitle": {
+    "message": "隱私權政策已更新"
+  },
+  "reconsentIntro": {
+    "message": "請閱讀更新後的隱私權政策。在您再次同意前，擴充功能不會存取 Steam。"
+  },
+  "reconsentAgree": {
+    "message": "同意並繼續"
+  },
+  "reconsentLater": {
+    "message": "稍後再說"
+  },
   "consentRead": {
     "message": "從 Steam 讀取您的好友名單、親友群組與群組、所選使用者的願望清單和遊戲資訊。隱藏已擁有的遊戲或使用「我的收藏庫」時，也會讀取收藏庫。"
   },

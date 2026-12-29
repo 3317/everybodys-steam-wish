@@ -1,4 +1,5 @@
 import { aggregate, view } from './lib/aggregate.js';
+import { CONSENT_REVISION, consentStatus } from './lib/consent.js';
 import { claimCooldown, secondsLeft } from './lib/cooldown.js';
 import { clearDetails, readDetails, saveDetails } from './lib/detail-cache.js';
 import { readFamily } from './lib/family.js';
@@ -48,7 +49,9 @@ const saved = {
   lastTab: 'friends', panel: true,
   update: null, // {at, version} of the last look for a new version; zip only
   agreed: false, // nothing is read from Steam before the user accepts the notice
+  consentRevision: 0,
 };
+let renewConsent = false;
 const people = new Map();     // id -> {id, name, avatar}
 const wishlists = new Map();  // id -> {status, apps, at}
 // The store can return our own apps before we have a community profile ID.
@@ -80,7 +83,7 @@ const peopleToKeep = () => new Set([saved.self, ...saved.friends, ...saved.famil
 async function save() {
   try { await write(); } catch (e) { storageFailed(e); }
 }
-async function write() {
+async function write(consent) {
   const keep = peopleToKeep();
   const relatives = new Set([SELF, ...saved.family]);
   const pick = (map, ids) => Object.fromEntries([...map].filter(([id]) => ids.has(id)));
@@ -88,7 +91,7 @@ async function write() {
   saved.wishlists = pick(wishlists, keep);
   saved.owned = pick(owned, relatives);
   saved.off = { friends: [...off.friends], family: [...off.family] };
-  await api.storage.local.set({ state: saved });
+  await api.storage.local.set({ state: consent ? { ...saved, ...consent } : saved });
   if (!detailsChanged) return;
   detailsChanged = false;
   const items = [...details].map(([appid, item]) => [appid, detailsAt.get(appid), item]);
@@ -114,6 +117,9 @@ async function restore() {
     if (state.country) saved.settings.region = state.country; // versions before the settings tab
     if (!state.off && saved.self) saved.off.friends = [saved.self];
   }
+  const status = consentStatus(state);
+  renewConsent = status === 'renew';
+  saved.agreed = status === 'current';
   const recent = ([, value]) => Date.now() - value.at < KEEP_FOR;
   for (const p of Object.values(saved.people)) people.set(p.id, p);
   for (const [id, w] of Object.entries(saved.wishlists).filter(recent)) wishlists.set(id, w);
@@ -400,7 +406,7 @@ async function loadLibraries(filters, signal, { refresh = false } = {}) {
 
 /** Reads whatever the open tab shows but does not have yet, e.g. after the language or a tab was changed. */
 function completeTab() {
-  if (tab === 'settings' || running) return;
+  if (!saved.agreed || tab === 'settings' || running) return;
   if (tab === 'library') {
     const missing = listedApps()?.filter(needsDetails);
     if (missing?.length) job(null, (signal) => loadDetails(missing, signal), 'store');
@@ -816,19 +822,52 @@ function renderTexts() {
 }
 
 function renderConsent() {
-  $('consent').replaceChildren(
-    h('h2', {}, t('consentTitle')),
+  const card = $('consent');
+  const dialog = $('reconsent');
+  const later = button('clock', t('reconsentLater'), () => dialog.close(), { id: 'later' });
+  card.replaceChildren(
+    h('h2', { id: 'reconsentTitle', tabIndex: -1, autofocus: renewConsent }, renewConsent ? t('reconsentTitle') : t('consentTitle')),
+    ...(renewConsent ? [h('p', { id: 'reconsentIntro' }, t('reconsentIntro'))] : []),
     h('p', {}, icon('import'), h('span', {}, t('consentRead'))),
     h('p', {}, icon('library'), h('span', {}, t('consentLibrary'))),
     h('p', {}, icon('globe'), h('span', {}, t('consentSend'))),
     h('p', {}, icon('data'), h('span', {}, t('consentStore'))),
     h('div', { className: 'row' },
       h('a', { href: PRIVACY_URL, target: '_blank', rel: 'noopener' }, t('privacyPolicy')),
-      button('all', t('agree'), start, { id: 'agree', className: 'primary' })));
+      h('div', { className: 'consentActions' },
+        renewConsent ? later : null,
+        button('all', renewConsent ? t('reconsentAgree') : t('agree'), acceptConsent, { id: 'agree', className: 'primary' }))));
+  if (!renewConsent) return;
+  // Dismissing the modal leaves the same notice on the page, with no data or network jobs exposed.
+  dialog.append(card);
+  dialog.onclose = () => {
+    dialog.after(card);
+    later.remove();
+    if (!saved.agreed) card.querySelector('a').focus();
+  };
+  dialog.showModal();
+}
+async function acceptConsent() {
+  const agree = $('agree');
+  agree.disabled = true;
+  const dialog = $('reconsent');
+  const consent = { agreed: true, consentRevision: CONSENT_REVISION };
+  try {
+    // Do not start network jobs until the choice has been saved.
+    await write(consent);
+  } catch (e) {
+    agree.disabled = false;
+    if (dialog.open) dialog.close();
+    storageFailed(e);
+    return;
+  }
+  Object.assign(saved, consent);
+  renewConsent = false;
+  if (dialog.open) dialog.close();
+  notice('');
+  await start();
 }
 async function start() {
-  saved.agreed = true;
-  await save();
   render();
   checkUpdate(); // zip only
   if (await api.permissions.contains({ origins: ORIGINS })) completeTab(); else askPermission();
@@ -869,4 +908,7 @@ $('stop').addEventListener('click', () => running?.controller.abort());
 if (!restored) { // only the notice, so nothing is overwritten
   document.body.classList.add('no-side');
   $('panelToggle').hidden = true;
-} else if (saved.agreed) start(); else render();
+} else if (saved.agreed) {
+  await save(); // prune expired entries
+  start();
+} else render();

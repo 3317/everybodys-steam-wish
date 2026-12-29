@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Før du starter"
   },
+  "reconsentTitle": {
+    "message": "Personvernerklæringen er oppdatert"
+  },
+  "reconsentIntro": {
+    "message": "Les den oppdaterte personvernerklæringen. Utvidelsen kontakter ikke Steam før du har gitt ditt samtykke på nytt."
+  },
+  "reconsentAgree": {
+    "message": "Godta og fortsett"
+  },
+  "reconsentLater": {
+    "message": "Ikke nå"
+  },
   "consentRead": {
     "message": "Utvidelsen leser vennelisten din, familien og gruppene dine, valgte ønskelister og spillinformasjon fra Steam. Den leser også biblioteker når du skjuler spill du eier, eller bruker Mitt bibliotek."
   },

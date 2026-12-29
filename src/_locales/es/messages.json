@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Antes de empezar"
   },
+  "reconsentTitle": {
+    "message": "Se ha actualizado la política de privacidad"
+  },
+  "reconsentIntro": {
+    "message": "Revisa la política actualizada. La extensión no accederá a Steam hasta que vuelvas a aceptarla."
+  },
+  "reconsentAgree": {
+    "message": "Aceptar y continuar"
+  },
+  "reconsentLater": {
+    "message": "Ahora no"
+  },
   "consentRead": {
     "message": "La extensión lee de Steam tu lista de amigos, familia y grupos, las listas de deseados que elijas y la información de los juegos. También lee las bibliotecas si ocultas los juegos en propiedad o usas «Mi biblioteca»."
   },

@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Sebelum bermula"
   },
+  "reconsentTitle": {
+    "message": "Dasar privasi telah dikemas kini"
+  },
+  "reconsentIntro": {
+    "message": "Sila semak dasar yang dikemas kini. Sambungan ini tidak akan mengakses Steam sehingga anda bersetuju semula."
+  },
+  "reconsentAgree": {
+    "message": "Setuju dan teruskan"
+  },
+  "reconsentLater": {
+    "message": "Bukan sekarang"
+  },
   "consentRead": {
     "message": "Sambungan ini membaca senarai rakan, keluarga dan kumpulan anda, senarai hajat terpilih dan maklumat permainan daripada Steam. Pustaka juga dibaca apabila anda menyembunyikan permainan yang dimiliki atau menggunakan Pustaka saya."
   },

@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Før du starter"
   },
+  "reconsentTitle": {
+    "message": "Privatlivspolitikken er opdateret"
+  },
+  "reconsentIntro": {
+    "message": "Læs den opdaterede politik. Udvidelsen opretter ikke forbindelse til Steam, før du accepterer igen."
+  },
+  "reconsentAgree": {
+    "message": "Acceptér og fortsæt"
+  },
+  "reconsentLater": {
+    "message": "Ikke nu"
+  },
   "consentRead": {
     "message": "Udvidelsen læser din venneliste, familie og grupper, valgte ønskelister og spiloplysninger fra Steam. Den læser også biblioteker, når du skjuler spil, du ejer, eller bruger Mit bibliotek."
   },

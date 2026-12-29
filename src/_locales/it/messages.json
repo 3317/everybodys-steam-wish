@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Prima di iniziare"
   },
+  "reconsentTitle": {
+    "message": "Informativa sulla privacy aggiornata"
+  },
+  "reconsentIntro": {
+    "message": "Leggi l’informativa aggiornata. L’estensione non accederà a Steam finché non darai nuovamente il consenso."
+  },
+  "reconsentAgree": {
+    "message": "Accetta e continua"
+  },
+  "reconsentLater": {
+    "message": "Non ora"
+  },
   "consentRead": {
     "message": "L’estensione legge da Steam la tua lista amici, la famiglia, i gruppi, le liste dei desideri selezionate e i dati dei giochi. Legge anche le librerie se nascondi i giochi posseduti o usi «La mia libreria»."
   },

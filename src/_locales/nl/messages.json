@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Voordat je begint"
   },
+  "reconsentTitle": {
+    "message": "Privacybeleid bijgewerkt"
+  },
+  "reconsentIntro": {
+    "message": "Lees het bijgewerkte privacybeleid. De extensie maakt pas weer verbinding met Steam als je opnieuw akkoord gaat."
+  },
+  "reconsentAgree": {
+    "message": "Akkoord en doorgaan"
+  },
+  "reconsentLater": {
+    "message": "Niet nu"
+  },
   "consentRead": {
     "message": "De extensie leest je vriendenlijst, gezin, groepen, geselecteerde verlanglijsten en spelinformatie van Steam. Ook leest ze bibliotheken als je spellen in bezit verbergt of Mijn bibliotheek gebruikt."
   },

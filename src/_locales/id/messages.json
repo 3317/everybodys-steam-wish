@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Sebelum memulai"
   },
+  "reconsentTitle": {
+    "message": "Kebijakan privasi diperbarui"
+  },
+  "reconsentIntro": {
+    "message": "Harap tinjau kebijakan yang diperbarui. Ekstensi tidak akan mengakses Steam sampai Anda menyetujuinya kembali."
+  },
+  "reconsentAgree": {
+    "message": "Setuju dan lanjutkan"
+  },
+  "reconsentLater": {
+    "message": "Lain kali"
+  },
   "consentRead": {
     "message": "Ekstensi membaca daftar teman, keluarga, grup, wishlist yang dipilih, dan informasi game dari Steam. Ekstensi juga membaca perpustakaan saat Anda menyembunyikan game yang dimiliki atau menggunakan Perpustakaan Saya."
   },

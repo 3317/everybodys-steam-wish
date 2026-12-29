@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Bevor Sie beginnen"
   },
+  "reconsentTitle": {
+    "message": "Datenschutzerklärung aktualisiert"
+  },
+  "reconsentIntro": {
+    "message": "Bitte lesen Sie die aktualisierte Datenschutzerklärung. Die Erweiterung greift erst wieder auf Steam zu, wenn Sie erneut zustimmen."
+  },
+  "reconsentAgree": {
+    "message": "Zustimmen und fortfahren"
+  },
+  "reconsentLater": {
+    "message": "Jetzt nicht"
+  },
   "consentRead": {
     "message": "Die Erweiterung liest Ihre Freundesliste, Ihre Familie und Gruppen, ausgewählte Wunschlisten und Spieldaten von Steam. Sie liest auch Bibliotheken, wenn Sie Spiele im Besitz ausblenden oder „Meine Bibliothek“ nutzen."
   },

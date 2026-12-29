@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Zanim zaczniesz"
   },
+  "reconsentTitle": {
+    "message": "Zaktualizowano politykę prywatności"
+  },
+  "reconsentIntro": {
+    "message": "Zapoznaj się ze zaktualizowaną polityką prywatności. Rozszerzenie nie połączy się ze Steam, dopóki ponownie nie wyrazisz zgody."
+  },
+  "reconsentAgree": {
+    "message": "Zgadzam się i przechodzę dalej"
+  },
+  "reconsentLater": {
+    "message": "Nie teraz"
+  },
   "consentRead": {
     "message": "Rozszerzenie odczytuje ze Steam twoją listę znajomych, rodzinę i grupy, wybrane listy życzeń oraz informacje o grach. Odczytuje też biblioteki, gdy ukrywasz posiadane gry lub korzystasz z karty „Moja biblioteka”."
   },

@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Innan du börjar"
   },
+  "reconsentTitle": {
+    "message": "Integritetspolicyn har uppdaterats"
+  },
+  "reconsentIntro": {
+    "message": "Läs den uppdaterade integritetspolicyn. Tillägget kontaktar inte Steam förrän du har gett ditt samtycke på nytt."
+  },
+  "reconsentAgree": {
+    "message": "Godkänn och fortsätt"
+  },
+  "reconsentLater": {
+    "message": "Inte nu"
+  },
   "consentRead": {
     "message": "Tillägget läser din vänlista, familj och grupper, valda önskelistor och spelinformation från Steam. Det läser också bibliotek när du döljer spel du äger eller använder Mitt bibliotek."
   },

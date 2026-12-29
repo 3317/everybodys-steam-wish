@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "시작하기 전에"
   },
+  "reconsentTitle": {
+    "message": "개인정보 처리방침이 변경되었습니다"
+  },
+  "reconsentIntro": {
+    "message": "변경된 개인정보 처리방침을 확인해 주세요. 다시 동의하실 때까지 확장 프로그램은 Steam에 접속하지 않습니다."
+  },
+  "reconsentAgree": {
+    "message": "동의하고 계속"
+  },
+  "reconsentLater": {
+    "message": "나중에"
+  },
   "consentRead": {
     "message": "Steam에서 친구 목록, 가족, 그룹, 선택한 사람의 찜 목록과 게임 정보를 읽습니다. 보유 게임을 숨기거나 내 라이브러리를 사용할 때는 라이브러리도 읽습니다."
   },

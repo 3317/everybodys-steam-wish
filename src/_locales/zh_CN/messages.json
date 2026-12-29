@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "开始之前"
   },
+  "reconsentTitle": {
+    "message": "隐私政策已更新"
+  },
+  "reconsentIntro": {
+    "message": "请阅读更新后的隐私政策。在您再次同意之前，扩展不会访问 Steam。"
+  },
+  "reconsentAgree": {
+    "message": "同意并继续"
+  },
+  "reconsentLater": {
+    "message": "稍后再说"
+  },
   "consentRead": {
     "message": "从 Steam 读取您的好友列表、家庭和组、所选用户的愿望单以及游戏信息。隐藏已拥有的游戏或使用“我的库”时，还会读取游戏库。"
   },

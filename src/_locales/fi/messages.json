@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Ennen kuin aloitat"
   },
+  "reconsentTitle": {
+    "message": "Tietosuojakäytäntö on päivitetty"
+  },
+  "reconsentIntro": {
+    "message": "Lue päivitetty tietosuojakäytäntö. Laajennus ei ota yhteyttä Steamiin ennen kuin hyväksyt sen uudelleen."
+  },
+  "reconsentAgree": {
+    "message": "Hyväksy ja jatka"
+  },
+  "reconsentLater": {
+    "message": "Ei nyt"
+  },
   "consentRead": {
     "message": "Laajennus lukee Steamista kaverilistasi, perheesi ja ryhmäsi, valitut toivelistat ja pelien tiedot. Se lukee myös kirjastot, kun piilotat omistetut pelit tai käytät Oma kirjasto -välilehteä."
   },

@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Înainte de a începe"
   },
+  "reconsentTitle": {
+    "message": "Politica de confidențialitate a fost actualizată"
+  },
+  "reconsentIntro": {
+    "message": "Citește politica de confidențialitate actualizată. Extensia nu va accesa Steam până când nu îți dai din nou acordul."
+  },
+  "reconsentAgree": {
+    "message": "Accept și continui"
+  },
+  "reconsentLater": {
+    "message": "Nu acum"
+  },
   "consentRead": {
     "message": "Extensia citește de pe Steam lista ta de prieteni, familia și grupurile, listele de dorințe selectate și informații despre jocuri. Citește și bibliotecile când ascunzi jocurile deținute sau folosești Biblioteca mea."
   },

@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Trước khi bắt đầu"
   },
+  "reconsentTitle": {
+    "message": "Chính sách quyền riêng tư đã được cập nhật"
+  },
+  "reconsentIntro": {
+    "message": "Vui lòng đọc chính sách quyền riêng tư mới cập nhật. Tiện ích sẽ không truy cập Steam cho đến khi bạn đồng ý lại."
+  },
+  "reconsentAgree": {
+    "message": "Đồng ý và tiếp tục"
+  },
+  "reconsentLater": {
+    "message": "Để sau"
+  },
   "consentRead": {
     "message": "Tiện ích đọc danh sách bạn bè, gia đình, nhóm, các danh sách ước đã chọn và thông tin trò chơi từ Steam. Tiện ích cũng đọc thư viện khi bạn ẩn trò chơi đã sở hữu hoặc dùng Thư viện của tôi."
   },

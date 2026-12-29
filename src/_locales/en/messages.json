@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Before you start"
   },
+  "reconsentTitle": {
+    "message": "Privacy policy updated"
+  },
+  "reconsentIntro": {
+    "message": "Please review the updated policy. The extension will not access Steam until you agree again."
+  },
+  "reconsentAgree": {
+    "message": "Agree and continue"
+  },
+  "reconsentLater": {
+    "message": "Not now"
+  },
   "consentRead": {
     "message": "Reads your friends list, family, groups, selected wishlists and game details from Steam. Hiding owned games also reads your library or your family's libraries."
   },

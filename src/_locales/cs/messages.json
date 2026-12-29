@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Než začnete"
   },
+  "reconsentTitle": {
+    "message": "Zásady ochrany soukromí byly aktualizovány"
+  },
+  "reconsentIntro": {
+    "message": "Přečtěte si prosím aktualizované zásady. Rozšíření se ke službě Steam nepřipojí, dokud s nimi znovu nevyjádříte souhlas."
+  },
+  "reconsentAgree": {
+    "message": "Souhlasím a pokračuji"
+  },
+  "reconsentLater": {
+    "message": "Teď ne"
+  },
   "consentRead": {
     "message": "Rozšíření čte ze služby Steam váš seznam přátel, rodinu a skupiny, vybrané seznamy přání a údaje o hrách. Pokud skrýváte vlastněné hry nebo používáte kartu Moje knihovna, čte také knihovny."
   },

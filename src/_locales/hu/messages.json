@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Mielőtt elkezded"
   },
+  "reconsentTitle": {
+    "message": "Frissültek az adatvédelmi irányelvek"
+  },
+  "reconsentIntro": {
+    "message": "Olvasd át a frissített irányelveket. A bővítmény addig nem kapcsolódik a Steamhez, amíg újra el nem fogadod őket."
+  },
+  "reconsentAgree": {
+    "message": "Elfogadás és folytatás"
+  },
+  "reconsentLater": {
+    "message": "Most nem"
+  },
   "consentRead": {
     "message": "A bővítmény beolvassa a Steamről a barátlistádat, családodat és csoportjaidat, a kiválasztott kívánságlistákat és a játékadatokat. Ha elrejted a már meglévő játékokat, vagy a Saját könyvtár lapot használod, a könyvtárakat is beolvassa."
   },

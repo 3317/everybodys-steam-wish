@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "はじめる前に"
   },
+  "reconsentTitle": {
+    "message": "プライバシーポリシーを更新しました"
+  },
+  "reconsentIntro": {
+    "message": "変更内容をご確認ください。再度同意するまで、この拡張機能はSteamにアクセスしません。"
+  },
+  "reconsentAgree": {
+    "message": "同意して続ける"
+  },
+  "reconsentLater": {
+    "message": "あとで"
+  },
   "consentRead": {
     "message": "Steamからフレンドリスト、ファミリー、グループ、選んだ人のウィッシュリスト、ゲーム情報を読み取ります。所有ゲームを非表示にするときは、自分やファミリーのライブラリも読み取ります。"
   },

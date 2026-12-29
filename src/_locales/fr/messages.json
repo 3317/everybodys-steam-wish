@@ -323,6 +323,18 @@
   "consentTitle": {
     "message": "Avant de commencer"
   },
+  "reconsentTitle": {
+    "message": "Politique de confidentialité mise à jour"
+  },
+  "reconsentIntro": {
+    "message": "Veuillez lire la politique mise à jour. L’extension n’accédera pas à Steam tant que vous n’aurez pas renouvelé votre consentement."
+  },
+  "reconsentAgree": {
+    "message": "Accepter et continuer"
+  },
+  "reconsentLater": {
+    "message": "Pas maintenant"
+  },
   "consentRead": {
     "message": "L’extension lit sur Steam votre liste de contacts, votre famille, vos groupes, les listes de souhaits choisies et les informations sur les jeux. Elle lit aussi les bibliothèques si vous masquez les jeux possédés ou utilisez « Ma bibliothèque »."
   },
