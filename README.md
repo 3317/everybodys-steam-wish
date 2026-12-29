@@ -5,7 +5,7 @@
 [![Microsoft Edge Add-ons](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmicrosoftedge.microsoft.com%2Faddons%2Fgetproductdetailsbycrxid%2Feafnojceddciklceognkdapinlkedika&query=%24.version&prefix=v&label=Microsoft%20Edge%20Add-ons&color=0078D4)](https://microsoftedge.microsoft.com/addons/detail/eafnojceddciklceognkdapinlkedika)<br>
 [![Firefox Add-ons (in review)](https://img.shields.io/badge/Firefox%20Add--ons-in%20review-lightgrey?logo=firefoxbrowser&logoColor=FF7139)](#firefox)
 [![Opera Add-ons (in review)](https://img.shields.io/badge/Opera%20Add--ons-in%20review-lightgrey?logo=opera&logoColor=FF1B2D)](#chromium)
-[![v1.1.3 tests – 17 passed](https://img.shields.io/badge/v1.1.3%20tests-17%20passed-brightgreen)](https://github.com/3317/everybodys-steam-wish/releases/tag/v1.1.3)
+[![Validate extension](https://github.com/3317/everybodys-steam-wish/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/3317/everybodys-steam-wish/actions/workflows/validate.yml)
 [![License MIT](https://img.shields.io/github/license/3317/everybodys-steam-wish?label=License&color=yellow)](LICENSE)
 
 Steamのフレンド・ファミリー・グループのウィッシュリストをまとめ、**みんなが欲しがっているゲームを人数順**に表示する非公式のブラウザ拡張機能です。
