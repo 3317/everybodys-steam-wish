@@ -3,7 +3,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/3317/everybodys-steam-wish?label=Latest%20Release&color=orange)](https://github.com/3317/everybodys-steam-wish/releases/latest)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/bdfijfjabgjlohbjmloonlkgfaiigpme?label=Chrome%20Web%20Store&logo=googlechrome&logoColor=4285F4&color=orange)](https://chromewebstore.google.com/detail/bdfijfjabgjlohbjmloonlkgfaiigpme)
 [![Microsoft Edge Add-ons](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmicrosoftedge.microsoft.com%2Faddons%2Fgetproductdetailsbycrxid%2Feafnojceddciklceognkdapinlkedika&query=%24.version&prefix=v&label=Microsoft%20Edge%20Add-ons&color=0078D4)](https://microsoftedge.microsoft.com/addons/detail/eafnojceddciklceognkdapinlkedika)<br>
-[![Firefox Add-ons (in review)](https://img.shields.io/badge/Firefox%20Add--ons-in%20review-lightgrey?logo=firefoxbrowser&logoColor=FF7139)](#firefox)
+[![Firefox Add-ons](https://img.shields.io/amo/v/everybody-s-steam-wish?label=Firefox%20Add-ons&logo=firefoxbrowser&logoColor=FF7139&color=orange)](https://addons.mozilla.org/ja/firefox/addon/everybody-s-steam-wish/)
 [![Opera Add-ons (in review)](https://img.shields.io/badge/Opera%20Add--ons-in%20review-lightgrey?logo=opera&logoColor=FF1B2D)](#chromium)
 [![License MIT](https://img.shields.io/github/license/3317/everybodys-steam-wish?label=License&color=yellow)](LICENSE)
 
@@ -73,9 +73,13 @@ Chromeは[Chrome ウェブストア](https://chromewebstore.google.com/detail/bd
 
 ## 入れ方（Firefox）
 
+パソコン版のFirefox 140以降で使えます。[Firefox Add-ons](https://addons.mozilla.org/ja/firefox/addon/everybody-s-steam-wish/)を開き、「Firefox へ追加」を押して、確認画面で「追加」を選びます。
+
+### GitHubの署名済みXPIから入れる場合
+
 [![Firefox XPI](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2F3317%2Feverybodys-steam-wish%2Fmain%2Ffirefox-updates.json&query=%24.addons.*.updates%5B0%5D.version&prefix=v&label=Firefox%20XPI&logo=firefoxbrowser&logoColor=FF7139&color=orange)](https://github.com/3317/everybodys-steam-wish/releases)
 
-パソコン版のFirefox 140以降で使えます。
+Firefox Add-ons版とGitHub配布版では、バージョン番号が異なることがあります。
 
 1. Firefoxで[リリース一覧](https://github.com/3317/everybodys-steam-wish/releases)を開き、Firefox XPIバッジと同じ版の `everybodys-steam-wish-….xpi` を押します。
 2. 確認画面で「追加」を押します。
